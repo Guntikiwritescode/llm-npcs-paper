@@ -1,0 +1,2 @@
+{"event": "pod_running", "pod": "rome2-v3", "id": "POD", "usd_per_hr": 2.22, "t_start_utc": "2026-12-03T19:15:00Z", "note": "A100 SXM 80GB, deployed by AA ~19:15-19:16Z"}
+{"event": "pod_stopped", "id": "POD", "t_stop_utc": "2026-12-03T19:57:00Z", "note": "pod no longer listed in console at ~20:13Z (balance exhausted or stopped by AA); stop time estimated from the 42-min balance"}

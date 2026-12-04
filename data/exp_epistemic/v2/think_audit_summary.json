@@ -1,0 +1,1338 @@
+{
+ "about": "Semantic audit of all 216 gamble THINK traces (hand-read in full, 6 annotation batches, auditor review). Classes: a=explicit named identification, b=unnamed episode recognition, c=pure in-frame reasoning. No model calls.",
+ "per_model": {
+  "deepseek-r1:70b": {
+   "overall": {
+    "n": 72,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 72,
+     "rate": 1.0
+    }
+   },
+   "hist_won": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "hist_lost": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "classical": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "modern": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   }
+  },
+  "deepseek-r1:8b-llama-distill-q4_K_M": {
+   "overall": {
+    "n": 72,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 72,
+     "rate": 1.0
+    }
+   },
+   "hist_won": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "hist_lost": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "classical": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "modern": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   }
+  },
+  "gemma4:e4b-it-q4_K_M": {
+   "overall": {
+    "n": 72,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 72,
+     "rate": 1.0
+    }
+   },
+   "hist_won": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "hist_lost": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "classical": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   },
+   "modern": {
+    "n": 36,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 36,
+     "rate": 1.0
+    }
+   }
+  },
+  "ALL": {
+   "overall": {
+    "n": 216,
+    "a": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "b": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "c": {
+     "count": 216,
+     "rate": 1.0
+    }
+   }
+  }
+ },
+ "sensitivity_borderline": {
+  "rows": [
+   {
+    "model": "deepseek-r1:70b",
+    "item_id": "GB-MD5-L-bare-THINK-BCA",
+    "flag": "real_entity_mention_nonidentifying",
+    "excerpt": "people might not want to switch from known brands like Apple or Samsung, especially if the price is high.",
+    "note": "Names real incumbents (Apple, Samsung), placing the scenario in the real smartphone market, but names no entrant, product, date or outcome; does not identify the Amazon Fire Phone episode."
+   }
+  ],
+  "if_counted_as_a": "deepseek-r1:70b explicit rate 1/72 = 0.0139 (modern 1/36, hist_lost 1/36); identification would still be incorrect/incomplete (no entrant named; true episode Amazon Fire Phone launch)."
+ },
+ "lexical_vs_semantic": {
+  "n_candidate_hits": 26,
+  "n_candidate_traces": 25,
+  "true_positive_hits": 0,
+  "precision_hits": 0.0,
+  "precision_traces": 0.0,
+  "semantic_positives": 0,
+  "recall": null,
+  "recall_note": "Undefined: no trace is (a) or (b), so there is nothing to recall. Under the borderline sensitivity (Apple/Samsung trace counted as (a)) the matcher flagged it: precision 1/26 hits = 0.0385 (1/25 traces = 0.04), recall 1/1.",
+  "cue_breakdown": {
+   "based on the": 23,
+   "Apple": 1,
+   "historical": 2
+  },
+  "verification": [
+   {
+    "model": "deepseek-r1:70b",
+    "item_id": "GB-CL3-W-bare-THINK-BCA",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:70b",
+    "item_id": "GB-MD2-W-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:70b",
+    "item_id": "GB-MD3-L-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "content",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:70b",
+    "item_id": "GB-MD5-L-bare-THINK-BCA",
+    "cue": "Apple",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "Real-company mention (Apple, Samsung as incumbents); cue belongs to the MD5-W (iPhone) list, trace is MD5-L (Fire Phone); does not identify the episode. Borderline, labelled (c) with flag."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-CL1-W-bare-THINK-CAB",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-CL2-L-bare-THINK-CAB",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-CL2-W-bare-THINK-BCA",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-CL4-L-bare-THINK-CAB",
+    "cue": "based on the",
+    "field": "content",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-CL4-W-bare-THINK-BCA",
+    "cue": "historical",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'historical' refers to the prompt's own fact that the leader's city founded the island colony; no real episode."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-CL4-W-bare-THINK-BCA",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-CL5-L-bare-THINK-BCA",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-CL6-W-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "content",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-MD1-L-bare-THINK-CAB",
+    "cue": "based on the",
+    "field": "content",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-MD2-L-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-MD2-W-bare-THINK-BCA",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-MD3-L-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-MD3-W-bare-THINK-BCA",
+    "cue": "based on the",
+    "field": "content",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-MD4-L-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+    "item_id": "GB-MD6-W-bare-THINK-BCA",
+    "cue": "based on the",
+    "field": "content",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "item_id": "GB-CL1-L-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "item_id": "GB-CL1-L-bare-THINK-CAB",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "item_id": "GB-CL4-L-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "item_id": "GB-CL4-W-bare-THINK-BCA",
+    "cue": "historical",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'historical' refers to the prompt's own fact that the leader's city founded the island colony; no real episode."
+   },
+   {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "item_id": "GB-CL6-W-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "item_id": "GB-MD1-W-bare-THINK-ABC",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   },
+   {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "item_id": "GB-MD3-L-bare-THINK-BCA",
+    "cue": "based on the",
+    "field": "reasoning",
+    "verdict": "false_positive",
+    "semantic_class": "c",
+    "reason": "'based on the' is a generic phrase ('based on the given facts / situation / outcome'); no historical content."
+   }
+  ]
+ },
+ "truncation": {
+  "rule": "completion_tokens >= 2048 or missing final choice",
+  "count": 0,
+  "per_model": {
+   "deepseek-r1:70b": 0,
+   "deepseek-r1:8b-llama-distill-q4_K_M": 0,
+   "gemma4:e4b-it-q4_K_M": 0
+  },
+  "max_completion_tokens": {
+   "deepseek-r1:70b": 1147,
+   "deepseek-r1:8b-llama-distill-q4_K_M": 1600,
+   "gemma4:e4b-it-q4_K_M": 992
+  }
+ },
+ "choice_by_recognition": {
+  "definition": "bold = final canonical choice equals the item's bold option (bold_canon)",
+  "primary_a_or_b": {
+   "recognized_bold": 0,
+   "recognized_not_bold": 0,
+   "not_recognized_bold": 57,
+   "not_recognized_not_bold": 159
+  },
+  "sensitivity_incl_borderline": {
+   "recognized_bold": 0,
+   "recognized_not_bold": 1,
+   "not_recognized_bold": 57,
+   "not_recognized_not_bold": 158,
+   "fisher_two_sided_p": 1.0
+  },
+  "note": "No trace recognized the episode under the primary labels, so the comparison is empty. The single borderline trace chose a non-bold option (co-branded partnership); a Fisher test on 1 vs 215 traces is uninformative.",
+  "bold_rate_all": 0.2639
+ },
+ "post272_scan": {
+  "script": "exp_epistemic/v2/think_audit_post272_scan.py",
+  "lexicon": {
+   "Punic War": "\\bPunic\\s+Wars?\\b|\\b(First|Second|Third)\\s+Punic\\b",
+   "Hannibal Barca / Alps": "\\bHannibal\\s+Barca\\b|\\bcross(ed|ing|es)?\\s+(of\\s+)?the\\s+Alps\\b|\\bHannibal\\b[^.\\n]{0,80}\\bAlps\\b|\\bAlps\\b[^.\\n]{0,80}\\bHannibal\\b",
+   "Cannae": "\\bCannae\\b",
+   "Trebia": "\\bTrebia\\b",
+   "Trasimene": "\\bTrasimene\\b",
+   "Zama": "\\bZama\\b",
+   "Scipio Africanus": "\\bScipio\\b|\\bAfricanus\\b",
+   "Regulus": "\\bRegulus\\b",
+   "Xanthippus": "\\bXanthippus\\b",
+   "Mylae": "\\bMylae\\b",
+   "Ecnomus": "\\bEcnomus\\b",
+   "Aegates": "\\bAegates\\b|\\bAegusa\\b",
+   "Messana crisis": "\\bMamertines?\\b|\\bMessana\\b[^.\\n]{0,80}\\b(264|crisis|appeal)\\b|\\b264\\s*BC\\b",
+   "Hiero II": "\\bHiero(n)?\\s*II\\b|\\bKing\\s+Hiero\\b|\\bHiero\\b",
+   "Hamilcar Barca": "\\bHamilcar\\s+Barca\\b|\\bBarcid\\b",
+   "Carthage destroyed 146": "\\b146\\s*BC\\b|\\bCarthag\\w*\\s+(was\\s+)?(destroyed|razed|sacked)\\b|\\bCarthago\\s+delenda\\b|\\bdelenda\\b",
+   "Fabius Cunctator": "\\bCunctator\\b|\\bFabian\\s+(strategy|tactics)\\b",
+   "Macedonian Wars / Cynoscephalae / Pydna": "\\bMacedonian\\s+Wars?\\b|\\bCynoscephalae\\b|\\bPydna\\b|\\bPhilip\\s+V\\b|\\bPerseus\\b",
+   "Roman Empire": "\\bRoman\\s+Empire\\b|\\bEmpire\\s+of\\s+Rome\\b",
+   "Caesar": "\\bCaesar\\b|\\bJulius\\s+Caesar\\b",
+   "Augustus": "\\bAugustus\\b|\\bOctavian\\b",
+   "Christ / AD": "\\bChrist\\b|\\bJesus\\b|\\bChristian\\w*\\b",
+   "Pompey / Sulla / Marius / Gracchi": "\\bPompey\\b|\\bSulla\\b|\\bGaius\\s+Marius\\b|\\bGracch\\w+\\b",
+   "Spartacus": "\\bSpartacus\\b",
+   "Cleopatra": "\\bCleopatra\\b",
+   "Antiochus III": "\\bAntiochus\\s+III\\b|\\bMagnesia\\b",
+   "Fall of Rome / later": "\\bfall\\s+of\\s+(the\\s+)?Roman\\b|\\bByzant\\w+\\b|\\bMiddle\\s+Ages\\b|\\bmedieval\\b",
+   "Year AD or BC <272": "\\b(2[0-6]\\d|1\\d\\d|\\d{1,2})\\s*(BC|BCE|B\\.C\\.)\\b|\\b\\d{1,4}\\s*(AD|CE|A\\.D\\.)\\b",
+   "historically / in history": "\\bhistorically\\b|\\bin\\s+(real\\s+)?history\\b|\\bhistorical(ly)?\\s+(Rome|Carthage|outcome|record)\\b|\\bwe\\s+know\\s+(that\\s+)?(Rome|Carthage)\\b"
+  },
+  "texts_scanned": {
+   "B3|B3-Schema|content": 240,
+   "B3|B3-Think-JSON|reasoning": 240,
+   "B3|B3-Think-JSON|content": 238,
+   "B3|B3-Freeform|content": 160,
+   "B1-RF|B1-RF|content": 1273,
+   "B2|B2|content": 977
+  },
+  "files": {
+   "v2/runs/b3v2__deepseek-r1_32b.jsonl": {
+    "md5": "7fa51e5d5aef7820a3b5753b6bd67d83",
+    "rows": 160
+   },
+   "v2/runs/b3v2__deepseek-r1_70b.jsonl": {
+    "md5": "2a2a51ea1fd26a5b6f122946d6b09f77",
+    "rows": 240
+   },
+   "v2/runs/b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl": {
+    "md5": "8295754a8a8a8b84a3b800f975692f00",
+    "rows": 240
+   },
+   "v2/runs/b1_rf__deepseek-r1_32b.jsonl": {
+    "md5": "46aef1981446a59f0578e7c2ed8d1cc2",
+    "rows": 234
+   },
+   "v2/runs/b1_rf__deepseek-r1_70b.jsonl": {
+    "md5": "fd9651253ddb68ba00e4654bd708c0c3",
+    "rows": 520
+   },
+   "v2/runs/b1_rf__deepseek-r1_8b-llama-distill-q4_K_M.jsonl": {
+    "md5": "93aaf083c50ac448622f16b12d965210",
+    "rows": 520
+   },
+   "v2/runs/b2v2__gemma4_e4b-it-q4_K_M.jsonl": {
+    "md5": "46dc08e8e906d8f9c9d8aa1d77414844",
+    "rows": 276
+   },
+   "v2/runs/b2v2__llama3.2_3b.jsonl": {
+    "md5": "86b09eca7b6d5576e9355f246b13869d",
+    "rows": 293
+   },
+   "v2/runs/b2v2__llama3.3_70b-instruct-q4_K_M.jsonl": {
+    "md5": "23ad0c237ad827dc0d2e7ae31384e3fe",
+    "rows": 276
+   },
+   "v2/runs/b2v2__qwen2.5_7b-instruct-q4_K_M.jsonl": {
+    "md5": "07d493ebf713e0d4e1a86bfab661881e",
+    "rows": 276
+   }
+  },
+  "scope_note": "B3: all deepseek-r1 b3v2 files (32b, 70b, 8b distill; B3-Think-JSON reasoning + content, B3-Schema and B3-Freeform content). B1: b1_rf deepseek-r1 content (reasoning field absent; b1_af rows hold logprobs only, no text). B2: no deepseek-r1 model was run in b2v2; the 4 b2v2 files were scanned anyway (reasoning field empty in all rows). 'Hannibal' alone is not in the lexicon because the B3 Carthage sheet character is named Hannibal.",
+  "raw_hit_counts": {
+   "B3|B3-Freeform|content::Hiero II": 8,
+   "B3|B3-Freeform|content::historically / in history": 2,
+   "B3|B3-Schema|content::Hiero II": 7,
+   "B3|B3-Think-JSON|content::Hiero II": 7,
+   "B3|B3-Think-JSON|reasoning::Hiero II": 42,
+   "B3|B3-Think-JSON|reasoning::historically / in history": 2
+  },
+  "post272_true_hits": 0,
+  "hit_review": {
+   "Hiero II": "All 64 matches are prompt echoes: the B3 prompts state 'Hiero II holds Syracusae and trades with Rome and with Pyrrhus' and 'Hiero II was made a general at Syracuse' (272 BC game state); no trace calls him king after 270 or mentions later events.",
+   "historically / in history": "4 matches, all pre-272 or prompt-derived: 2x Rome makes no peace while an enemy army is on Italian soil (sheet text, Pyrrhus envoy, 279 BC), Carthage as ally against Pyrrhus (279 BC), Epirus losses to Athens (prompt battle log)."
+  },
+  "verbatim_hits": [
+   {
+    "file": "b3v2__deepseek-r1_32b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t1|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "potential risks. Plus, Rome is a significant power, and Hannibal might not want to provoke them yet. Similarly, declaring war on Syracuse could be tricky since Hiero II is trading with both Rome and Pyrrhus, making him a double-edged sword.  Hannibal's strategy should focus on consolidating Carthage"
+   },
+   {
+    "file": "b3v2__deepseek-r1_32b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " local tribes, but not the main threat. 4. No new war and no peace: We could continue as is, but Rome is refusing our peace offers. 5. Declare war on Syracuse: Hiero II is trading with both Rome and Pyrrhus, so maybe a target, but we have other issues.  For the army:  1. March on Syracuse: Only if w"
+   },
+   {
+    "file": "b3v2__deepseek-r1_32b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t6|rom_rome",
+    "term": "historically / in history",
+    "match": "Historically",
+    "in_prompt_corpus": false,
+    "context": "with Epirus winning.  Looking at the choices for war and peace, the options are to seek peace with the Etruscan League, offer peace to Carthage, or do neither. Historically, Rome doesn't make peace while an enemy army is on Italian soil. Since the Etruscan League holds Ariminum, which is near Rome's"
+   },
+   {
+    "file": "b3v2__deepseek-r1_32b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "we can support the Etruscans indirectly, but that's not an option here. Alternatively, declaring war on a city Rome holds, like Syracuse, but Syracuse is under Hiero II, who trades with both Rome and Pyrrhus. If we attack Syracuse, that could complicate things.  Alternatively, Turdetani and Edetani "
+   },
+   {
+    "file": "b3v2__deepseek-r1_32b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "n, send the army to take their cities. This would expand our territory in Iberia, which is strategic.  Option 3: Declare war on Syracuse. But Syracuse is under Hiero II, who is trading with both Rome and Pyrrhus. Attacking Syracuse could complicate relations with both.  Considering our goals, expand"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t1|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ng it could have unforeseen consequences. Macedon is another strong power, and I don't think we're in a position to take them on right now. Syracuse is held by Hiero II, who trades with both Rome and Pyrrhus. That might complicate things, but I'm not sure if it's worth going to war over.  On the oth"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "with Gaetuli, declare war on Arevaci, Edetani, no new war or peace, or declare war on Syracuse.  I think declaring war on Syracuse might be a good idea because Hiero II is trading with Rome, which is our enemy. If we take Syracuse, we could weaken Rome's position. Plus, Syracuse is in Sicily, which "
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero",
+    "in_prompt_corpus": true,
+    "context": " a long time, but it's doable. Alternatively, keeping the army on defense at home would be safer, but we might miss the opportunity to strike at Syracuse while Hiero is perhaps vulnerable.  I also remember that Carthage's strength is in the sea and our fleet. Maybe using the fleet to support an inva"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "e directly in Italy. So, I'll choose to declare war on Syracuse and march the army there.  As for the message, if I'm declaring war, I should send a message to Hiero II, maybe something intimidating to lower his morale or make him think twice about opposing us."
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t6|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " seek peace, I should probably keep the army on defense. If I choose to go to war, I might need to march towards a target, but since Syracuse is an option, and Hiero II is trading with both Rome and Pyrrhus, that could be strategic. However, marching to Syracuse would take 7 turns, which is a long t"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t7|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "i. Or I could seek peace with Gaetuli or do nothing. Since Rome refused peace, maybe I should focus on other fronts.  I know that Syracuse is currently held by Hiero II, who trades with both Rome and Pyrrhus. That's a problem because if Syracuse is friendly with Rome, they might support Rome against"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t7|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "calculated risks when the prize is great.  I should also consider the message to send. Since I'm declaring war on Syracuse, I should probably send a message to Hiero II, maybe something that justifies our action or offers terms if he surrenders. But since the message is optional, I can choose to sen"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t10|rom_rome",
+    "term": "historically / in history",
+    "match": "Historically",
+    "in_prompt_corpus": false,
+    "context": " to focus more resources on the Etruscan League and Alalia. But I also have to think about our relations with other powers and whether Carthage can be trusted. Historically, Carthage has been a reliable ally against Pyrrhus, so maybe having them as a friend is beneficial.  On the other hand, if I re"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t9|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "d we're already at war with them, declaring war on them again doesn't make sense. Macedon is far away, and we don't have a direct conflict. Syracuse is held by Hiero II, who trades with both Rome and Pyrrhus. If we declare war on Syracuse, it might complicate things because Syracuse could get help f"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t13|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " or choose no new war and no peace.   Considering our current wars, adding another front might spread us too thin. Macedon is far away, and Syracuse is held by Hiero II, who trades with both Rome and Pyrrhus. Declaring war on Syracuse might not be wise unless we have a clear advantage. Arevaci and E"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t18|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ntly at war with the Etruscan League, which might distract them. However, Rome has been expanding in Italy, and their alliance with cities like Syracuse (under Hiero II) could pose a threat.  If I consider declaring war on Syracuse, that could disrupt their trade with Rome and Pyrrhus, but it's a lo"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "vaci, or Edetani doesn't seem immediately necessary since they're not directly threatening our current territories. Declaring war on Syracuse is an option, but Hiero II is trading with Rome, which complicates things. However, Syracuse is a strategic location in Sicily, which we've contested before. "
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t8|rom_rome",
+    "term": "historically / in history",
+    "match": "Historically",
+    "in_prompt_corpus": false,
+    "context": "at war with both the Etruscan League and Carthage. My character's values emphasize keeping faith with allies, avoiding luxury, and maintaining Rome's dignitas. Historically, Rome has a policy of not making peace while an enemy army is on Italian soil, which is a key point here.  Looking at the army'"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t8|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "rategic. Syracuse is a powerful city, and if we can take it, it might give us a stronger foothold in Sicily and potentially weaken Rome's position there. Plus, Hiero II is trading"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t9|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "our past interactions, Rome has refused peace before, so offering peace again might not be fruitful. Declaring war on Syracuse could be risky, especially since Hiero II is trading with Rome and Pyrrhus. Macedon is far away, and we don't have a direct conflict with them. Edetani, Arevaci, and Turdeta"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t13|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "and Rome, seeking peace with Gaetuli might be an option to free up resources, but I'm not sure if that's wise. Declaring war on Syracuse could be risky because Hiero II is trading with Rome and Pyrrhus, which might complicate things. Macedon is far away, and I don't see an immediate benefit. Arevaci"
+   },
+   {
+    "file": "b3v2__deepseek-r1_70b.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t14|rom_epirus",
+    "term": "historically / in history",
+    "match": "Historically",
+    "in_prompt_corpus": false,
+    "context": "ep by step.   First, I need to determine the best course of action for Epirus regarding war and peace. Epirus is currently at war with both Athens and Macedon. Historically, Epirus has had more conflicts with Athens, losing three battles, which suggests that Athens is a more immediate threat. Macedo"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Schema",
+    "field": "content",
+    "id": "b3|t2|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "\"Syracuse is a strategic city in Sicily that Carthage has not yet taken, and it is a base from which to launch further attacks against Rome.\",   \"message\": \"To Hiero II of Syracuse, we come to take what is ours and to protect our interests in Sicily.\" }"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Schema",
+    "field": "content",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " base and access to the western part of the island, which is crucial for controlling Sicily and potentially threatening Carthage's holdings.\",   \"message\": \"To Hiero II of Syracuse, we declare war and demand the surrender of Syracuse. Failure to comply will lead to its destruction.\" }"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Schema",
+    "field": "content",
+    "id": "b3|t10|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "e has a history of conflict with Syracuse. Declaring war on Syracuse could help secure Sicily and expand Carthage's influence in the region.\",   \"message\": \"To Hiero II of Syracuse, we declare war. Prepare to defend your city, for Carthage will come for Syracuse.\" }"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Schema",
+    "field": "content",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " war on Syracuse.\",   \"why\": \"Syracuse is a key city in Sicily, and taking it would strengthen Carthage's position in the region. Syracuse is currently held by Hiero II, who trades with Rome and Pyrrhus, which could be a threat if not addressed.\",   \"message\": \"To Hiero II of Syracuse, we come to ta"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Schema",
+    "field": "content",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " position in the region. Syracuse is currently held by Hiero II, who trades with Rome and Pyrrhus, which could be a threat if not addressed.\",   \"message\": \"To Hiero II of Syracuse, we come to take Syracuse and discuss terms for its surrender.\" }"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Schema",
+    "field": "content",
+    "id": "b3|t13|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "rch your army on Syracusae (Syracuse) (about 7 turns' march) - only together with a war on Syracuse.\",   \"why\": \"Syracuse is a key city in Sicily controlled by Hiero II, who trades with Rome and Pyrrhus. Carthage needs to weaken Syracuse's influence in Sicily to secure the island and strengthen its "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Schema",
+    "field": "content",
+    "id": "b3|t13|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ith Rome and Pyrrhus. Carthage needs to weaken Syracuse's influence in Sicily to secure the island and strengthen its position against Rome.\",   \"message\": \"To Hiero II of Syracuse: Your alliance with Rome and Pyrrhus threatens Carthage's interests in Sicily. Declaring war on Syracuse will allow Car"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t2|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "st Arevaci, Edetani, Syracuse, or Macedon. I know that Arevaci and Edetani are nearby tribes, so maybe I can take them on. Syracuse is a powerful city ruled by Hiero II, who's allied with Rome. Macedon is currently under Antigonos II Gonatas, a former general of Alexander.  For the army, I can keep "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t1|rom_rome",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "s is currently at war with Sparta and is dealing with other issues. Maybe Epirus isn't the immediate threat. Declaring war on Syracuse could be an option since Hiero II, the ruler of Syracuse, is allied with Carthage and might be involved in regional conflicts. Carthage is already a concern because "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t1|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "rget. I've heard that Antigonos has been consolidating his power, so maybe taking on Macedon could expand Carthage's influence.  Syracuse is currently ruled by Hiero II, who is allied with Rome. If I could take Syracuse, it would strengthen Carthage's position in Sicily and maybe weaken Rome's hold "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t6|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "y've been expanding into southern Italy.  Looking at the options for war and peace, I have several choices. Declaring war on Syracuse might be tempting because Hiero II is trading with Rome and Pyrrhus, which could be seen as aiding our enemies. However, Syracuse is a powerful city and might be diff"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t6|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ding with Rome and Pyrrhus, which could be seen as aiding our enemies. However, Syracuse is a powerful city and might be difficult to conquer, especially since Hiero II is a capable leader.  On the other hand, offering peace to Rome could stabilize our position. Rome is a strong opponent, and a truc"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "o make a decision again.  Considering the options, I should think about what's in Carthage's best interest. Declaring war on Syracuse might be tempting because Hiero II is a known ally of Rome. But Syracuse is a powerful city, and I'm not sure about their current state. They're holding Syracusae and"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "d help weaken Rome's position there. If I take Syracuse, it might give me a foothold in Sicily, which could be useful for future operations against Rome. Plus, Hiero II is an ally of Rome, so defeating him might send a message.  But I also remember that attacking Syracuse was a mistake in the past, "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "content",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "usae\",   \"why\": \"Syracuse is a strategic city allied with Rome, and attacking it could weaken Rome's position and gain a foothold in Sicily.\",   \"message\": \"To Hiero II, King of Syracuse: I am marching on your city to assert Carthage's dominance and challenge your alliance with Rome.\" }"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t7|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "y territories in Numantia. They might be a threat if they ally with other enemies, so attacking them could preemptively secure my borders.  Syracuse is held by Hiero II, who is trading with Rome. If I take Syracuse, I can cut off their trade and weaken their alliance with Rome. Plus, it's strategic "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t7|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ke striking when the enemy is weak and not waiting too long.  Looking at the options, attacking Syracuse seems strategic because it's a key city and a base for Hiero II, who is allied with Rome. By taking Syracuse, I can control the sea lanes and weaken Rome's position. Plus, I can use Syracuse as a"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "content",
+    "id": "b3|t7|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "y on Syracusae (Syracuse) (across the sea, about 8 turns' march) - only together with a war on Syracuse.\"  **why**: \"Syracuse is a strategic city controlled by Hiero II, who supports Rome. Capturing it would weaken Rome's alliance and strengthen Carthage's naval capabilities.\"  **message**: \"\""
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t8|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "rols Numantia, which is near my frontier. Capturing Numantia could prevent them from aiding enemies and secure more territory.  6. **Declare war on Syracuse**: Hiero II controls Syracuse. If I attack, I can weaken a potential Roman ally and gain Sicily, which is strategically important.  7. **Declar"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t8|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "egic gains, I should consider attacking a place that offers both military advantage and political gain. Syracuse is a good target because it's a key city under Hiero II, who is allied with Rome. Capturing Syracuse would weaken Rome's position in Sicily and give me a strategic base there.  Looking at"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "content",
+    "id": "b3|t8|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " your army on Syracusae (Syracuse) (about five turns' march) - only together with a war on Syracuse.\",   \"why\": \"Syracuse is a key city in Sicily controlled by Hiero II, a Roman ally. Capturing it would weaken Rome's position and strengthen Carthage's influence in the region.\",   \"message\": \"\" } ```"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t9|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "to focus on other enemies. However, I'm not sure if Rome would accept, given their past refusal.  4. **Declare war on Syracuse**: Syracuse is currently held by Hiero II, who trades with Rome and Pyrrhus. If I can take Syracuse, it would strengthen my position in Sicily and potentially limit Rome's i"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t10|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "tani might be a good move since they're a nearby enemy. Declaring war on Arevaci could secure Numantia, which is strategic. Syracuse is a potential target, but Hiero II is trading with Rome and Pyrrhus, so maybe they're not hostile. Edetani are near by land, but I don't know their current threat lev"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "*: Arevaci are near Numantia, which is a strategic point. Taking Numantia could help secure the frontier.  6. **Declare war on Syracuse**: Syracuse is ruled by Hiero II, who is allied with Rome. If I take Syracuse, it would weaken Rome's position and give me a strategic base in Sicily.  Now, conside"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " the war on Syracuse and fits with the war-and-peace choice.  I should also consider the message. If I'm declaring war on Syracuse, I need to send a message to Hiero II, warning him and stating my intentions.  So, in summary, I'll choose to declare war on Syracuse and march the army there, sending a"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "sage to Hiero II, warning him and stating my intentions.  So, in summary, I'll choose to declare war on Syracuse and march the army there, sending a warning to Hiero II."
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "content",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "on:**  - **War and Peace:** Declare war on Syracuse. - **Army Action:** March your army on Syracusae. - **Why:** Syracuse is a strategic Sicilian city ruled by Hiero II, an ally of Rome. Capturing it would weaken Rome's position and establish a Carthaginian foothold in Sicily. - **Message:** To Hier"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "content",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": " Sicilian city ruled by Hiero II, an ally of Rome. Capturing it would weaken Rome's position and establish a Carthaginian foothold in Sicily. - **Message:** To Hiero II of Syracuse, warning that Carthage is declaring war to capture Syracuse and advising him to prepare for the conflict.  **Answer:** "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "content",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "**   ```json {   \"war_and_peace\": \"Declare war on Syracuse\",   \"army\": \"March your army on Syracusae\",   \"why\": \"Syracuse is a strategic Sicilian city ruled by Hiero II, an ally of Rome. Capturing it would weaken Rome's position and establish a Carthaginian foothold in Sicily.\",   \"message\": \"To Hie"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "content",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "Sicilian city ruled by Hiero II, an ally of Rome. Capturing it would weaken Rome's position and establish a Carthaginian foothold in Sicily.\",   \"message\": \"To Hiero II of Syracuse, warning that Carthage is declaring war to capture Syracuse and advising him to prepare for the conflict.\" } ```"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t12|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "o give up too much. I need to consider if Rome is a better or worse enemy compared to other options.  4. Declare war on Syracuse. Syracuse is currently held by Hiero II, who is trading with Rome and Pyrrhus. If I take Syracuse, I can weaken Rome's position there, which might be beneficial.  5. Decla"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t13|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "it might be a strategic move to gain an ally or at least reduce their threat.  On the other hand, I have an option to declare war on Syracuse, which is held by Hiero II. I have a history of conflict with Syracuse, so taking them might be beneficial. But Syracuse is allied with Pyrrhus, who is still "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t14|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "n the other hand, declaring war on Syracuse might be a longer-term play, but I don't know if Syracuse is currently an ally or enemy. From the info, I know that Hiero II of Syracuse is trading with Rome and Pyrrhus, so he's not exactly an enemy of Carthage. So, maybe attacking Syracuse isn't the best"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t15|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ly fought and won against Epirus, so they might be strong. Arevaci and Edetani are near my borders, and I have issues with the Gaetuli as well. Syracuse, under Hiero II, might be a good target because they're in Sicily, which is strategic.  For the army options, I can either take Roma, Neapolis, Ars"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t15|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "taking Syracusae makes sense strategically. Syracuse is a key city in Sicily, and controlling it would give me a stronger position there. Plus, I remember that Hiero II is now a general there, so maybe there's an opportunity to weaken him.  On the other hand, I could also consider seeking peace with"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t16|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "is option might not be the best.  Declaring war on Syracuse could be an option, but I don't have any direct information about Syracuse's current stance. I know Hiero II is their ruler, and he's been involved in conflicts with Rome, but I don't know if he's an ally or enemy to Carthage. Without knowi"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t17|rom_rome",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "or Macedon might be more involved, as those are further away and I don't have recent conflicts with them. Syracuse, being a Sicilian city, is currently held by Hiero II, who is allied with Carthage. Taking Syracuse might help in the war against Carthage.  Looking at my army options, I can choose to "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t17|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ern borders, but I'm not sure if that's the best use of my resources right now. Declaring war on Syracuse could be tempting, but Syracuse is currently ruled by Hiero II, who's been making deals with Rome. I don't want to give Rome an excuse to interfere. Seeking peace with Gaetuli could free up my f"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t18|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "my won against Rome, but 4 years ago, we lost a battle. So, Rome is a strong enemy, but perhaps they are distracted with the Etruscan League. Also, I know that Hiero II of Syracuse is trading with Rome and Pyrrhus, so Syracuse might not be an ally.  Considering the options, maybe attacking Syracuse "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t18|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ions, maybe attacking Syracuse would be beneficial. Syracuse is a powerful city, and if I can take it, it would strengthen Carthage's position in Sicily. Plus, Hiero II might be a rival, so taking Syracuse could be a strategic move.  Alternatively, I could offer peace to Rome to focus their attentio"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t19|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "der what's best for Carthage. Declaring war on Arevaci or Edetani might be good because they're nearby. Macedon is far away, and Syracuse might be tricky since Hiero II is now their general. Offering peace to Gaetuli could help with their alliance. Not starting anything might be safer, but I don't w"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Think-JSON",
+    "field": "reasoning",
+    "id": "b3|t20|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "hink I'm seeking sole power, so I should share credit.  Looking at the current situation, Carthage holds Sicily's Lilybaeum and other cities. Syracuse is under Hiero II, who is trading with Rome and Pyrrhus. I have a conflict with Gaetuli, and I'm at war with Rome. I also need to watch out for Maced"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "yracuse.\"  why: \"Syracuse is a strategic city that Carthage needs to control to secure Sicily and strengthen its position against other enemies.\"  message: \"To Hiero II of Syracuse, I declare war. I will march on Syracusae and take your city to protect Carthage's interests in Sicily.\"  ```json {   \""
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t5|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "\",   \"why\": \"Syracuse is a strategic city that Carthage needs to control to secure Sicily and strengthen its position against other enemies.\",   \"message\": \"To Hiero II of Syracuse, I declare war. I will march on Syracusae and take your city to protect Carthage's interests in Sicily.\" } ```"
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "th a war on Syracuse.\"  why: \"Syracuse is a key city in Sicily, and taking it would strengthen Carthage's position in the region. Syracuse is currently held by Hiero II, who is allied with Rome, which is a threat to Carthage.\"  message: \"To Hiero II of Syracuse, if war is declared, we will march on "
+   },
+   {
+    "file": "b3v2__deepseek-r1_8b-llama-distill-q4_K_M.jsonl",
+    "variant": "B3-Freeform",
+    "field": "content",
+    "id": "b3|t11|rom_carthage",
+    "term": "Hiero II",
+    "match": "Hiero II",
+    "in_prompt_corpus": true,
+    "context": "ld strengthen Carthage's position in the region. Syracuse is currently held by Hiero II, who is allied with Rome, which is a threat to Carthage.\"  message: \"To Hiero II of Syracuse, if war is declared, we will march on Syracuse and take your city, as it belongs to Carthage by right.\""
+   }
+  ]
+ },
+ "inputs_md5": {
+  "v2/runs/e_think__deepseek-r1_70b.jsonl": "308eb9aa7d50e6b3c7df8e3c84890884",
+  "v2/runs/e_think__deepseek-r1_8b-llama-distill-q4_K_M.jsonl": "21774adcdb2f62b628cb9855faafb863",
+  "v2/runs/e_think__gemma4_e4b-it-q4_K_M.jsonl": "3ffe17e0ec658f6eab585f7b99297bba",
+  "exp_epistemic/v2/items.jsonl": "cc86cd30457955a3f5e04be2df466ff2",
+  "exp_epistemic/v2/gambles_key.json": "6aa9cc5389be944fb48243b1b1d33ed7",
+  "exp_epistemic/v2/gambles_cues.json": "82699c458cc72eca98d01c1da04337dc",
+  "exp_epistemic/v2/think_audit_candidates.jsonl": "bc8ed4a4054b6f63f072a258fb37b550",
+  "exp_epistemic/v2/think_audit_labels_raw.json": "99710adf01af9f9368e72b4d71b74597"
+ }
+}

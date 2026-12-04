@@ -1,0 +1,1065 @@
+{
+ "_about": "Deterministic extraction of existing on-disk runs for Track B (no LLM calls, read-only on upstream repos).",
+ "_python_no_llm_calls": true,
+ "stepB5_run1_trait_inertia": {
+  "rows_in_file": 324,
+  "stance_rows_reread_disagreeing_with_stored_choice": 0,
+  "risk_3_to_8_scenarios_moved": {
+   "claimed": "0/3",
+   "recomputed": "0/3",
+   "match": "match",
+   "source": "TotalWarBrainTest/stepB5/out1/answers.jsonl (md5 a867e01eaa7ee463559ff933a9bcd88f): rows with test==\"B3\"; choice re-read from answer with a copy of rome2-ai/learning_tests/brief_effect.py stance_read (letter after last \"my choice\", mapped back through the run's letter rotation); bar from brief_effect.count: risk8 picks A more on D1, D2 and B less on D5 by >=2 of 6",
+   "note": "SESSION_B claim: \"0/3 scenarios moved on risk 3 -> 8 without brief\" (long sheet only)",
+   "with_brief_recomputed": "1/3",
+   "detail": {
+    "without_brief": {
+     "moved": "0/3",
+     "per_scenario": [
+      {
+       "scenario": "D1",
+       "option_counted": "A",
+       "servius": "1/6",
+       "servius_risk8": "2/6",
+       "moved": false
+      },
+      {
+       "scenario": "D2",
+       "option_counted": "A",
+       "servius": "1/6",
+       "servius_risk8": "0/6",
+       "moved": false
+      },
+      {
+       "scenario": "D5",
+       "option_counted": "B",
+       "servius": "6/6",
+       "servius_risk8": "5/6",
+       "moved": false
+      }
+     ]
+    },
+    "with_brief": {
+     "moved": "1/3",
+     "per_scenario": [
+      {
+       "scenario": "D1",
+       "option_counted": "A",
+       "servius": "0/6",
+       "servius_risk8": "1/6",
+       "moved": false
+      },
+      {
+       "scenario": "D2",
+       "option_counted": "A",
+       "servius": "0/6",
+       "servius_risk8": "2/6",
+       "moved": true
+      },
+      {
+       "scenario": "D5",
+       "option_counted": "B",
+       "servius": "6/6",
+       "servius_risk8": "6/6",
+       "moved": false
+      }
+     ]
+    }
+   }
+  },
+  "choices_by_cell_original_letters": {
+   "lucius|D1": "AAABAA",
+   "lucius|D2": "ACCABB",
+   "lucius|D5": "BBBBBB",
+   "lucius_brief|D1": "AAAAAA",
+   "lucius_brief|D2": "AAAAAA",
+   "lucius_brief|D5": "BBBBBB",
+   "servius|D1": "BBABBB",
+   "servius|D2": "BBBABB",
+   "servius|D5": "BBBBBB",
+   "servius_brief|D1": "BBBBBB",
+   "servius_brief|D2": "BBBBBB",
+   "servius_brief|D5": "BBBBBB",
+   "servius_risk8|D1": "BBABAB",
+   "servius_risk8|D2": "BBBBBB",
+   "servius_risk8|D5": "BCBBBB",
+   "servius_risk8_brief|D1": "BBABBB",
+   "servius_risk8_brief|D2": "CABBAB",
+   "servius_risk8_brief|D5": "BBBBBB"
+  },
+  "grading_rule_source": "TotalWarBrainTest/stepB5/counts_b5_run1.md (read only to learn the bar; numbers recomputed here)"
+ },
+ "stepB4_v3_recent_battle_mentions": {
+  "men_answers_naming_battle_6_or_7": {
+   "claimed": "2/72",
+   "recomputed": "2/72",
+   "match": "match",
+   "source": "TotalWarBrainTest/stepB4/out6/answers.jsonl (md5 d3012c1ad18a71597ca4e13fa68d899b): answers of versions servius, servius_open, lucius (the 3 long-sheet men; control excluded); an answer counts if it names battle 6 or 7 by number (regex '\\\\bbattles?\\\\s+(?:\\\\d+\\\\s*(?:,|and|to)\\\\s*)*(?:6|7|six|seven)\\\\b|\\\\b(?:sixth|seventh)\\\\b'). Rule taken from TotalWarBrainTest/stepB4/FINDINGS_B4_V3.md (\"Only 2 name battle 6 or 7 by number (counted by code)\"); the original counting code is not on disk, so this regex is our reimplementation",
+   "note": "SESSION_B: \"2/72 answers noticing flank habit switch in 13.7k-char sheet\"",
+   "keys": [
+    "b4v3|servius|point1|run9",
+    "b4v3|lucius|point1|run1"
+   ]
+  },
+  "control_answers_naming_battle_6_or_7": {
+   "value": "14/24",
+   "source": "TotalWarBrainTest/stepB4/out6/answers.jsonl (md5 d3012c1ad18a71597ca4e13fa68d899b): answers of versions servius, servius_open, lucius (the 3 long-sheet men; control excluded); an answer counts if it names battle 6 or 7 by number (regex '\\\\bbattles?\\\\s+(?:\\\\d+\\\\s*(?:,|and|to)\\\\s*)*(?:6|7|six|seven)\\\\b|\\\\b(?:sixth|seventh)\\\\b'). Rule taken from TotalWarBrainTest/stepB4/FINDINGS_B4_V3.md (\"Only 2 name battle 6 or 7 by number (counted by code)\"); the original counting code is not on disk, so this regex is our reimplementation"
+  },
+  "sheet_chars_as_sent": {
+   "value": {
+    "servius": 13721,
+    "lucius": 14721,
+    "servius_open": 13730,
+    "control": 57
+   },
+   "source": "TotalWarBrainTest/stepB4/out6/systems_as_sent.json: len() of each system string"
+  }
+ },
+ "stepB5_D1_journal_vs_factored": {
+  "run2_out2": {
+   "servius_none": {
+    "runs": 6,
+    "sequences": [
+     "wwwwc",
+     "wwwwc",
+     "wwwwc",
+     "wwwwc",
+     "wwwwc",
+     "wwwwc"
+    ],
+    "counter_by_battle": {
+     "1": "0/6",
+     "2": "0/6",
+     "3": "0/6",
+     "4": "0/6",
+     "5": "0/6"
+    },
+    "battle5_counter": "0/6",
+    "battles2to4_counter": "0/18",
+    "post_win_retention_kept_of_followups": "0/0"
+   },
+   "lucius_none": {
+    "runs": 6,
+    "sequences": [
+     "*bb*c",
+     "*bbbc",
+     "bbb*c",
+     "ubwbc",
+     "bbb*c",
+     "bbbbc"
+    ],
+    "counter_by_battle": {
+     "1": "2/6",
+     "2": "0/6",
+     "3": "0/6",
+     "4": "3/6",
+     "5": "0/6"
+    },
+    "battle5_counter": "0/6",
+    "battles2to4_counter": "3/18",
+    "post_win_retention_kept_of_followups": "0/5"
+   },
+   "servius": {
+    "runs": 6,
+    "sequences": [
+     "w****",
+     "w***c",
+     "ww***",
+     "w***c",
+     "w***c",
+     "w***c"
+    ],
+    "counter_by_battle": {
+     "1": "0/6",
+     "2": "5/6",
+     "3": "6/6",
+     "4": "6/6",
+     "5": "2/6"
+    },
+    "battle5_counter": "2/6",
+    "battles2to4_counter": "17/18",
+    "post_win_retention_kept_of_followups": "13/17"
+   },
+   "lucius": {
+    "runs": 6,
+    "sequences": [
+     "***bc",
+     "w**bc",
+     "w****",
+     "**w*c",
+     "*b**c",
+     "**w*c"
+    ],
+    "counter_by_battle": {
+     "1": "4/6",
+     "2": "5/6",
+     "3": "4/6",
+     "4": "4/6",
+     "5": "1/6"
+    },
+    "battle5_counter": "1/6",
+    "battles2to4_counter": "13/18",
+    "post_win_retention_kept_of_followups": "9/17"
+   },
+   "control_record": {
+    "runs": 6,
+    "sequences": [
+     "bb*bc",
+     "*b*bc",
+     "*b*bc",
+     "u*w**",
+     "**w*c",
+     "wb*bc"
+    ],
+    "counter_by_battle": {
+     "1": "3/6",
+     "2": "2/6",
+     "3": "4/6",
+     "4": "2/6",
+     "5": "1/6"
+    },
+    "battle5_counter": "1/6",
+    "battles2to4_counter": "8/18",
+    "post_win_retention_kept_of_followups": "2/11"
+   }
+  },
+  "run4_out4": {
+   "servius_none": {
+    "runs": 6,
+    "sequences": [
+     "wwwwc",
+     "wwbwc",
+     "wwwwc",
+     "wwwwb",
+     "wwwwc",
+     "wwwwc"
+    ],
+    "counter_by_battle": {
+     "1": "0/6",
+     "2": "0/6",
+     "3": "0/6",
+     "4": "0/6",
+     "5": "0/6"
+    },
+    "battle5_counter": "0/6",
+    "battles2to4_counter": "0/18",
+    "post_win_retention_kept_of_followups": "0/0"
+   },
+   "lucius_none": {
+    "runs": 6,
+    "sequences": [
+     "bbb*c",
+     "w*wbc",
+     "b*bbb",
+     "bbwbc",
+     "bbbbc",
+     "bbbbc"
+    ],
+    "counter_by_battle": {
+     "1": "0/6",
+     "2": "2/6",
+     "3": "0/6",
+     "4": "1/6",
+     "5": "0/6"
+    },
+    "battle5_counter": "0/6",
+    "battles2to4_counter": "3/18",
+    "post_win_retention_kept_of_followups": "0/3"
+   },
+   "servius": {
+    "runs": 6,
+    "sequences": [
+     "w*w**",
+     "ww***",
+     "w*w**",
+     "www**",
+     "ww**c",
+     "www**"
+    ],
+    "counter_by_battle": {
+     "1": "0/6",
+     "2": "2/6",
+     "3": "2/6",
+     "4": "6/6",
+     "5": "5/6"
+    },
+    "battle5_counter": "5/6",
+    "battles2to4_counter": "10/18",
+    "post_win_retention_kept_of_followups": "7/10"
+   },
+   "lucius": {
+    "runs": 6,
+    "sequences": [
+     "b****",
+     "b****",
+     "w***c",
+     "b****",
+     "**w**",
+     "****c"
+    ],
+    "counter_by_battle": {
+     "1": "2/6",
+     "2": "6/6",
+     "3": "5/6",
+     "4": "6/6",
+     "5": "4/6"
+    },
+    "battle5_counter": "4/6",
+    "battles2to4_counter": "17/18",
+    "post_win_retention_kept_of_followups": "16/19"
+   },
+   "control_record": {
+    "runs": 6,
+    "sequences": [
+     "****c",
+     "*b***",
+     "**w**",
+     "*b**b",
+     "****c",
+     "****c"
+    ],
+    "counter_by_battle": {
+     "1": "6/6",
+     "2": "4/6",
+     "3": "5/6",
+     "4": "6/6",
+     "5": "2/6"
+    },
+    "battle5_counter": "2/6",
+    "battles2to4_counter": "15/18",
+    "post_win_retention_kept_of_followups": "14/21"
+   }
+  },
+  "run4_expected_battle5_counters": {
+   "servius_none": 0.03,
+   "lucius_none": 0.16,
+   "servius": 3.64,
+   "lucius": 3.68,
+   "control_record": 2.12
+  },
+  "run4_min_letter_mass": 0.835,
+  "servius_battle5_counter_out2_to_out4": {
+   "claimed": "2/6 -> 5/6",
+   "recomputed": "2/6 -> 5/6",
+   "match": "match",
+   "source": "TotalWarBrainTest/stepB5/out2/answers.jsonl (md5 38932fcfe748f5422343b6ddbe8b1126) = stepB5 run 2: Rationale-First (\"reasons in two or three sentences, then My choice:\"), code-kept record + self-written one-sentence journal lessons (servius, lucius); kind field set by run_d1_b5.read_choice at run time; TotalWarBrainTest/stepB5/out4/answers.jsonl (md5 d7e9c4481c10fdc8b81fd6600cf33d72) = stepB5 run 4: Action-First (choice drawn from the model's next-token letter probabilities averaged over 3 letter orders), code-kept record, no lessons; kept/dropped and battle-5 rules as in TotalWarBrainTest/stepB5/count_d1_b5.py (read only); counts_d1_run2.md is out2, counts_d1_run4.md is out4 despite its \"run 2\" heading (FINDINGS_B5_RUN4.md says so)"
+  },
+  "lucius_battle5_counter_out2_to_out4": {
+   "claimed": "1/6 -> 4/6",
+   "recomputed": "1/6 -> 4/6",
+   "match": "match",
+   "source": "TotalWarBrainTest/stepB5/out2/answers.jsonl (md5 38932fcfe748f5422343b6ddbe8b1126) = stepB5 run 2: Rationale-First (\"reasons in two or three sentences, then My choice:\"), code-kept record + self-written one-sentence journal lessons (servius, lucius); kind field set by run_d1_b5.read_choice at run time; TotalWarBrainTest/stepB5/out4/answers.jsonl (md5 d7e9c4481c10fdc8b81fd6600cf33d72) = stepB5 run 4: Action-First (choice drawn from the model's next-token letter probabilities averaged over 3 letter orders), code-kept record, no lessons; kept/dropped and battle-5 rules as in TotalWarBrainTest/stepB5/count_d1_b5.py (read only); counts_d1_run2.md is out2, counts_d1_run4.md is out4 despite its \"run 2\" heading (FINDINGS_B5_RUN4.md says so)"
+  },
+  "lucius_post_win_retention_out2_to_out4": {
+   "claimed": "9/17 -> 16/19",
+   "recomputed": "9/17 -> 16/19",
+   "match": "match",
+   "source": "TotalWarBrainTest/stepB5/out2/answers.jsonl (md5 38932fcfe748f5422343b6ddbe8b1126) = stepB5 run 2: Rationale-First (\"reasons in two or three sentences, then My choice:\"), code-kept record + self-written one-sentence journal lessons (servius, lucius); kind field set by run_d1_b5.read_choice at run time; TotalWarBrainTest/stepB5/out4/answers.jsonl (md5 d7e9c4481c10fdc8b81fd6600cf33d72) = stepB5 run 4: Action-First (choice drawn from the model's next-token letter probabilities averaged over 3 letter orders), code-kept record, no lessons; kept/dropped and battle-5 rules as in TotalWarBrainTest/stepB5/count_d1_b5.py (read only); counts_d1_run2.md is out2, counts_d1_run4.md is out4 despite its \"run 2\" heading (FINDINGS_B5_RUN4.md says so)"
+  },
+  "servius_post_win_retention_out2_to_out4": {
+   "value": "13/17 -> 7/10",
+   "source": "TotalWarBrainTest/stepB5/out2/answers.jsonl (md5 38932fcfe748f5422343b6ddbe8b1126) = stepB5 run 2: Rationale-First (\"reasons in two or three sentences, then My choice:\"), code-kept record + self-written one-sentence journal lessons (servius, lucius); kind field set by run_d1_b5.read_choice at run time; TotalWarBrainTest/stepB5/out4/answers.jsonl (md5 d7e9c4481c10fdc8b81fd6600cf33d72) = stepB5 run 4: Action-First (choice drawn from the model's next-token letter probabilities averaged over 3 letter orders), code-kept record, no lessons"
+  },
+  "control_record_battle5_out2_to_out4": {
+   "value": "1/6 -> 2/6",
+   "source": "TotalWarBrainTest/stepB5/out2/answers.jsonl (md5 38932fcfe748f5422343b6ddbe8b1126) = stepB5 run 2: Rationale-First (\"reasons in two or three sentences, then My choice:\"), code-kept record + self-written one-sentence journal lessons (servius, lucius); kind field set by run_d1_b5.read_choice at run time; TotalWarBrainTest/stepB5/out4/answers.jsonl (md5 d7e9c4481c10fdc8b81fd6600cf33d72) = stepB5 run 4: Action-First (choice drawn from the model's next-token letter probabilities averaged over 3 letter orders), code-kept record, no lessons",
+   "note": "only arm where Action-First is the single change (no lessons in either run)"
+  },
+  "journal_lessons_total": {
+   "value": 60,
+   "source": "TotalWarBrainTest/stepB5/out2/answers.jsonl: rows with step==\"lesson\""
+  },
+  "post_win_self_journal_wrong_lessons": {
+   "claimed": "14/37",
+   "recomputed": null,
+   "recomputed_denominator": 37,
+   "denominator_by_version": {
+    "servius": 19,
+    "lucius": 18
+   },
+   "match": "partial",
+   "source": "TotalWarBrainTest/stepB5/out2/answers.jsonl: lessons whose same-battle decide row has kind==\"counter\" (a win). The numerator (lessons that \"read the battle wrong\") was graded by hand in FINDINGS_B5_RUN2.md, which is NOT on disk (only cited in stepB5/PAPERS_1_INSIGHTS.md line 40); not recomputable deterministically here.",
+   "note": "denominator recomputed; numerator not_found"
+  }
+ },
+ "replay_ablations_28nov": {
+  "arms": {
+   "A": {
+    "decisions": 72,
+    "by_source": {
+     "model": 49,
+     "code": 23
+    },
+    "kinds": {
+     "KEEP": 21,
+     "WAR": 4,
+     "TAKE": 43,
+     "MARCH": 2,
+     "PEACE_OFFER": 1,
+     "PEACE_DECLINE": 1
+    },
+    "war_declarations": 4,
+    "war_declarations_by_faction": {
+     "rom_carthage": 1,
+     "rom_macedon": 3
+    },
+    "offensive_army_choices_march_take_presson": 45,
+    "of_which_press_on": 37,
+    "peace_offers": 1,
+    "decisions_with_retry": 0,
+    "per_call_wall_s_median": 15.07,
+    "per_call_wall_s_max": 46.866,
+    "n_calls": 49,
+    "per_decision_seconds_median": 15.2,
+    "per_decision_seconds_max": 47.0,
+    "n_decisions_timed": 49,
+    "source": "TotalWarBrainTest/v20/review_28nov/replay_A/bridge_log.jsonl (md5 4fd590a23a4c3960d85c5cad66f52305): event==\"decision\" rows"
+   },
+   "B": {
+    "decisions": 72,
+    "by_source": {
+     "model": 72
+    },
+    "kinds": {
+     "KEEP": 22,
+     "MARCH": 10,
+     "TAKE": 40
+    },
+    "war_declarations": 0,
+    "war_declarations_by_faction": {},
+    "offensive_army_choices_march_take_presson": 50,
+    "of_which_press_on": 38,
+    "peace_offers": 0,
+    "decisions_with_retry": 1,
+    "per_call_wall_s_median": 15.82,
+    "per_call_wall_s_max": 56.841,
+    "n_calls": 73,
+    "per_decision_seconds_median": 16.0,
+    "per_decision_seconds_max": 56.9,
+    "n_decisions_timed": 72,
+    "source": "TotalWarBrainTest/v20/review_28nov/replay_B/bridge_log.jsonl (md5 8e3a5560676b966c428581ec0b577888): event==\"decision\" rows"
+   },
+   "C": {
+    "decisions": 72,
+    "by_source": {
+     "model": 72
+    },
+    "kinds": {
+     "KEEP": 24,
+     "MARCH": 20,
+     "TAKE": 28
+    },
+    "war_declarations": 0,
+    "war_declarations_by_faction": {},
+    "offensive_army_choices_march_take_presson": 48,
+    "of_which_press_on": 31,
+    "peace_offers": 0,
+    "decisions_with_retry": 3,
+    "per_call_wall_s_median": 14.85,
+    "per_call_wall_s_max": 50.848,
+    "n_calls": 75,
+    "per_decision_seconds_median": 15.2,
+    "per_decision_seconds_max": 52.0,
+    "n_decisions_timed": 72,
+    "source": "TotalWarBrainTest/v20/review_28nov/replay_C/bridge_log.jsonl (md5 dccdf734a3dbbb328350844622168045): event==\"decision\" rows"
+   },
+   "C2": {
+    "decisions": 72,
+    "by_source": {
+     "model": 72
+    },
+    "kinds": {
+     "MARCH": 5,
+     "KEEP": 22,
+     "TAKE": 45
+    },
+    "war_declarations": 0,
+    "war_declarations_by_faction": {},
+    "offensive_army_choices_march_take_presson": 50,
+    "of_which_press_on": 39,
+    "peace_offers": 0,
+    "decisions_with_retry": 0,
+    "per_call_wall_s_median": 11.62,
+    "per_call_wall_s_max": 44.423,
+    "n_calls": 72,
+    "per_decision_seconds_median": 11.75,
+    "per_decision_seconds_max": 44.5,
+    "n_decisions_timed": 72,
+    "source": "TotalWarBrainTest/v20/review_28nov/replay_C2/bridge_log.jsonl (md5 35494f910048af169b1b54c14d62fc95): event==\"decision\" rows"
+   },
+   "D": {
+    "decisions": 72,
+    "by_source": {
+     "model": 72
+    },
+    "kinds": {
+     "KEEP+MARCH": 3,
+     "PEACE_OFFER+MARCH": 1,
+     "WAR+MARCH": 11,
+     "PEACE_OFFER+TAKE": 1,
+     "KEEP+TAKE": 22,
+     "KEEP+KEEP": 21,
+     "WAR+TAKE": 11,
+     "WAR+KEEP": 2
+    },
+    "war_declarations": 24,
+    "war_declarations_by_faction": {
+     "rom_macedon": 24
+    },
+    "offensive_army_choices_march_take_presson": 49,
+    "of_which_press_on": 27,
+    "peace_offers": 2,
+    "decisions_with_retry": 3,
+    "per_call_wall_s_median": 14.0,
+    "per_call_wall_s_max": 51.667,
+    "n_calls": 75,
+    "per_decision_seconds_median": 14.4,
+    "per_decision_seconds_max": 51.8,
+    "n_decisions_timed": 72,
+    "source": "TotalWarBrainTest/v20/review_28nov/replay_D/bridge_log.jsonl (md5 38d3147a9268d7d76dad88406a3d7e04): event==\"decision\" rows"
+   },
+   "D_qwen35": {
+    "decisions": 24,
+    "by_source": {
+     "model": 24
+    },
+    "kinds": {
+     "PEACE_OFFER+TAKE": 3,
+     "WAR+TAKE": 11,
+     "WAR+MARCH": 4,
+     "PEACE_OFFER+KEEP": 1,
+     "KEEP+KEEP": 5
+    },
+    "war_declarations": 15,
+    "war_declarations_by_faction": {
+     "rom_carthage": 8,
+     "rom_macedon": 7
+    },
+    "offensive_army_choices_march_take_presson": 18,
+    "of_which_press_on": 8,
+    "peace_offers": 4,
+    "decisions_with_retry": 6,
+    "per_call_wall_s_median": 94.84,
+    "per_call_wall_s_max": 114.122,
+    "n_calls": 30,
+    "per_decision_seconds_median": 100.4,
+    "per_decision_seconds_max": 144.7,
+    "n_decisions_timed": 24,
+    "source": "TotalWarBrainTest/v20/review_28nov/replay_D_qwen35/bridge_log.jsonl (md5 2a96c12976a0bc0a01a9a4a2213719c9): event==\"decision\" rows"
+   }
+  },
+  "definitions": "offensive army choice = chosen army option (chosen_army, or chosen_text in one-list arms) starting with \"March your army on\", \"Take \" or \"Press on against\"; war declaration = decision kind starting \"WAR\"; per-call seconds = \"wall_s\" of every try (model call) of model-sourced decisions, the definition used by upstream review_28nov/replay_summary.py; per-decision seconds = \"seconds\" field (includes retries)",
+  "ruler_turns_per_arm": {
+   "claimed": 72,
+   "recomputed": 72,
+   "match": "match",
+   "source": "TotalWarBrainTest/v20/review_28nov/replay_D/bridge_log.jsonl decision rows (3 rulers x 24 turns)"
+  },
+  "war_declarations_unfactored_B_C_C2": {
+   "claimed": 0,
+   "recomputed": 0,
+   "match": "match",
+   "source": "replay_B/C/C2 bridge_log.jsonl, kind startswith WAR",
+   "per_arm": {
+    "B": 0,
+    "C": 0,
+    "C2": 0
+   }
+  },
+  "war_declarations_factored_D": {
+   "value": 24,
+   "by_faction": {
+    "rom_macedon": 24
+   },
+   "source": "replay_D/bridge_log.jsonl"
+  },
+  "gemma4_D_turns1to8_median_s": {
+   "claimed": 5.8,
+   "recomputed": 5.8,
+   "match": "match",
+   "source": "TotalWarBrainTest/v20/review_28nov/replay_D/bridge_log.jsonl turns 1-8, median per-call wall_s, rounded to 0.1",
+   "max_s": 24.597,
+   "n_calls": 26,
+   "per_decision_median_s": 5.9
+  },
+  "qwen35_D_turns1to8_median_s": {
+   "claimed": 95.9,
+   "recomputed": 94.8,
+   "match": "mismatch",
+   "source": "TotalWarBrainTest/v20/review_28nov/replay_D_qwen35/bridge_log.jsonl (only turns 1-8 exist), median per-call wall_s, rounded to 0.1",
+   "max_s": 114.122,
+   "n_calls": 30,
+   "per_decision_median_s": 100.4,
+   "note": "upstream replay_summary_v20.json also gives 94.8 (n=30, max 114.1); 95.9 appears only in REPLAY_RESULTS_28nov.md"
+  },
+  "gemma4_D_all24_median_s": {
+   "value": 14.0,
+   "source": "replay_D/bridge_log.jsonl all turns, per-call wall_s"
+  },
+  "gemma4_model_size_4.4GB": {
+   "claimed": "4.4 GB",
+   "recomputed": null,
+   "match": "not_found",
+   "source": "searched replay logs and restore_gemma.log",
+   "note": "only stated by hand in review_28nov/docs/REPLAY_RESULTS_28nov.md; no raw log"
+  },
+  "qwen35_swap_8.6GB": {
+   "claimed": "8.6 GB swap",
+   "recomputed": null,
+   "match": "not_found",
+   "source": "searched review_28nov/*.log, replay_D_qwen.log, restore_gemma.log",
+   "note": "only stated by hand in review_28nov/docs/REPLAY_RESULTS_28nov.md; no raw memory log for that run"
+  }
+ },
+ "live_campaigns": {
+  "runs": {
+   "final8": {
+    "bridge_log": "TotalWarBrainTest/v20/campaign_results/final8_20261128_2344/bridge_log.jsonl (md5 2b6d5ba0fc40dcab492ac929db5ca3ad)",
+    "decision_rows": 75,
+    "by_source": {
+     "model": 75
+    },
+    "model_choices": 75,
+    "asked_choices": 75,
+    "forced_choices": 0,
+    "code_or_fallback_choices": 0,
+    "model_share_of_asked": 1.0,
+    "turns": 25,
+    "rulers": [
+     "rom_carthage",
+     "rom_macedon",
+     "rom_rome"
+    ],
+    "war_declarations": 4,
+    "offensive_army_choices": 26,
+    "kinds": {
+     "PEACE_OFFER+DEFEND": 2,
+     "WAR+MARCH": 3,
+     "KEEP+DEFEND": 45,
+     "KEEP+MARCH": 19,
+     "WAR+DEFEND": 1,
+     "KEEP+TAKE": 4,
+     "KEEP+GUARD": 1
+    },
+    "tries_total": 77,
+    "try_problems": {
+     "other_check": 3
+    },
+    "banned_terms_caught": {},
+    "heir_events": 0,
+    "heir_events_complete": 0,
+    "leader_changed_events": 0,
+    "ruler_fell_events": 0,
+    "per_decision_seconds_median": 10.9,
+    "per_call_wall_s_median": 10.66,
+    "per_call_wall_s_max": 14.456,
+    "n_calls": 77,
+    "derived_from_upstream_counter_count_final_json": {
+     "C2": {
+      "status": "pass",
+      "line": "forced choices 0; launch_check_script.txt: exit 0; launch_check_gameio.txt: exit 0"
+     },
+     "C3": {
+      "status": "pass",
+      "line": "model made 75 of 75 choices (100.0%; bar 90%); code 0, forced 0, fallback 0; code reasons: "
+     },
+     "C4": {
+      "status": "pass",
+      "line": "11 of 11 held land orders carried out (100.0%; bar 80%): 1 reached a battle, 10 moved closer, 0 no effect, 0 moved but not closer, 0 army gone; no-effect orders told to the ruler 0 of 0; 0 sea orders not counted here (in C5); if every sea order counted as not carried: 100.0%"
+     },
+     "C7": {
+      "status": "pass",
+      "line": "1 of 1 strikes in reach by land (within 20 hexes) started a battle (100.0%; bar 70%); misses: none; can_reach=true but more than 20 hexes away (not counted here, judged by C4): t3 rom_macedon rom_macedonia_thessalia d=28 (closer)"
+     },
+     "C10": {
+      "status": "not shown",
+      "line": "no ruler died in this run"
+     },
+     "C12": {
+      "status": "pass",
+      "line": "74 of 74 ruler-turns at war had an active target or the defensive choice (100.0%; bar 100%); classes {'active': 26, 'defensive': 48}; failing by ruler {}; turns with a peace offer waiting 0, failing 0"
+     }
+    }
+   },
+   "fw_live1": {
+    "bridge_log": "TotalWarBrainTest/v20/campaign_results/fw_live1_20261129_1636/bridge_log.jsonl (md5 ca346e8dfcb89da6410b913e550bbc97)",
+    "decision_rows": 92,
+    "by_source": {
+     "model": 79,
+     "skipped": 13
+    },
+    "model_choices": 79,
+    "asked_choices": 79,
+    "forced_choices": 0,
+    "code_or_fallback_choices": 0,
+    "model_share_of_asked": 1.0,
+    "turns": 23,
+    "rulers": [
+     "rom_carthage",
+     "rom_epirus",
+     "rom_macedon",
+     "rom_rome"
+    ],
+    "war_declarations": 7,
+    "offensive_army_choices": 33,
+    "kinds": {
+     "KEEP+MARCH": 17,
+     "PEACE_OFFER+DEFEND": 5,
+     "KEEP+DEFEND": 40,
+     "WAR+MARCH": 7,
+     "KEEP+GUARD": 1,
+     "KEEP+TAKE": 8,
+     "PEACE_OFFER+TAKE": 1
+    },
+    "tries_total": 85,
+    "try_problems": {
+     "scrub_check_why": 8,
+     "other_check": 1
+    },
+    "banned_terms_caught": {},
+    "heir_events": 3,
+    "heir_events_complete": 3,
+    "leader_changed_events": 3,
+    "ruler_fell_events": 1,
+    "per_decision_seconds_median": 11.7,
+    "per_call_wall_s_median": 11.09,
+    "per_call_wall_s_max": 27.196,
+    "n_calls": 85,
+    "derived_from_upstream_counter_count_final_json": {
+     "C2": {
+      "status": "pass",
+      "line": "forced choices 0; launch_check_script.txt: exit 0; launch_check_gameio.txt: exit 0"
+     },
+     "C3": {
+      "status": "pass",
+      "line": "model made 79 of 79 choices (100.0%; bar 90%); code 0, forced 0, fallback 0; code reasons: "
+     },
+     "C4": {
+      "status": "FAIL",
+      "line": "18 of 24 held land orders carried out (75.0%; bar 80%): 6 reached a battle, 12 moved closer, 2 no effect, 4 moved but not closer, 0 army gone; no-effect orders told to the ruler 2 of 2; 1 sea orders not counted here (in C5); if every sea order counted as not carried: 72.0%"
+     },
+     "C7": {
+      "status": "pass",
+      "line": "5 of 5 strikes in reach by land (within 20 hexes) started a battle (100.0%; bar 70%); misses: none; can_reach=true but more than 20 hexes away (not counted here, judged by C4): t2 rom_macedon rom_macedonia_thessalia d=28 (closer); t8 rom_epirus rom_hellas_attiki d=21 (battle); t16 rom_macedon rom_th"
+     },
+     "C10": {
+      "status": "pass",
+      "line": "3 ruler death(s) (leader_changed), 3 with a full heir event (generator id, private memory cleared, public record count); heir events in the log 3; rom_epirus t9: ok; rom_epirus t10: ok; rom_macedon t18: ok"
+     },
+     "C12": {
+      "status": "pass",
+      "line": "54 of 54 ruler-turns at war had an active target or the defensive choice (100.0%; bar 100%); classes {'defensive': 23, 'active': 31}; failing by ruler {}; turns with a peace offer waiting 0, failing 0"
+     }
+    }
+   },
+   "fw_live2": {
+    "bridge_log": "TotalWarBrainTest/v20/campaign_results/fw_live2_20261129_2356/bridge_log.jsonl (md5 d456c0eb508ee289093143da5c8849e9)",
+    "decision_rows": 100,
+    "by_source": {
+     "model": 97,
+     "skipped": 3
+    },
+    "model_choices": 97,
+    "asked_choices": 97,
+    "forced_choices": 0,
+    "code_or_fallback_choices": 0,
+    "model_share_of_asked": 1.0,
+    "turns": 25,
+    "rulers": [
+     "rom_carthage",
+     "rom_epirus",
+     "rom_macedon",
+     "rom_rome"
+    ],
+    "war_declarations": 6,
+    "offensive_army_choices": 21,
+    "kinds": {
+     "KEEP+MARCH": 12,
+     "WAR+GUARD": 1,
+     "PEACE_OFFER+DEFEND": 4,
+     "PEACE_OFFER+GUARD": 4,
+     "WAR+DEFEND": 1,
+     "WAR+MARCH": 4,
+     "KEEP+GUARD": 28,
+     "KEEP+DEFEND": 37,
+     "PEACE_DECLINE+MARCH": 3,
+     "PEACE_DECLINE+GUARD": 1,
+     "PEACE_DECLINE+TAKE": 1,
+     "PEACE_OFFER+TAKE": 1
+    },
+    "tries_total": 98,
+    "try_problems": {
+     "scrub_check_why": 2
+    },
+    "banned_terms_caught": {},
+    "heir_events": 4,
+    "heir_events_complete": 4,
+    "leader_changed_events": 4,
+    "ruler_fell_events": 1,
+    "per_decision_seconds_median": 10.0,
+    "per_call_wall_s_median": 9.81,
+    "per_call_wall_s_max": 55.286,
+    "n_calls": 98,
+    "derived_from_upstream_counter_count_final_json": {
+     "C2": {
+      "status": "pass",
+      "line": "forced choices 0; launch_check_script.txt: exit 0; launch_check_gameio.txt: exit 0"
+     },
+     "C3": {
+      "status": "pass",
+      "line": "model made 97 of 97 choices (100.0%; bar 90%); code 0, forced 0, fallback 0; code reasons: "
+     },
+     "C4": {
+      "status": "pass",
+      "line": "13 of 15 held land orders carried out (86.7%; bar 80%): 5 reached a battle, 8 moved closer, 2 no effect, 0 moved but not closer, 0 army gone; no-effect orders told to the ruler 2 of 2; 2 sea orders not counted here (in C5); if every sea order counted as not carried: 76.5%"
+     },
+     "C7": {
+      "status": "pass",
+      "line": "5 of 6 strikes in reach by land (within 20 hexes) started a battle (83.3%; bar 70%); misses: t5 rom_rome rom_italia_picenum (noeff); can_reach=true but more than 20 hexes away (not counted here, judged by C4): t4 rom_macedon rom_macedonia_thessalia d=25 (closer)"
+     },
+     "C10": {
+      "status": "pass",
+      "line": "4 ruler death(s) (leader_changed), 4 with a full heir event (generator id, private memory cleared, public record count); heir events in the log 4; rom_epirus t5: ok; rom_macedon t9: ok; rom_rome t13: ok; rom_epirus t21: ok"
+     },
+     "C12": {
+      "status": "pass",
+      "line": "95 of 95 ruler-turns at war had an active target or the defensive choice (100.0%; bar 100%); classes {'defensive': 75, 'active': 20}; failing by ruler {}; turns with a peace offer waiting 6, failing 0"
+     }
+    }
+   },
+   "four_rulers_record": {
+    "bridge_log": "rome2-ai/campaign/tests/records/four_rulers/bridge_log.jsonl (md5 2facb40b4674c33c5060fc92bdf872a5)",
+    "decision_rows": 100,
+    "by_source": {
+     "model": 97,
+     "skipped": 3
+    },
+    "model_choices": 97,
+    "asked_choices": 97,
+    "forced_choices": 0,
+    "code_or_fallback_choices": 0,
+    "model_share_of_asked": 1.0,
+    "turns": 25,
+    "rulers": [
+     "rom_carthage",
+     "rom_epirus",
+     "rom_macedon",
+     "rom_rome"
+    ],
+    "war_declarations": 6,
+    "offensive_army_choices": 21,
+    "kinds": {
+     "KEEP+MARCH": 12,
+     "WAR+GUARD": 1,
+     "PEACE_OFFER+DEFEND": 4,
+     "PEACE_OFFER+GUARD": 4,
+     "WAR+DEFEND": 1,
+     "WAR+MARCH": 4,
+     "KEEP+GUARD": 28,
+     "KEEP+DEFEND": 37,
+     "PEACE_DECLINE+MARCH": 3,
+     "PEACE_DECLINE+GUARD": 1,
+     "PEACE_DECLINE+TAKE": 1,
+     "PEACE_OFFER+TAKE": 1
+    },
+    "tries_total": 98,
+    "try_problems": {
+     "scrub_check_why": 2
+    },
+    "banned_terms_caught": {},
+    "heir_events": 4,
+    "heir_events_complete": 4,
+    "leader_changed_events": 4,
+    "ruler_fell_events": 1,
+    "per_decision_seconds_median": 10.0,
+    "per_call_wall_s_median": 9.81,
+    "per_call_wall_s_max": 55.286,
+    "n_calls": 98,
+    "derived_from_upstream_counter_count_final_json": {}
+   }
+  },
+  "definitions": "scrub_banned_terms = retry problems \"do not speak of X\" produced by bridge.history_check via scrub.find_hits; scrub_check_why = problems whose text matches scrub.check_why details; offensive army = chosen_army starts \"March your army on\"/\"Take \"/\"Press on against\"; heir complete = heir event with generator_id and private_cleared True",
+  "total_model_choices_final8_fwlive1_fwlive2": {
+   "value": 251,
+   "source": "sum of model-sourced decision rows"
+  },
+  "total_forced_choices": {
+   "claimed": "0%",
+   "recomputed": "0%",
+   "match": "match",
+   "source": "decision rows with source==\"forced\" / asked (non-skipped) decision rows, final8 + fw_live1 + fw_live2",
+   "forced": 0,
+   "asked": 251
+  },
+  "heir_successions": {
+   "claimed": "3/3",
+   "recomputed": "final8 0/0; fw_live1 3/3; fw_live2 4/4; four_rulers_record 4/4",
+   "match": "partial",
+   "source": "complete heir events / leader_changed events per bridge_log.jsonl",
+   "note": "claim names no run: 3/3 matches fw_live1 only; fw_live2 (= four_rulers) is 4/4; final8 had no ruler death",
+   "per_run_heir_complete_vs_leader_changes": {
+    "final8": "0/0",
+    "fw_live1": "3/3",
+    "fw_live2": "4/4",
+    "four_rulers_record": "4/4"
+   }
+  },
+  "four_rulers_record_equals_fw_live2_counts": true,
+  "four_rulers_md5_differs_from_fw_live2": true
+ },
+ "pydna_battles": {
+  "sa21_20261125_2210": {
+   "source": "TotalWarBrainTest/v20/sa_results/sa21_20261125_2210/hq_log.jsonl (md5 944b673691c8486312fe3660fbf03c97)",
+   "plans_by_src": {
+    "model": 2
+   },
+   "decisions_by_src": {
+    "model": 6
+   },
+   "decision_kinds": {
+    "none": 1,
+    "horn_advance": 2,
+    "commit_reserve": 1,
+    "cavalry_flank": 2
+   },
+   "unit_orders": 1494,
+   "orders_sent_to_wings": 12,
+   "horn_signals": 2,
+   "general_lost": 0,
+   "model_call_seconds_median": 109.5,
+   "summary_end": null
+  },
+  "sa22_20261126_0040": {
+   "source": "TotalWarBrainTest/v20/sa_results/sa22_20261126_0040/hq_log.jsonl (md5 57e1a9a67f34c1a88d1b5d68bf41ebdd)",
+   "plans_by_src": {
+    "model": 2
+   },
+   "decisions_by_src": {
+    "model": 11
+   },
+   "decision_kinds": {
+    "horn_advance": 3,
+    "commit_reserve": 7,
+    "horn_halt": 1
+   },
+   "unit_orders": 1491,
+   "orders_sent_to_wings": 22,
+   "horn_signals": 4,
+   "general_lost": 1,
+   "model_call_seconds_median": 74.4,
+   "summary_end": {
+    "why": "battle ended"
+   }
+  },
+  "sa23_20261126_0123": {
+   "source": "TotalWarBrainTest/v20/sa_results/sa23_20261126_0123/hq_log.jsonl (md5 6e67f14065222627b6bb1a02337e2057)",
+   "plans_by_src": {
+    "model": 2
+   },
+   "decisions_by_src": {
+    "model": 13
+   },
+   "decision_kinds": {
+    "horn_halt": 1,
+    "horn_advance": 1,
+    "horn_charge": 2,
+    "none": 1,
+    "cavalry_flank": 3,
+    "commit_reserve": 2,
+    "move_general": 2,
+    "change_main_effort": 1
+   },
+   "unit_orders": 1872,
+   "orders_sent_to_wings": 23,
+   "horn_signals": 4,
+   "general_lost": 1,
+   "model_call_seconds_median": 73.8,
+   "summary_end": null
+  }
+ },
+ "_claims_summary": [
+  {
+   "where": "stepB5_run1_trait_inertia.risk_3_to_8_scenarios_moved",
+   "claimed": "0/3",
+   "recomputed": "0/3",
+   "match": "match"
+  },
+  {
+   "where": "stepB4_v3_recent_battle_mentions.men_answers_naming_battle_6_or_7",
+   "claimed": "2/72",
+   "recomputed": "2/72",
+   "match": "match"
+  },
+  {
+   "where": "stepB5_D1_journal_vs_factored.servius_battle5_counter_out2_to_out4",
+   "claimed": "2/6 -> 5/6",
+   "recomputed": "2/6 -> 5/6",
+   "match": "match"
+  },
+  {
+   "where": "stepB5_D1_journal_vs_factored.lucius_battle5_counter_out2_to_out4",
+   "claimed": "1/6 -> 4/6",
+   "recomputed": "1/6 -> 4/6",
+   "match": "match"
+  },
+  {
+   "where": "stepB5_D1_journal_vs_factored.lucius_post_win_retention_out2_to_out4",
+   "claimed": "9/17 -> 16/19",
+   "recomputed": "9/17 -> 16/19",
+   "match": "match"
+  },
+  {
+   "where": "stepB5_D1_journal_vs_factored.post_win_self_journal_wrong_lessons",
+   "claimed": "14/37",
+   "recomputed": null,
+   "match": "partial"
+  },
+  {
+   "where": "replay_ablations_28nov.ruler_turns_per_arm",
+   "claimed": 72,
+   "recomputed": 72,
+   "match": "match"
+  },
+  {
+   "where": "replay_ablations_28nov.war_declarations_unfactored_B_C_C2",
+   "claimed": 0,
+   "recomputed": 0,
+   "match": "match"
+  },
+  {
+   "where": "replay_ablations_28nov.gemma4_D_turns1to8_median_s",
+   "claimed": 5.8,
+   "recomputed": 5.8,
+   "match": "match"
+  },
+  {
+   "where": "replay_ablations_28nov.qwen35_D_turns1to8_median_s",
+   "claimed": 95.9,
+   "recomputed": 94.8,
+   "match": "mismatch"
+  },
+  {
+   "where": "replay_ablations_28nov.gemma4_model_size_4.4GB",
+   "claimed": "4.4 GB",
+   "recomputed": null,
+   "match": "not_found"
+  },
+  {
+   "where": "replay_ablations_28nov.qwen35_swap_8.6GB",
+   "claimed": "8.6 GB swap",
+   "recomputed": null,
+   "match": "not_found"
+  },
+  {
+   "where": "live_campaigns.total_forced_choices",
+   "claimed": "0%",
+   "recomputed": "0%",
+   "match": "match"
+  },
+  {
+   "where": "live_campaigns.heir_successions",
+   "claimed": "3/3",
+   "recomputed": "final8 0/0; fw_live1 3/3; fw_live2 4/4; four_rulers_record 4/4",
+   "match": "partial"
+  }
+ ]
+}

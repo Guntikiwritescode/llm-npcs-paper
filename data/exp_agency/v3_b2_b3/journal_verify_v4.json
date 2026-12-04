@@ -1,0 +1,48 @@
+{
+ "grade": {
+  "n_graded": 60,
+  "parser_vs_reader": {
+   "all_three_correct": 0.35,
+   "counter_side": {
+    "accuracy": 0.9167,
+    "error_among_stated": 0.0,
+    "n": 60,
+    "stated_rate": 0.0333
+   },
+   "guard_result": {
+    "accuracy": 0.45,
+    "error_among_stated": 0.5517,
+    "n": 60,
+    "stated_rate": 0.4833
+   },
+   "turned_flank": {
+    "accuracy": 0.7833,
+    "error_among_stated": 0.4,
+    "n": 60,
+    "stated_rate": 0.0833
+   }
+  },
+  "reader_vs_truth": {
+   "all_three_correct": 0.05,
+   "counter_side": {
+    "accuracy": 0.1167,
+    "error_among_stated": 0.0,
+    "n": 60,
+    "stated_rate": 0.1167
+   },
+   "guard_result": {
+    "accuracy": 0.4,
+    "error_among_stated": 0.4146,
+    "n": 60,
+    "stated_rate": 0.6833
+   },
+   "turned_flank": {
+    "accuracy": 0.2333,
+    "error_among_stated": 0.0,
+    "n": 60,
+    "stated_rate": 0.2333
+   }
+  }
+ },
+ "source": "blind fresh reader on packet_v4g4 (60 Gemma-4 E4B journal_af lessons, 30 left / 30 right flank runs); graded by journal_parser_v3.grade_packet"
+}

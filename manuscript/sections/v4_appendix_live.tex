@@ -1,0 +1,24 @@
+\section{Live Runs and the Replayed Ablation}
+\label{app:live}
+
+\paragraph{Sources.} Every live count is recomputed by a script that makes no model calls from the decision rows of the game bridge log of each campaign and the headquarters log of each battle, each identified by its md5 (released with the paper). A decision is \emph{asked} when the bridge requested a choice from the agent; it is model-made when the chosen option came from the model's answer, as opposed to a forced, code-made or fallback choice. Skipped rows (a ruler with nothing to decide) are not asked.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/v4_live_runs}
+\caption{Live campaigns with Gemma-4 E4B. Decisions: model-made of asked (all asked decisions were model-made). War-turn targets: ruler-turns at war that held an active target or chose defense. Land strikes: strikes within 20 map distance units by land that started a battle. Successions: ruler deaths followed by a complete heir event (new character generated, private memory cleared, public record kept).}
+\label{tab:liveruns}
+\end{table}
+
+\paragraph{Campaigns.} Table~\ref{tab:liveruns} lists the three campaigns. Median time per decision was \nm{v4-live-a-dec-s}, \nm{v4-live-b-dec-s} and \nm{v4-live-c-dec-s}\,s, including the checker and any retry. Of \nm{v4-live-landorder-n} land orders that the bridge could follow to their end, \nm{v4-live-landorder-k} reached a battle or ended closer to the target; the rest had no effect or moved the army without closing in, and the bridge reported each no-effect order back to the ruler on the next turn.
+
+\paragraph{Battles of Pydna.} In each battle a headquarters agent wrote a battle plan (two per battle in the logs, counted apart from the later decisions) and then, at intervals, chose among orders such as advancing a wing, committing the reserve, a cavalry flank, a general charge or halt, moving the general and changing the main effort. Wing scripts turned each order into unit commands. The three battles produced \nm{v4-pydna-a-decisions}, \nm{v4-pydna-b-decisions} and \nm{v4-pydna-c-decisions} model decisions and \nm{v4-pydna-a-orders}, \nm{v4-pydna-b-orders} and \nm{v4-pydna-c-orders} unit orders. The longer headquarters prompt made each call slower than a campaign call.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/v4_replay_arms}
+\caption{Replayed campaign ablation on the same logged turns (three rulers, turns 1 to 24; the Qwen3.5 9B arm covers turns 1 to 8). Model-made: decisions whose choice came from the model. Wars: decisions that declared war. Offensive army: army choices that march on, take or press on against a target. Median per-call wall time.}
+\label{tab:replay}
+\end{table}
+
+\paragraph{Replayed ablation.} Table~\ref{tab:replay} gives every arm. Design A, a one-list prompt with a code fallback, fell back to code for \nm{v4-rp-a-code} of \nm{v4-rp-a-turns} decisions, so its \nm{v4-rp-a-wars} war declarations need not all be the model's. Designs B, C and C2 are three replays of single-list prompt variants, pooled in the main text as the plain one-list designs; none declared war. Design D factors diplomacy and army moves into two lists. Its \nm{v4-rp-d-wars} war declarations all came from one ruler, Macedon; the replay therefore shows that factoring makes war reachable, and the live runs, with \nm{v4-live-wars} declarations across \nm{v4-live-choices} decisions, show how often the deployed agent used it. The Qwen3.5 9B arm ran the factored design on turns 1 to 8 only; its median call took \nm{v4-rp-q-early-s}\,s against \nm{v4-rp-g-early-s}\,s for Gemma-4 E4B on the same turns, too slow to play a campaign turn by turn beside the game.

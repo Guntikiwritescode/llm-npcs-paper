@@ -1,0 +1,9 @@
+\begin{tabular}{@{}p{0.30\linewidth}p{0.64\linewidth}@{}}
+\toprule
+Run set & Measured on the logged runs \\
+\midrule
+Live campaigns (\nm{v4-live-ncampaigns} runs, \nm{v4-live-turns-min} to \nm{v4-live-turns-max} turns, \nm{v4-live-rulers-min} to \nm{v4-live-rulers-max} agent rulers) & \nm{v4-live-turns} turns; the model made \nm{v4-live-choices} of \nm{v4-live-asked} decisions it was asked for, \nm{v4-live-forced} forced or code-made; median \nm{v4-live-dec-s-min} to \nm{v4-live-dec-s-max}\,s per decision. At war, \nm{v4-live-warturn-k} of \nm{v4-live-warturn-n} ruler-turns held an active target or chose defense. \nm{v4-live-strike-k} of \nm{v4-live-strike-n} strikes in land reach started a battle, \nm{v4-live-landorder-k} of \nm{v4-live-landorder-n} land orders reached a battle or moved closer. \nm{v4-live-heir-k} of \nm{v4-live-heir-n} ruler deaths ended in a complete succession. \\[2pt]
+Live Pydna battles (\nm{v4-pydna-n} runs) & \nm{v4-pydna-plans-model} battle plans and \nm{v4-pydna-decisions} headquarters decisions by the model (\nm{v4-pydna-nkinds} kinds of order), \nm{v4-pydna-dispatches} dispatches to wing commanders and \nm{v4-pydna-orders} unit orders in real time; median headquarters call \nm{v4-pydna-hq-s-min} to \nm{v4-pydna-hq-s-max}\,s. \\[2pt]
+Replayed campaign ablation (\nm{v4-rp-narms} arms, \nm{v4-rp-total-turns} ruler-turns) & One-list prompts: \nm{v4-rp-unfactored-wars} war declarations in \nm{v4-rp-unfactored-turns} turns. Factored diplomacy and army lists: \nm{v4-rp-d-wars} in \nm{v4-rp-d-turns}. Median call on turns 1 to 8: Gemma-4 E4B \nm{v4-rp-g-early-s}\,s, Qwen3.5 9B \nm{v4-rp-q-early-s}\,s. \\
+\bottomrule
+\end{tabular}

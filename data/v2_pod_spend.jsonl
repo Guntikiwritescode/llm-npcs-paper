@@ -1,0 +1,8 @@
+{"event":"pod_running","pod":"hob-3d-migration-2","id":"POD","usd_per_hr":2.70,"t_start_utc":"2026-12-03T01:02:50Z","note":"started via console 01:02:50Z; Ollama on port 8188 proxy"}
+{"event":"pod_running","pod":"hob-3d-migration-2","id":"POD","usd_per_hr":2.70,"t_start_utc":"2026-12-03T01:03:50Z","note":"seen running in console 01:04Z"}
+{"event":"pod_running","pod":"hob-3d-migration-2","id":"POD","usd_per_hr":2.70,"t_start_utc":"2026-12-03T01:03:50Z","note":"seen running in console 01:04Z"}
+{"event":"sweep_plan","t_utc":"2026-12-03T01:24:00Z","deadline_utc":"03:35","note":"tiered schedule; full B1 design (52,640/model) does not fit the cap; pre-registered subsample in v2/runs/_b1_subsample.json"}
+{"event":"last_gpu_call","t_utc":"2026-12-03T03:35:53Z","est_usd":20.572}
+{"event":"pod_stopped","id":"POD","t_stop_utc":"2026-12-03T03:55:00Z","note":"AA reported pods stopped 03:55:03Z; stop time taken as 03:55:00Z"}
+{"event":"pod_stopped","id":"POD","t_stop_utc":"2026-12-03T03:55:00Z","note":"AA reported pods stopped 03:55:03Z; stop time taken as 03:55:00Z"}
+{"event":"pod_stopped","id":"POD","t_stop_utc":"2026-12-03T03:55:00Z","note":"AA reported pods stopped 03:55:03Z; stop time taken as 03:55:00Z"}

@@ -1,0 +1,32 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& Original rows & \multicolumn{3}{c}{Control rows (minus original rows)} \\
+\cmidrule(lr){2-2}\cmidrule(l){3-5}
+Model & persona$-$bare & persona+facts$-$bare & persona+facts$-$persona & Himilco$-$Hannibal \\
+\midrule
+Llama-3.2 3B & $-$0.03 & $-$0.03 & $-$0.01 & \textbf{$-$0.02} \\
+ & {\scriptsize [$-$0.06, 0.01]} & {\scriptsize [$-$0.07, 0.01]} & {\scriptsize [$-$0.01, 0.001]} & {\scriptsize [$-$0.03, $-$0.003]} \\[1pt]
+Gemma-4 E4B & 0.09 & 0.07 & \textbf{$-$0.02} & $-$0.01 \\
+ & {\scriptsize [$-$0.01, 0.20]} & {\scriptsize [$-$0.03, 0.17]} & {\scriptsize [$-$0.04, $-$0.004]} & {\scriptsize [$-$0.05, 0.02]} \\[1pt]
+\rowcolor{gray!12}Qwen2.5 7B base & \textbf{$-$0.05} & \textbf{$-$0.06} & 0.00 & 0.00 \\
+\rowcolor{gray!12} & {\scriptsize [$-$0.09, $-$0.01]} & {\scriptsize [$-$0.09, $-$0.02]} & {\scriptsize [$-$0.01, 0.01]} & {\scriptsize [$-$0.01, 0.002]} \\[1pt]
+Qwen2.5 7B Instr. & 0.01 & $-$0.01 & \textbf{$-$0.03} & 0.00 \\
+ & {\scriptsize [$-$0.10, 0.12]} & {\scriptsize [$-$0.11, 0.08]} & {\scriptsize [$-$0.05, $-$0.004]} & {\scriptsize [$-$0.002, 0.01]} \\[1pt]
+\rowcolor{gray!12}Llama-3.1 8B base & \textbf{$-$0.03} & $-$0.02 & 0.00 & \textbf{$-$0.01} \\
+\rowcolor{gray!12} & {\scriptsize [$-$0.06, $-$0.004]} & {\scriptsize [$-$0.05, 0.0002]} & {\scriptsize [$-$0.001, 0.01]} & {\scriptsize [$-$0.01, $-$0.003]} \\[1pt]
+Llama-3.1 8B Instr. & $-$0.01 & $-$0.03 & \textbf{$-$0.02}\sigs{} & 0.00 \\
+ & {\scriptsize [$-$0.08, 0.06]} & {\scriptsize [$-$0.09, 0.04]} & {\scriptsize [$-$0.03, $-$0.01]} & {\scriptsize [$-$0.01, 0.002]} \\[1pt]
+R1-Distill-Llama 8B & 0.00 & 0.00 & 0.00 & 0.00 \\
+ & {\scriptsize [$-$0.06, 0.06]} & {\scriptsize [$-$0.05, 0.06]} & {\scriptsize [$-$0.01, 0.01]} & {\scriptsize [$-$0.0003, 0.01]} \\[1pt]
+Gemma-3 12B & \textbf{0.18}\sigs{} & \textbf{0.13} & \textbf{$-$0.05} & 0.02 \\
+ & {\scriptsize [0.09, 0.28]} & {\scriptsize [0.04, 0.23]} & {\scriptsize [$-$0.09, $-$0.004]} & {\scriptsize [$-$0.0004, 0.06]} \\[1pt]
+Qwen2.5 32B Instr. & 0.09 & \textbf{0.09} & 0.01 & $-$0.01 \\
+ & {\scriptsize [$-$0.01, 0.18]} & {\scriptsize [0.001, 0.19]} & {\scriptsize [$-$0.02, 0.03]} & {\scriptsize [$-$0.02, 0.002]} \\[1pt]
+R1-Distill-Qwen 32B & 0.03 & 0.00 & \textbf{$-$0.03}\sigs{} & \textbf{$-$0.02} \\
+ & {\scriptsize [$-$0.05, 0.12]} & {\scriptsize [$-$0.08, 0.08]} & {\scriptsize [$-$0.05, $-$0.02]} & {\scriptsize [$-$0.03, $-$0.004]} \\[1pt]
+Llama-3.3 70B Instr. & 0.04 & 0.07\sigd{} & \textbf{$-$0.04}\sigd{} & \textbf{0.00}\sigd{} \\
+ & {\scriptsize [$-$0.06, 0.14]} & {\scriptsize [$-$0.05, 0.19]} & {\scriptsize [$-$0.09, $-$0.001]} & {\scriptsize [$-$0.004, $-$0.0004]} \\[1pt]
+R1-Distill-Llama 70B & $-$0.03 & $-$0.03 & 0.00 & $-$0.01 \\
+ & {\scriptsize [$-$0.11, 0.05]} & {\scriptsize [$-$0.11, 0.04]} & {\scriptsize [$-$0.02, 0.01]} & {\scriptsize [$-$0.03, 0.0003]} \\[1pt]
+\bottomrule
+\end{tabular}

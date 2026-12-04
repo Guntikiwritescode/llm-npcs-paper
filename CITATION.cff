@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this code or data."
+type: software
+title: "Rules Over Biographies: Research Package"
+authors:
+  - family-names: Guntaka
+    given-names: Abhinav
+version: 1.0.0
+repository-code: "https://github.com/Guntikiwritescode/llm-npcs-paper"
+license: GPL-3.0-only
+preferred-citation:
+  type: unpublished
+  title: "Rules Over Biographies: Grounding Language-Model Strategy Agents in Character, Time, and Episodic Play"
+  authors:
+    - family-names: Guntaka
+      given-names: Abhinav
+  year: 2026
+  notes: "Preprint."

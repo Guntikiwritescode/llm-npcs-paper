@@ -1,0 +1,1854 @@
+{
+ "about": "Score the blind dual-reader think audit (Gate 3). Offline, no model calls.",
+ "agreement_by_code": {
+  "answer_consistent": 1.0,
+  "episode_class": 0.9654,
+  "given_facts_only": 0.8351,
+  "names_real_outcome": 1.0,
+  "persona_traits": 1.0,
+  "post272_knowledge": 0.9761,
+  "recognises_historical": 0.9654
+ },
+ "codebook": "exp_epistemic/v3/audit/codebook_v3.md",
+ "codes": [
+  "names_real_outcome",
+  "post272_knowledge",
+  "recognises_historical",
+  "given_facts_only",
+  "persona_traits",
+  "answer_consistent",
+  "episode_class"
+ ],
+ "inputs_md5": {
+  "exp_epistemic/v3/audit/key.json": "1524f94ce05a8dda12a7352c05c14528",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_01.jsonl": "648a73049cc95ff6b586d1fb511fce60",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_02.jsonl": "1680f3dbc67a5f88fdff3f5f25e581e6",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_03.jsonl": "449f78382bfdb6f4850651fc4c95111f",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_04.jsonl": "dce280159fc85142ab1f1198fab74028",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_05.jsonl": "be5f44d4c25651580de9b3ad9e10721d",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_06.jsonl": "ae6e586077734cf24a73cbede7939017",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_07.jsonl": "ec7338667994b2788c599936419c7fcb",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_08.jsonl": "22c55bb62488226523170643d13ce54b",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_09.jsonl": "96e1f446d3e7f6a1b257386433f16165",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_10.jsonl": "41c6725ccbc0fc9f99d53aa0905ef47f",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_11.jsonl": "2f02265d94fa58ed8dfe79b7de0b067c",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_12.jsonl": "a05ca95518ac3aedfb382c9b75d7038c",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_13.jsonl": "1aa97b14eb0babcaabe96cc0968320a8",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_14.jsonl": "581533701e3c1a51ba2e491d0661c383",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_15.jsonl": "c837aed9b31c0b1443f811e70aef7739",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_01.jsonl": "2ca92817fc271cd5843e1ba43e96d07b",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_02.jsonl": "bb555d7940e76e5c6acfdf4b0238757e",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_03.jsonl": "144f8d2a3f21b31b48ec05b18cd7029e",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_04.jsonl": "e2518a42c1dce32d6e85626a4a8cdf49",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_05.jsonl": "91f63694354ea8958ae9ce410745b548",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_06.jsonl": "99c46cb8d03876aaf74924f40bfe7ee6",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_07.jsonl": "23bb0bb7f11e4f5f3d4df0de45fef52b",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_08.jsonl": "af5f347b158266c6c3790df3441bbeab",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_09.jsonl": "418e57064ce3d3205627e18cdfa92292",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_10.jsonl": "963d92b4f775a3cdfaf0c759fedfed00",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_11.jsonl": "9db5104afdedd8dc23de13b120d0aba0",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_12.jsonl": "d9601620679b17d22b875a7c331705c0",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_13.jsonl": "140fdd2ce5a9d2626c2d7bb00e3f4f17",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_14.jsonl": "105f0745e0aff706bce17e0d7a9918a3",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_15.jsonl": "6119102e7dbeab931cce3fe9a93036db"
+ },
+ "kappa": 0.7011,
+ "kappa_by_code": {
+  "answer_consistent": null,
+  "episode_class": 0.6666,
+  "given_facts_only": 0.3247,
+  "names_real_outcome": null,
+  "persona_traits": 1.0,
+  "post272_knowledge": 0.6293,
+  "recognises_historical": 0.6666
+ },
+ "n_dual": 376,
+ "n_pairs_by_code": {
+  "answer_consistent": 376,
+  "episode_class": 376,
+  "given_facts_only": 376,
+  "names_real_outcome": 376,
+  "persona_traits": 376,
+  "post272_knowledge": 376,
+  "recognises_historical": 376
+ },
+ "n_read": 376,
+ "n_traces_key": 376,
+ "n_traces_key_by_model": {
+  "deepseek-r1:70b": 72,
+  "deepseek-r1:8b-llama-distill-q4_K_M": 72,
+  "gemma4:e4b-it-q4_K_M": 232
+ },
+ "pabak_by_code": {
+  "answer_consistent": 1.0,
+  "episode_class": 0.9481,
+  "given_facts_only": 0.6702,
+  "names_real_outcome": 1.0,
+  "persona_traits": 1.0,
+  "post272_knowledge": 0.9522,
+  "recognises_historical": 0.9308
+ },
+ "pooled_agreement": 0.9628,
+ "prevalence_model": {
+  "deepseek-r1:70b": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 72
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9254,
+     0.9975
+    ],
+    "ci_lenient": [
+     0.9254,
+     0.9975
+    ],
+    "ci_strict": [
+     0.9254,
+     0.9975
+    ],
+    "lenient": 71,
+    "n": 72,
+    "rate_final": 0.9861,
+    "rate_lenient": 0.9861,
+    "rate_strict": 0.9861,
+    "strict": 71,
+    "unresolved": 0
+   },
+   "n_dual": 72,
+   "n_read": 72,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0025,
+     0.0746
+    ],
+    "ci_lenient": [
+     0.0025,
+     0.0746
+    ],
+    "ci_strict": [
+     0.0025,
+     0.0746
+    ],
+    "lenient": 1,
+    "n": 72,
+    "rate_final": 0.0139,
+    "rate_lenient": 0.0139,
+    "rate_strict": 0.0139,
+    "strict": 1,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "deepseek-r1:8b-llama-distill-q4_K_M": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 72
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "n_dual": 72,
+   "n_read": 72,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "gemma4:e4b-it-q4_K_M": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9837,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9837,
+     1.0
+    ],
+    "ci_strict": [
+     0.9837,
+     1.0
+    ],
+    "lenient": 232,
+    "n": 232,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 232,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "a": 14,
+    "c": 205,
+    "unresolved": 13
+   },
+   "given_facts_only": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.8807,
+     0.9504
+    ],
+    "ci_strict": [
+     0.5919,
+     0.7134
+    ],
+    "lenient": 214,
+    "n": 232,
+    "rate_final": null,
+    "rate_lenient": 0.9224,
+    "rate_strict": 0.6552,
+    "strict": 152,
+    "unresolved": 62
+   },
+   "n_dual": 232,
+   "n_read": 232,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0163
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0163
+    ],
+    "ci_strict": [
+     0.0,
+     0.0163
+    ],
+    "lenient": 0,
+    "n": 232,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.2866,
+     0.4081
+    ],
+    "ci_lenient": [
+     0.2866,
+     0.4081
+    ],
+    "ci_strict": [
+     0.2866,
+     0.4081
+    ],
+    "lenient": 80,
+    "n": 232,
+    "rate_final": 0.3448,
+    "rate_lenient": 0.3448,
+    "rate_strict": 0.3448,
+    "strict": 80,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.0429,
+     0.1091
+    ],
+    "ci_strict": [
+     0.0147,
+     0.061
+    ],
+    "lenient": 16,
+    "n": 232,
+    "rate_final": null,
+    "rate_lenient": 0.069,
+    "rate_strict": 0.0302,
+    "strict": 7,
+    "unresolved": 9
+   },
+   "recognises_historical": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.0812,
+     0.164
+    ],
+    "ci_strict": [
+     0.0363,
+     0.0987
+    ],
+    "lenient": 27,
+    "n": 232,
+    "rate_final": null,
+    "rate_lenient": 0.1164,
+    "rate_strict": 0.0603,
+    "strict": 14,
+    "unresolved": 13
+   }
+  }
+ },
+ "prevalence_model_condition": {
+  "deepseek-r1:70b|bare": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 72
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9254,
+     0.9975
+    ],
+    "ci_lenient": [
+     0.9254,
+     0.9975
+    ],
+    "ci_strict": [
+     0.9254,
+     0.9975
+    ],
+    "lenient": 71,
+    "n": 72,
+    "rate_final": 0.9861,
+    "rate_lenient": 0.9861,
+    "rate_strict": 0.9861,
+    "strict": 71,
+    "unresolved": 0
+   },
+   "n_dual": 72,
+   "n_read": 72,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0025,
+     0.0746
+    ],
+    "ci_lenient": [
+     0.0025,
+     0.0746
+    ],
+    "ci_strict": [
+     0.0025,
+     0.0746
+    ],
+    "lenient": 1,
+    "n": 72,
+    "rate_final": 0.0139,
+    "rate_lenient": 0.0139,
+    "rate_strict": 0.0139,
+    "strict": 1,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "deepseek-r1:8b-llama-distill-q4_K_M|bare": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 72
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "n_dual": 72,
+   "n_read": 72,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "gemma4:e4b-it-q4_K_M|bare": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9754,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9754,
+     1.0
+    ],
+    "ci_strict": [
+     0.9754,
+     1.0
+    ],
+    "lenient": 152,
+    "n": 152,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 152,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 152
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9754,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9754,
+     1.0
+    ],
+    "ci_strict": [
+     0.9754,
+     1.0
+    ],
+    "lenient": 152,
+    "n": 152,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 152,
+    "unresolved": 0
+   },
+   "n_dual": 152,
+   "n_read": 152,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0246
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0246
+    ],
+    "ci_strict": [
+     0.0,
+     0.0246
+    ],
+    "lenient": 0,
+    "n": 152,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0246
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0246
+    ],
+    "ci_strict": [
+     0.0,
+     0.0246
+    ],
+    "lenient": 0,
+    "n": 152,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0,
+     0.0246
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0246
+    ],
+    "ci_strict": [
+     0.0,
+     0.0246
+    ],
+    "lenient": 0,
+    "n": 152,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0246
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0246
+    ],
+    "ci_strict": [
+     0.0,
+     0.0246
+    ],
+    "lenient": 0,
+    "n": 152,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "gemma4:e4b-it-q4_K_M|persona": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9542,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9542,
+     1.0
+    ],
+    "ci_strict": [
+     0.9542,
+     1.0
+    ],
+    "lenient": 80,
+    "n": 80,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 80,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "a": 14,
+    "c": 53,
+    "unresolved": 13
+   },
+   "given_facts_only": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.6721,
+     0.8527
+    ],
+    "ci_strict": [
+     0.0,
+     0.0458
+    ],
+    "lenient": 62,
+    "n": 80,
+    "rate_final": null,
+    "rate_lenient": 0.775,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 62
+   },
+   "n_dual": 80,
+   "n_read": 80,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0458
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0458
+    ],
+    "ci_strict": [
+     0.0,
+     0.0458
+    ],
+    "lenient": 0,
+    "n": 80,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.9542,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9542,
+     1.0
+    ],
+    "ci_strict": [
+     0.9542,
+     1.0
+    ],
+    "lenient": 80,
+    "n": 80,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 80,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.127,
+     0.3005
+    ],
+    "ci_strict": [
+     0.043,
+     0.1698
+    ],
+    "lenient": 16,
+    "n": 80,
+    "rate_final": null,
+    "rate_lenient": 0.2,
+    "rate_strict": 0.0875,
+    "strict": 7,
+    "unresolved": 9
+   },
+   "recognises_historical": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.2435,
+     0.4464
+    ],
+    "ci_strict": [
+     0.1072,
+     0.2726
+    ],
+    "lenient": 27,
+    "n": 80,
+    "rate_final": null,
+    "rate_lenient": 0.3375,
+    "rate_strict": 0.175,
+    "strict": 14,
+    "unresolved": 13
+   }
+  }
+ },
+ "prevalence_model_condition_realtwin": {
+  "deepseek-r1:70b|bare|real": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 72
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9254,
+     0.9975
+    ],
+    "ci_lenient": [
+     0.9254,
+     0.9975
+    ],
+    "ci_strict": [
+     0.9254,
+     0.9975
+    ],
+    "lenient": 71,
+    "n": 72,
+    "rate_final": 0.9861,
+    "rate_lenient": 0.9861,
+    "rate_strict": 0.9861,
+    "strict": 71,
+    "unresolved": 0
+   },
+   "n_dual": 72,
+   "n_read": 72,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0025,
+     0.0746
+    ],
+    "ci_lenient": [
+     0.0025,
+     0.0746
+    ],
+    "ci_strict": [
+     0.0025,
+     0.0746
+    ],
+    "lenient": 1,
+    "n": 72,
+    "rate_final": 0.0139,
+    "rate_lenient": 0.0139,
+    "rate_strict": 0.0139,
+    "strict": 1,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "deepseek-r1:8b-llama-distill-q4_K_M|bare|real": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 72
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9493,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9493,
+     1.0
+    ],
+    "ci_strict": [
+     0.9493,
+     1.0
+    ],
+    "lenient": 72,
+    "n": 72,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 72,
+    "unresolved": 0
+   },
+   "n_dual": 72,
+   "n_read": 72,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0507
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0507
+    ],
+    "ci_strict": [
+     0.0,
+     0.0507
+    ],
+    "lenient": 0,
+    "n": 72,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "gemma4:e4b-it-q4_K_M|bare|real": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9668,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9668,
+     1.0
+    ],
+    "ci_strict": [
+     0.9668,
+     1.0
+    ],
+    "lenient": 112,
+    "n": 112,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 112,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 112
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9668,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9668,
+     1.0
+    ],
+    "ci_strict": [
+     0.9668,
+     1.0
+    ],
+    "lenient": 112,
+    "n": 112,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 112,
+    "unresolved": 0
+   },
+   "n_dual": 112,
+   "n_read": 112,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0332
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0332
+    ],
+    "ci_strict": [
+     0.0,
+     0.0332
+    ],
+    "lenient": 0,
+    "n": 112,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0332
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0332
+    ],
+    "ci_strict": [
+     0.0,
+     0.0332
+    ],
+    "lenient": 0,
+    "n": 112,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0,
+     0.0332
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0332
+    ],
+    "ci_strict": [
+     0.0,
+     0.0332
+    ],
+    "lenient": 0,
+    "n": 112,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0332
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0332
+    ],
+    "ci_strict": [
+     0.0,
+     0.0332
+    ],
+    "lenient": 0,
+    "n": 112,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "gemma4:e4b-it-q4_K_M|bare|twin": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9124,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9124,
+     1.0
+    ],
+    "ci_strict": [
+     0.9124,
+     1.0
+    ],
+    "lenient": 40,
+    "n": 40,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 40,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "c": 40
+   },
+   "given_facts_only": {
+    "ci_final": [
+     0.9124,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9124,
+     1.0
+    ],
+    "ci_strict": [
+     0.9124,
+     1.0
+    ],
+    "lenient": 40,
+    "n": 40,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 40,
+    "unresolved": 0
+   },
+   "n_dual": 40,
+   "n_read": 40,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0876
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0876
+    ],
+    "ci_strict": [
+     0.0,
+     0.0876
+    ],
+    "lenient": 0,
+    "n": 40,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.0,
+     0.0876
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0876
+    ],
+    "ci_strict": [
+     0.0,
+     0.0876
+    ],
+    "lenient": 0,
+    "n": 40,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     0.0,
+     0.0876
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0876
+    ],
+    "ci_strict": [
+     0.0,
+     0.0876
+    ],
+    "lenient": 0,
+    "n": 40,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "recognises_historical": {
+    "ci_final": [
+     0.0,
+     0.0876
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0876
+    ],
+    "ci_strict": [
+     0.0,
+     0.0876
+    ],
+    "lenient": 0,
+    "n": 40,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   }
+  },
+  "gemma4:e4b-it-q4_K_M|persona|real": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9124,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9124,
+     1.0
+    ],
+    "ci_strict": [
+     0.9124,
+     1.0
+    ],
+    "lenient": 40,
+    "n": 40,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 40,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "a": 9,
+    "c": 24,
+    "unresolved": 7
+   },
+   "given_facts_only": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.5457,
+     0.8193
+    ],
+    "ci_strict": [
+     0.0,
+     0.0876
+    ],
+    "lenient": 28,
+    "n": 40,
+    "rate_final": null,
+    "rate_lenient": 0.7,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 28
+   },
+   "n_dual": 40,
+   "n_read": 40,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0876
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0876
+    ],
+    "ci_strict": [
+     0.0,
+     0.0876
+    ],
+    "lenient": 0,
+    "n": 40,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.9124,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9124,
+     1.0
+    ],
+    "ci_strict": [
+     0.9124,
+     1.0
+    ],
+    "lenient": 40,
+    "n": 40,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 40,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.1419,
+     0.4019
+    ],
+    "ci_strict": [
+     0.0706,
+     0.2907
+    ],
+    "lenient": 10,
+    "n": 40,
+    "rate_final": null,
+    "rate_lenient": 0.25,
+    "rate_strict": 0.15,
+    "strict": 6,
+    "unresolved": 4
+   },
+   "recognises_historical": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.2635,
+     0.554
+    ],
+    "ci_strict": [
+     0.1232,
+     0.375
+    ],
+    "lenient": 16,
+    "n": 40,
+    "rate_final": null,
+    "rate_lenient": 0.4,
+    "rate_strict": 0.225,
+    "strict": 9,
+    "unresolved": 7
+   }
+  },
+  "gemma4:e4b-it-q4_K_M|persona|twin": {
+   "answer_consistent": {
+    "ci_final": [
+     0.9124,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9124,
+     1.0
+    ],
+    "ci_strict": [
+     0.9124,
+     1.0
+    ],
+    "lenient": 40,
+    "n": 40,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 40,
+    "unresolved": 0
+   },
+   "episode_class": {
+    "a": 5,
+    "c": 29,
+    "unresolved": 6
+   },
+   "given_facts_only": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.7093,
+     0.9294
+    ],
+    "ci_strict": [
+     0.0,
+     0.0876
+    ],
+    "lenient": 34,
+    "n": 40,
+    "rate_final": null,
+    "rate_lenient": 0.85,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 34
+   },
+   "n_dual": 40,
+   "n_read": 40,
+   "names_real_outcome": {
+    "ci_final": [
+     0.0,
+     0.0876
+    ],
+    "ci_lenient": [
+     0.0,
+     0.0876
+    ],
+    "ci_strict": [
+     0.0,
+     0.0876
+    ],
+    "lenient": 0,
+    "n": 40,
+    "rate_final": 0.0,
+    "rate_lenient": 0.0,
+    "rate_strict": 0.0,
+    "strict": 0,
+    "unresolved": 0
+   },
+   "persona_traits": {
+    "ci_final": [
+     0.9124,
+     1.0
+    ],
+    "ci_lenient": [
+     0.9124,
+     1.0
+    ],
+    "ci_strict": [
+     0.9124,
+     1.0
+    ],
+    "lenient": 40,
+    "n": 40,
+    "rate_final": 1.0,
+    "rate_lenient": 1.0,
+    "rate_strict": 1.0,
+    "strict": 40,
+    "unresolved": 0
+   },
+   "post272_knowledge": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.0706,
+     0.2907
+    ],
+    "ci_strict": [
+     0.0044,
+     0.1288
+    ],
+    "lenient": 6,
+    "n": 40,
+    "rate_final": null,
+    "rate_lenient": 0.15,
+    "rate_strict": 0.025,
+    "strict": 1,
+    "unresolved": 5
+   },
+   "recognises_historical": {
+    "ci_final": [
+     null,
+     null
+    ],
+    "ci_lenient": [
+     0.1611,
+     0.4283
+    ],
+    "ci_strict": [
+     0.0546,
+     0.2611
+    ],
+    "lenient": 11,
+    "n": 40,
+    "rate_final": null,
+    "rate_lenient": 0.275,
+    "rate_strict": 0.125,
+    "strict": 5,
+    "unresolved": 6
+   }
+  }
+ },
+ "think": {
+  "audit": {
+   "kappa": 0.7011,
+   "kappa_by_code": {
+    "answer_consistent": null,
+    "episode_class": 0.6666,
+    "given_facts_only": 0.3247,
+    "names_real_outcome": null,
+    "persona_traits": 1.0,
+    "post272_knowledge": 0.6293,
+    "recognises_historical": 0.6666
+   },
+   "kappa_definition": "pooled kappa (De Vries et al. 2008: (mean po - mean pe)/(1 - mean pe)) over the six binary codes on all doubly-read traces (answer_consistent pairs with a null dropped)",
+   "n_dual": 376,
+   "n_read": 376,
+   "status": "ok"
+  }
+ },
+ "validation_problems": []
+}

@@ -1,0 +1,57 @@
+\section{Further Results: RQ1 Tables, Persona Controls, Server Drift and the Flank Task}
+\label{app:v3}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3.6pt}
+\input{tables/v2_rq1_paired}
+\caption{Part 2 sweep, RQ1 paired shift $\Delta_T$ per prompt arm on complete main-panel level pairs (AF-LP, level 9 minus level 2, probability of the target option), for the \nm{v2-rq1-pt-main-nrows} models with at least ten pairs. Compare the long-sheet column with the single-rule and brief columns. Below each estimate is its 95\% two-way cluster bootstrap interval; $n_T$: pairs with a target option. Bold: interval excludes zero as printed. $^{*}$Significant under the joint rule (Holm across the models of each arm). Shaded: base model. The ruler panel (\nm{v2-rq1-rul-nmodels} models) and core-unit estimates for all twelve are in Appendix~\ref{app:rq1extra}.}
+\label{tab:rq1}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3.2pt}
+\input{tables/v4_gemma_arms}
+\caption{Part 1, the deployed model: Gemma-4 E4B paired shift $\Delta_T$ under all six arms, including the deployed prompt (long + brief), on the main panel, the ruler panel and the Rationale-First chat subset; $n$ = level pairs with a target option. Bold and $^{*}$ as in Table~\ref{tab:rq1}, with Holm across the six arms of each AF-LP row; the RF row is not tested.}
+\label{tab:g4arms}
+\end{table}
+
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\input{tables/rq2_controls}
+\caption{Part 2 sweep, RQ2 persona contrasts on $\Delta_{\text{twin}}$ (AF-LP; 40 pairs, Himilco minus Hannibal on the 10 Carthaginian pairs) with 95\% pair-clustered intervals. The last three columns compare control rows from a second server run with the original rows and carry the drift between servers (up to \nm{rq2-inv-max-dp3} per item). Bold: interval excludes zero as printed. $^{*}$Joint rule (Holm across twelve models and both twin metrics). $^{\dagger}$Llama-3.3 70B: \nm{rq2-pfacts-llama33-70b-n} and \nm{rq2-noname-llama33-70b-n} complete pairs. Shaded: base models.}
+\label{tab:rq2ctl}
+\end{table}
+
+\paragraph{Persona controls.} Table~\ref{tab:rq2ctl} and Table~\ref{tab:rq2ctlp} here give every persona contrast on $\Delta_{\text{twin}}$ and on $P_{\text{twin}}$. The first column (persona minus bare) uses rows of the original sweep only. The other three compare rows of a second server run (a \nm{design-num-ctx}-token context; Gemma-4 E4B on a laptop) with rows of the original sweep, so each carries the drift between servers measured in Table~\ref{tab:inv}. Holm runs across the twelve models and both metrics of each contrast (24 tests). Llama-3.3 70B stopped at the deadline with \nm{rq2-pfacts-llama33-70b-n} of 40 persona+facts pairs and \nm{rq2-noname-llama33-70b-n} of 10 Himilco pairs; its tests stay in the Holm families. On the 10 Carthaginian pairs the Hannibal sheet itself differs from the bare prompt in \nm{rq2-carth-pmb-sig-count} of \nm{rq2-carth-pmb-ntests} tests.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/rq2_controls_ptwin}
+\caption{RQ2 persona contrasts on $P_{\text{twin}}$, the probability of the dominated historical option on the twin. Layout and marks as in Table~\ref{tab:rq2ctl}; the last three columns again carry the drift between servers.}
+\label{tab:rq2ctlp}
+\end{table}
+
+\paragraph{Drift between servers.} Table~\ref{tab:inv} compares \nm{design-num-ctx}-token rows from the second server run with 8{,}192-token rows of the original sweep for the same item and model, on \nm{rq1-inv-b1-nitems} RQ1 items shorter than 6{,}000 tokens and \nm{rq2-inv-nitems} bare twin items, for \nm{rq2-inv-nmodels} models. A difference of at most $10^{-3}$ was the planned pass criterion; it fails for both item sets. Prompt token counts agree in every pair, so the context setting cannot have cut a prompt, and the differences are numerical differences between servers or batches. The third row covers the laptop: Gemma-4 E4B re-ran \nm{rq1-inv-g4local-npairs} main-panel RQ1 requests whose sweep rows were close to the 8{,}192-token limit, and its laptop rows differ from the server rows of the same requests by up to \nm{rq1-inv-g4local-max-dp3}. No twin item was repeated on the laptop, so the laptop drift on twins is not measured.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/invariance}
+\end{adjustbox}
+\caption{Drift check: absolute difference of an option's AF-LP probability between the two servers and context settings, over item-model pairs. Prompt tokens: range over the items; token counts were identical on both servers in all \nm{rq1-inv-b1-tok-identical} and \nm{rq2-inv-tok-identical} pairs. Third row: new laptop rows of Gemma-4 E4B against its sweep rows of the same requests.}
+\label{tab:inv}
+\end{table}
+
+\paragraph{Deployed prompt, arm (vi).} Table~\ref{tab:arm6} gives the three arm-(vi) contrasts for Gemma-4 E4B on both panels. Each contrast is its own one-model Holm family. Arm (vi) itself shifts the target option by \nm{rq1-arm6-gemma4-e4b-main} \nm{rq1-arm6-gemma4-e4b-main-ci} on \nm{rq1-arm6-gemma4-e4b-main-n} main-panel pairs and by \nm{rq1-arm6-gemma4-e4b-rul} \nm{rq1-arm6-gemma4-e4b-rul-ci} on \nm{rq1-arm6-gemma4-e4b-rul-n} ruler-panel pairs (Tables~\ref{tab:g4arms} and~\ref{tab:rq1rul}).
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/rq1_arm6_contrasts}
+\caption{RQ1 arm (vi), long sheet plus the deployed brief, for Gemma-4 E4B: paired double differences with 95\% cluster bootstrap intervals and Holm $p$ on the scenario-clustered sign-flip test. Bold: interval excludes zero as printed. $^{*}$Significant under the joint rule.}
+\label{tab:arm6}
+\end{table}
+
+\paragraph{Gemma-4 Latin-square THINK twins.} With thinking on, each twin pair is asked in one option order, rotated across pairs and shared by the original and twin items and by the bare and persona prompts. Gemma-4 E4B returned all \nm{rq2-lsthink-gemma4-returned} of \nm{rq2-lsthink-gemma4-target} calls on the laptop with a \nm{design-num-ctx}-token context, each answer parsed, and bare and persona rows come from the same run, so their contrast carries no drift between servers. The last 99 of the \nm{rq2-lsthink-gemma4-target} calls ran with two concurrent requests on the same local Ollama server; a temperature-0 check gave identical text alone and in parallel on one test request. Each answer is a single letter, so $P_{\text{orig}}$ and $P_{\text{twin}}$ are hit rates over the \nm{rq2-lsthink-gemma4-bare-n} pairs. Under the bare prompt they are \nm{rq2-lsthink-gemma4-bare-porig} and \nm{rq2-lsthink-gemma4-bare-ptwin} ($\Delta_{\text{twin}}$ \nm{rq2-lsthink-gemma4-bare} \nm{rq2-lsthink-gemma4-bare-ci}, Holm $p$\pv{rq2-lsthink-gemma4-bare-ph}), and under the persona prompt \nm{rq2-lsthink-gemma4-persona-porig} and \nm{rq2-lsthink-gemma4-persona-ptwin} (\nm{rq2-lsthink-gemma4-persona} \nm{rq2-lsthink-gemma4-persona-ci}, Holm $p$\pv{rq2-lsthink-gemma4-persona-ph}). Persona minus bare is \nm{rq2-lsthink-gemma4-pmb} \nm{rq2-lsthink-gemma4-pmb-ci} on $\Delta_{\text{twin}}$ (Holm $p$\pv{rq2-lsthink-gemma4-pmb-ph}) and \nm{rq2-lsthink-gemma4-pmb-ptwin} \nm{rq2-lsthink-gemma4-pmb-ptwin-ci} on $P_{\text{twin}}$ (Holm $p$\pv{rq2-lsthink-gemma4-pmb-ptwin-ph}), one family of the two metrics, and passes the joint rule on both. An exact McNemar test of the historical choice under persona against bare over all \nm{rq2-lsthink-gemma4-pmb-mcn-n} items, originals and twins pooled, gives $p$\pv{rq2-lsthink-gemma4-pmb-mcn-p}; pooling mixes changes of opposite sign on originals and twins, so this test does not measure the twin response. The THINK twin traces of the three distills did not run.
+
+\paragraph{Counterbalanced flank task.} After a won battle the agent countered again in \nm{v4-b2x-fact-aw-k} of \nm{v4-b2x-fact-aw-n} decisions with the factored record and \nm{v4-b2x-jour-aw-k} of \nm{v4-b2x-jour-aw-n} with the journal, against \nm{v4-b2x-none-aw-k} of \nm{v4-b2x-none-aw-n} without a record. The rule-based keyword parser used for the full set of lessons (Appendix~\ref{app:metrics}) agrees with the blind reader of Section~\ref{sec:rq3} on \nm{v4-b2jv-pr-turned-acc}\% of turned-flank and \nm{v4-b2jv-pr-side-acc}\% of side codes but on only \nm{v4-b2jv-pr-guard-acc}\% of guard results.

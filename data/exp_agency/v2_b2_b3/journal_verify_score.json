@@ -1,0 +1,27 @@
+{
+ "n_items": 40,
+ "per_slot": {
+  "turned_flank": {
+   "parser_reader_agreement": 0.925,
+   "n_reader_stated": 3,
+   "n_parser_stated": 0,
+   "reader_stated_correct_vs_truth": 3,
+   "parser_stated_correct_vs_truth": 0
+  },
+  "guard_result": {
+   "parser_reader_agreement": 0.65,
+   "n_reader_stated": 20,
+   "n_parser_stated": 16,
+   "reader_stated_correct_vs_truth": 20,
+   "parser_stated_correct_vs_truth": 16
+  },
+  "counter_side": {
+   "parser_reader_agreement": 0.8,
+   "n_reader_stated": 26,
+   "n_parser_stated": 18,
+   "reader_stated_correct_vs_truth": 22,
+   "parser_stated_correct_vs_truth": 17
+  }
+ },
+ "note": "parser vs blind reader of the journal text; truth = game record"
+}

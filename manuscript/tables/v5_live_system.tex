@@ -1,0 +1,21 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textit{Panel A. Live runs (Gemma-4 E4B)}} \\
+Mode & Runs & Turns & Model-made & Wars & Unit orders & Median per decision (s) \\
+\midrule
+Campaign 1 & 1 & \nm{v4-live-a-turns} & \nm{v4-live-a-choices} & \nm{v4-live-a-wars} & -- & \nm{v4-live-a-dec-s} \\
+Campaign 2 & 1 & \nm{v4-live-b-turns} & \nm{v4-live-b-choices} & \nm{v4-live-b-wars} & -- & \nm{v4-live-b-dec-s} \\
+Campaign 3 & 1 & \nm{v4-live-c-turns} & \nm{v4-live-c-choices} & \nm{v4-live-c-wars} & -- & \nm{v4-live-c-dec-s} \\
+Pydna battles & \nm{v4-pydna-n} & -- & \nm{v4-pydna-plans-model} + \nm{v4-pydna-decisions} & -- & \nm{v4-pydna-orders} & \nm{v4-pydna-hq-s-min}--\nm{v4-pydna-hq-s-max} \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Panel B. Replayed campaign turns}} \\
+Design & Model & Ruler-turns & Model-made & Wars & Offensive army & Median per call (s) \\
+\midrule
+A: one list + code fallback & Gemma-4 E4B & 72 & 49 & 4 & 45 & 15.1 \\
+B: one list & Gemma-4 E4B & 72 & 72 & 0 & 50 & 15.8 \\
+C: one list & Gemma-4 E4B & 72 & 72 & 0 & 48 & 14.8 \\
+C2: one list & Gemma-4 E4B & 72 & 72 & 0 & 50 & 11.6 \\
+D: factored lists & Gemma-4 E4B & 72 & 72 & 24 & 49 & 14.0 \\
+D: factored lists & Qwen3.5 9B & 24 & 24 & 15 & 18 & 94.8 \\
+\bottomrule
+\end{tabular}

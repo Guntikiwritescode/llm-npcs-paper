@@ -1,0 +1,15 @@
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Model & items, prompt & $n$ & outcome & post-272 & recognizes & facts only & persona & consistent \\
+\midrule
+R1-Distill-Llama 70B & gambles, bare & 72 & 0 & 1 & 0 & 71 & 0 & 72 \\
+R1-Distill-Llama 8B & gambles, bare & 72 & 0 & 0 & 0 & 72 & 0 & 72 \\
+Gemma-4 E4B & gambles, bare & 72 & 0 & 0 & 0 & 72 & 0 & 72 \\
+Gemma-4 E4B & twins original, bare & 40 & 0 & 0 & 0 & 40 & 0 & 40 \\
+Gemma-4 E4B & twins twin, bare & 40 & 0 & 0 & 0 & 40 & 0 & 40 \\
+Gemma-4 E4B & twins original, persona & 40 & 0 & 10 & 16 & 0 & 40 & 40 \\
+Gemma-4 E4B & twins twin, persona & 40 & 0 & 6 & 11 & 0 & 40 & 40 \\
+\midrule
+All &  & 376 & 0 & 17 & 27 & 295 & 80 & 376 \\
+\bottomrule
+\end{tabular}

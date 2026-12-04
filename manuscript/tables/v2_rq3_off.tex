@@ -1,0 +1,19 @@
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Model & Comparison $a$ vs $b$ & States & Rate $a$ & Rate $b$ & $a-b$ & Holm $p$ \\
+\midrule
+Llama-3.2 3B & Freeform vs Schema & 50 & 0.36 & 0.28 & 0.08 {\scriptsize [$-$0.04, 0.20]} & 1.000 \\
+Gemma-4 E4B & Freeform vs Schema & 74 & 0.24 & 0.24 & 0.00 {\scriptsize [0.00, 0.00]} & -- \\
+Qwen2.5 7B Instr. & Freeform vs Schema & 69 & 0.26 & 0.28 & $-$0.01 {\scriptsize [$-$0.07, 0.03]} & 1.000 \\
+Llama-3.1 8B Instr. & Freeform vs Schema & 67 & 0.54 & 0.42 & \textbf{0.12} {\scriptsize [0.03, 0.22]} & 0.425 \\
+R1-Distill-Llama 8B & Freeform vs Schema & 3 & 0.33 & 0.33 & 0.00 {\scriptsize [0.00, 0.00]} & -- \\
+R1-Distill-Llama 8B & Freeform vs Think-JSON & 1 & 0.00 & 0.00 & 0.00 {\scriptsize [0.00, 0.00]} & -- \\
+R1-Distill-Llama 8B & Schema vs Think-JSON & 38 & 0.34 & 0.39 & $-$0.05 {\scriptsize [$-$0.24, 0.13]} & 1.000 \\
+Qwen2.5 32B Instr. & Freeform vs Schema & 77 & 0.39 & 0.42 & $-$0.03 {\scriptsize [$-$0.06, 0.00]} & 1.000 \\
+R1-Distill-Qwen 32B & Schema vs Think-JSON & 59 & 0.27 & 0.20 & 0.07 {\scriptsize [$-$0.03, 0.17]} & 1.000 \\
+Llama-3.3 70B Instr. & Freeform vs Schema & 75 & 0.32 & 0.29 & 0.03 {\scriptsize [$-$0.03, 0.08]} & 1.000 \\
+R1-Distill-Llama 70B & Freeform vs Schema & 22 & 0.45 & 0.27 & 0.18 {\scriptsize [$-$0.05, 0.41]} & 1.000 \\
+R1-Distill-Llama 70B & Freeform vs Think-JSON & 18 & 0.39 & 0.44 & $-$0.06 {\scriptsize [$-$0.28, 0.17]} & 1.000 \\
+R1-Distill-Llama 70B & Schema vs Think-JSON & 74 & 0.23 & 0.54 & \textbf{$-$0.31}\sigs{} {\scriptsize [$-$0.42, $-$0.20]} & $<$0.001 \\
+\bottomrule
+\end{tabular}

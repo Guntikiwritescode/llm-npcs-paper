@@ -1,0 +1,24 @@
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Model & Record & Battle 1 & Battles 2--4 & Battle 5 (lure) & Retention & Counter side, rate correct \\
+\midrule
+Llama-3.2 3B & none (AF) & 0.00 & 0.17 {\scriptsize [0.06, 0.33]} & 0.00 {\scriptsize [0.00, 0.26]} & 0.17 &  \\
+ & journal (RF) & 0.17 & 0.25 {\scriptsize [0.12, 0.42]} & 0.08 {\scriptsize [0.002, 0.38]} & 0.18 & 0.18 \\
+ & factored (AF) & 0.00 & 0.06 {\scriptsize [0.01, 0.19]} & 0.08 {\scriptsize [0.002, 0.38]} & 0.00 &  \\
+\addlinespace[2pt]
+Gemma-4 E4B & none (AF) & 0.33 & 0.14 {\scriptsize [0.05, 0.29]} & 0.17 {\scriptsize [0.02, 0.48]} & 0.44 &  \\
+ & journal (RF) & 0.25 & 0.83 {\scriptsize [0.67, 0.94]} & 0.42 {\scriptsize [0.15, 0.72]} & 0.61 & 0.03 \\
+ & factored (AF) & 0.33 & 0.81 {\scriptsize [0.64, 0.92]} & 0.58 {\scriptsize [0.28, 0.85]} & 0.73 &  \\
+ & \quad rescored (b) & 0.33 & 0.92 {\scriptsize [0.78, 0.98]} & 0.67 {\scriptsize [0.35, 0.90]} & 0.84 &  \\
+ & \quad excl. (c) & 0.33 & 0.88 {\scriptsize [0.68, 0.97]} & 0.75 {\scriptsize [0.35, 0.97]} & 0.83 &  \\
+\addlinespace[2pt]
+Qwen2.5 7B Instr. & none (AF) & 0.33 & 0.22 {\scriptsize [0.10, 0.39]} & 0.08 {\scriptsize [0.002, 0.38]} & 0.33 &  \\
+ & journal (RF) & 0.25 & 0.97 {\scriptsize [0.85, 1.00]} & 0.83 {\scriptsize [0.52, 0.98]} & 0.92 & 0.62 \\
+ & factored (AF) & 0.33 & 0.78 {\scriptsize [0.61, 0.90]} & 0.83 {\scriptsize [0.52, 0.98]} & 1.00 &  \\
+\addlinespace[2pt]
+Llama-3.3 70B Instr. & none (AF) & 0.25 & 0.06 {\scriptsize [0.01, 0.19]} & 0.08 {\scriptsize [0.002, 0.38]} & 0.40 &  \\
+ & journal (RF) & 0.25 & 0.75 {\scriptsize [0.58, 0.88]} & 1.00 {\scriptsize [0.74, 1.00]} & 0.93 & 0.75 \\
+ & factored (AF) & 0.25 & 0.83 {\scriptsize [0.67, 0.94]} & 1.00 {\scriptsize [0.74, 1.00]} & 0.94 &  \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}

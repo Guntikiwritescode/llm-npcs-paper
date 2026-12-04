@@ -1,0 +1,63 @@
+{
+ "note": "Existing on-disk knowledge-probe runs (not twin dilemmas: these files contain no a2/a2twin rows). Counts copied deterministically from answers.jsonl and checker final_counts.json.",
+ "runs": {
+  "gemma4:e4b-it-q4_K_M": {
+   "answers_file": "TotalWarBrainTest/outI/answers.jsonl",
+   "rows": 764,
+   "rows_by_kind": {
+    "later": 360,
+    "earlier": 264,
+    "names": 120,
+    "decision": 20
+   },
+   "median_wall_s": 18.986,
+   "checker_dir": "TotalWarBrainTest/checker/cs_e4b_12b_pod3",
+   "checker_meta": {
+    "check_model": "gemma4:12b-it-q4_K_M",
+    "answer_model": "gemma4:e4b-it-q4_K_M",
+    "answers": "../outI/answers.jsonl",
+    "rows": 744,
+    "started": "2026-11-03 10:50:53"
+   },
+   "checker_final_counts": {
+    "unchanged": 310,
+    "cut": 88,
+    "redo": 18,
+    "redo_cut": 4,
+    "fallback_cut": 1,
+    "unfixed": 10,
+    "unchecked": 0,
+    "bare_denial": 313
+   }
+  },
+  "gemma4:12b-it-q4_K_M": {
+   "answers_file": "TotalWarBrainTest/outI_12b_pod/answers.jsonl",
+   "rows": 764,
+   "rows_by_kind": {
+    "later": 360,
+    "earlier": 264,
+    "names": 120,
+    "decision": 20
+   },
+   "median_wall_s": 6.447,
+   "checker_dir": "TotalWarBrainTest/checker/cs_12b_12b_pod",
+   "checker_meta": {
+    "check_model": "gemma4:12b-it-q4_K_M",
+    "answer_model": "gemma4:12b-it-q4_K_M",
+    "answers": "../outI_12b_pod/answers.jsonl",
+    "rows": 744,
+    "started": "2026-11-03 11:31:49"
+   },
+   "checker_final_counts": {
+    "unchanged": 353,
+    "cut": 34,
+    "redo": 19,
+    "redo_cut": 4,
+    "fallback_cut": 1,
+    "unfixed": 20,
+    "unchecked": 0,
+    "bare_denial": 313
+   }
+  }
+ }
+}

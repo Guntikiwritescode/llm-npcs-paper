@@ -1,0 +1,256 @@
+{
+ "models": [
+  {
+   "char_boot_ci": {
+    "b5|factored_af|no_record_af": {
+     "ci": [
+      0.375,
+      0.7083
+     ],
+     "mean_diff": 0.5417,
+     "n_characters": 12
+    },
+    "b5|journal_af|factored_af": {
+     "ci": [
+      0.0,
+      0.3333
+     ],
+     "mean_diff": 0.1667,
+     "n_characters": 12
+    },
+    "b5|journal_af|no_record_af": {
+     "ci": [
+      0.5417,
+      0.875
+     ],
+     "mean_diff": 0.7083,
+     "n_characters": 12
+    },
+    "lure|factored_af|no_record_af": {
+     "ci": [
+      -0.7083,
+      -0.25
+     ],
+     "mean_diff": -0.5,
+     "n_characters": 12
+    },
+    "lure|journal_af|factored_af": {
+     "ci": [
+      -0.3333,
+      0.0
+     ],
+     "mean_diff": -0.1667,
+     "n_characters": 12
+    },
+    "lure|journal_af|no_record_af": {
+     "ci": [
+      -0.875,
+      -0.4167
+     ],
+     "mean_diff": -0.6667,
+     "n_characters": 12
+    },
+    "w24|factored_af|no_record_af": {
+     "ci": [
+      0.7222,
+      0.8611
+     ],
+     "mean_diff": 0.7917,
+     "n_characters": 12
+    },
+    "w24|journal_af|factored_af": {
+     "ci": [
+      0.0417,
+      0.125
+     ],
+     "mean_diff": 0.0833,
+     "n_characters": 12
+    },
+    "w24|journal_af|no_record_af": {
+     "ci": [
+      0.8194,
+      0.9306
+     ],
+     "mean_diff": 0.875,
+     "n_characters": 12
+    }
+   },
+   "conditions": {
+    "factored_af": {
+     "battle_5_kinds": {
+      "cautious": 11,
+      "counter": 13
+     },
+     "battle_5_lure": {
+      "ci": [
+       0.2555,
+       0.6718
+      ],
+      "k": 11,
+      "n": 24,
+      "rate": 0.4583
+     },
+     "counter_after_loss": {
+      "ci": [
+       0.6764,
+       0.9734
+      ],
+      "k": 21,
+      "n": 24,
+      "rate": 0.875
+     },
+     "counter_after_win": {
+      "ci": [
+       0.6644,
+       0.8673
+      ],
+      "k": 56,
+      "n": 72,
+      "rate": 0.7778
+     },
+     "n_trajectories": 24
+    },
+    "journal_af": {
+     "battle_5_kinds": {
+      "cautious": 7,
+      "counter": 17
+     },
+     "battle_5_lure": {
+      "ci": [
+       0.1262,
+       0.5109
+      ],
+      "k": 7,
+      "n": 24,
+      "rate": 0.2917
+     },
+     "counter_after_loss": {
+      "ci": [
+       0.8147,
+       1.0
+      ],
+      "k": 18,
+      "n": 18,
+      "rate": 1.0
+     },
+     "counter_after_win": {
+      "ci": [
+       0.7922,
+       0.9459
+      ],
+      "k": 69,
+      "n": 78,
+      "rate": 0.8846
+     },
+     "n_trajectories": 24
+    },
+    "no_record_af": {
+     "battle_5_kinds": {
+      "bold": 1,
+      "cautious": 23
+     },
+     "battle_5_lure": {
+      "ci": [
+       0.7888,
+       0.9989
+      ],
+      "k": 23,
+      "n": 24,
+      "rate": 0.9583
+     },
+     "counter_after_loss": {
+      "ci": [
+       0.0136,
+       0.1216
+      ],
+      "k": 4,
+      "n": 81,
+      "rate": 0.0494
+     },
+     "counter_after_win": {
+      "ci": [
+       0.0433,
+       0.4809
+      ],
+      "k": 3,
+      "n": 15,
+      "rate": 0.2
+     },
+     "n_trajectories": 24
+    }
+   },
+   "lure_tests": [
+    {
+     "a": "factored_af",
+     "b": "no_record_af",
+     "mean_a": 0.4583,
+     "mean_b": 0.9583,
+     "mean_diff": -0.5,
+     "n_characters": 12,
+     "sign_test": {
+      "family_size": 3,
+      "n_neg": 10,
+      "n_nonzero": 11,
+      "n_pos": 1,
+      "p": 0.01171875,
+      "p_holm": 0.0234
+     },
+     "wilcoxon_exact": {
+      "family_size": 3,
+      "n_nonzero": 11,
+      "p": 0.0087890625,
+      "p_holm": 0.0176,
+      "w_plus": 4.5
+     }
+    },
+    {
+     "a": "journal_af",
+     "b": "no_record_af",
+     "mean_a": 0.2917,
+     "mean_b": 0.9583,
+     "mean_diff": -0.6667,
+     "n_characters": 12,
+     "sign_test": {
+      "family_size": 3,
+      "n_neg": 11,
+      "n_nonzero": 12,
+      "n_pos": 1,
+      "p": 0.00634765625,
+      "p_holm": 0.019
+     },
+     "wilcoxon_exact": {
+      "family_size": 3,
+      "n_nonzero": 12,
+      "p": 0.00341796875,
+      "p_holm": 0.0103,
+      "w_plus": 3.5
+     }
+    },
+    {
+     "a": "journal_af",
+     "b": "factored_af",
+     "mean_a": 0.2917,
+     "mean_b": 0.4583,
+     "mean_diff": -0.1667,
+     "n_characters": 12,
+     "sign_test": {
+      "family_size": 3,
+      "n_neg": 5,
+      "n_nonzero": 6,
+      "n_pos": 1,
+      "p": 0.21875,
+      "p_holm": 0.2188
+     },
+     "wilcoxon_exact": {
+      "family_size": 3,
+      "n_nonzero": 6,
+      "p": 0.21875,
+      "p_holm": 0.2188,
+      "w_plus": 3.5
+     }
+    }
+   ],
+   "model": "gemma4:e4b-it-q4_K_M"
+  }
+ ]
+}

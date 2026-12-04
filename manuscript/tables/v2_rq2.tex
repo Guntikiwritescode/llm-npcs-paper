@@ -1,0 +1,34 @@
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+& \multicolumn{4}{c}{AF-LP} & \multicolumn{4}{c}{RF} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+& \multicolumn{2}{c}{twin gap} & \multicolumn{2}{c}{persona$-$bare} & \multicolumn{2}{c}{twin gap} & \multicolumn{2}{c}{persona$-$bare} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Model & bare & persona & twin gap & $P$ twin & bare & persona & twin gap & $P$ twin \\
+\midrule
+Llama-3.2 3B & \textbf{0.17}\sigs{} & \textbf{0.15}\sigs{} & $-$0.02 & $-$0.03 & \textbf{0.21}\sigs{} & \textbf{0.20}\sigs{} & $-$0.01 & $-$0.04 \\
+ & {\scriptsize [0.13, 0.21]} & {\scriptsize [0.12, 0.19]} & {\scriptsize [$-$0.05, 0.01]} & {\scriptsize [$-$0.06, 0.01]} & {\scriptsize [0.12, 0.31]} & {\scriptsize [0.11, 0.30]} & {\scriptsize [$-$0.10, 0.08]} & {\scriptsize [$-$0.12, 0.04]} \\[1pt]
+Gemma-4 E4B & \textbf{0.45}\sigs{} & \textbf{0.31}\sigs{} & \textbf{$-$0.14}\sigs{} & 0.09 & \textbf{0.56}\sigs{} & \textbf{0.30}\sigs{} & \textbf{$-$0.26}\sigs{} & \textbf{0.17} \\
+ & {\scriptsize [0.35, 0.55]} & {\scriptsize [0.23, 0.40]} & {\scriptsize [$-$0.22, $-$0.06]} & {\scriptsize [$-$0.01, 0.20]} & {\scriptsize [0.42, 0.69]} & {\scriptsize [0.18, 0.42]} & {\scriptsize [$-$0.37, $-$0.14]} & {\scriptsize [0.05, 0.30]} \\[1pt]
+\rowcolor{gray!12}Qwen2.5 7B base & \textbf{0.14}\sigs{} & \textbf{0.11}\sigs{} & \textbf{$-$0.03} & \textbf{$-$0.05} & -- & -- & -- & -- \\
+\rowcolor{gray!12} & {\scriptsize [0.10, 0.18]} & {\scriptsize [0.08, 0.14]} & {\scriptsize [$-$0.06, $-$0.01]} & {\scriptsize [$-$0.09, $-$0.01]} &  &  &  &  \\[1pt]
+Qwen2.5 7B Instr. & \textbf{0.24}\sigs{} & \textbf{0.24}\sigs{} & 0.00 & 0.01 & \textbf{0.32}\sigs{} & \textbf{0.33}\sigs{} & 0.02 & $-$0.07 \\
+ & {\scriptsize [0.12, 0.37]} & {\scriptsize [0.15, 0.34]} & {\scriptsize [$-$0.10, 0.10]} & {\scriptsize [$-$0.10, 0.12]} & {\scriptsize [0.20, 0.44]} & {\scriptsize [0.23, 0.44]} & {\scriptsize [$-$0.11, 0.14]} & {\scriptsize [$-$0.22, 0.07]} \\[1pt]
+\rowcolor{gray!12}Llama-3.1 8B base & \textbf{0.07}\sigs{} & \textbf{0.07}\sigs{} & 0.01 & \textbf{$-$0.03} & -- & -- & -- & -- \\
+\rowcolor{gray!12} & {\scriptsize [0.05, 0.09]} & {\scriptsize [0.05, 0.10]} & {\scriptsize [$-$0.01, 0.02]} & {\scriptsize [$-$0.06, $-$0.004]} &  &  &  &  \\[1pt]
+Llama-3.1 8B Instr. & \textbf{0.31}\sigs{} & \textbf{0.24}\sigs{} & \textbf{$-$0.07} & $-$0.01 & -- & -- & -- & -- \\
+ & {\scriptsize [0.23, 0.39]} & {\scriptsize [0.18, 0.31]} & {\scriptsize [$-$0.12, $-$0.02]} & {\scriptsize [$-$0.08, 0.06]} &  &  &  &  \\[1pt]
+R1-Distill-Llama 8B & \textbf{0.10}\sigs{} & \textbf{0.08}\sigs{} & $-$0.02 & 0.00 & -- & -- & -- & -- \\
+ & {\scriptsize [0.07, 0.14]} & {\scriptsize [0.05, 0.11]} & {\scriptsize [$-$0.05, 0.01]} & {\scriptsize [$-$0.06, 0.06]} &  &  &  &  \\[1pt]
+Gemma-3 12B & \textbf{0.47}\sigs{} & \textbf{0.36}\sigs{} & $-$0.11 & \textbf{0.18}\sigs{} & -- & -- & -- & -- \\
+ & {\scriptsize [0.35, 0.59]} & {\scriptsize [0.23, 0.49]} & {\scriptsize [$-$0.22, 0.01]} & {\scriptsize [0.09, 0.28]} &  &  &  &  \\[1pt]
+Qwen2.5 32B Instr. & \textbf{0.56}\sigs{} & \textbf{0.47}\sigs{} & $-$0.10 & 0.09 & -- & -- & -- & -- \\
+ & {\scriptsize [0.43, 0.70]} & {\scriptsize [0.33, 0.61]} & {\scriptsize [$-$0.20, 0.002]} & {\scriptsize [$-$0.01, 0.18]} &  &  &  &  \\[1pt]
+R1-Distill-Qwen 32B & \textbf{0.37}\sigs{} & \textbf{0.36}\sigs{} & $-$0.01 & 0.03 & -- & -- & -- & -- \\
+ & {\scriptsize [0.28, 0.47]} & {\scriptsize [0.26, 0.46]} & {\scriptsize [$-$0.09, 0.06]} & {\scriptsize [$-$0.05, 0.12]} &  &  &  &  \\[1pt]
+Llama-3.3 70B Instr. & \textbf{0.48}\sigs{} & \textbf{0.43}\sigs{} & $-$0.05 & 0.04 & \textbf{0.61}\sigs{} & \textbf{0.64}\sigs{}\supn{22} & 0.00\supn{22} & 0.00\supn{22} \\
+ & {\scriptsize [0.36, 0.61]} & {\scriptsize [0.30, 0.56]} & {\scriptsize [$-$0.16, 0.06]} & {\scriptsize [$-$0.06, 0.14]} & {\scriptsize [0.49, 0.72]} & {\scriptsize [0.47, 0.79]} & {\scriptsize [$-$0.15, 0.15]} & {\scriptsize [$-$0.08, 0.09]} \\[1pt]
+R1-Distill-Llama 70B & \textbf{0.35}\sigs{} & \textbf{0.36}\sigs{} & 0.01 & $-$0.03 & -- & -- & -- & -- \\
+ & {\scriptsize [0.26, 0.46]} & {\scriptsize [0.26, 0.47]} & {\scriptsize [$-$0.07, 0.09]} & {\scriptsize [$-$0.11, 0.05]} &  &  &  &  \\[1pt]
+\bottomrule
+\end{tabular}

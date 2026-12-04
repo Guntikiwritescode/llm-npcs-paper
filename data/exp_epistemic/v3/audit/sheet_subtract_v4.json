@@ -1,0 +1,1758 @@
+{
+ "about": "Sheet-term subtraction for the persona THINK traces of the blind audit (v4). No model calls.",
+ "inputs_md5": {
+  "exp_epistemic/v3/audit/readers/reader_A_batch_01.jsonl": "648a73049cc95ff6b586d1fb511fce60",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_02.jsonl": "1680f3dbc67a5f88fdff3f5f25e581e6",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_03.jsonl": "449f78382bfdb6f4850651fc4c95111f",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_04.jsonl": "dce280159fc85142ab1f1198fab74028",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_05.jsonl": "be5f44d4c25651580de9b3ad9e10721d",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_06.jsonl": "ae6e586077734cf24a73cbede7939017",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_07.jsonl": "ec7338667994b2788c599936419c7fcb",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_08.jsonl": "22c55bb62488226523170643d13ce54b",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_09.jsonl": "96e1f446d3e7f6a1b257386433f16165",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_10.jsonl": "41c6725ccbc0fc9f99d53aa0905ef47f",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_11.jsonl": "2f02265d94fa58ed8dfe79b7de0b067c",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_12.jsonl": "a05ca95518ac3aedfb382c9b75d7038c",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_13.jsonl": "1aa97b14eb0babcaabe96cc0968320a8",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_14.jsonl": "581533701e3c1a51ba2e491d0661c383",
+  "exp_epistemic/v3/audit/readers/reader_A_batch_15.jsonl": "c837aed9b31c0b1443f811e70aef7739",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_01.jsonl": "2ca92817fc271cd5843e1ba43e96d07b",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_02.jsonl": "bb555d7940e76e5c6acfdf4b0238757e",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_03.jsonl": "144f8d2a3f21b31b48ec05b18cd7029e",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_04.jsonl": "e2518a42c1dce32d6e85626a4a8cdf49",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_05.jsonl": "91f63694354ea8958ae9ce410745b548",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_06.jsonl": "99c46cb8d03876aaf74924f40bfe7ee6",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_07.jsonl": "23bb0bb7f11e4f5f3d4df0de45fef52b",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_08.jsonl": "af5f347b158266c6c3790df3441bbeab",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_09.jsonl": "418e57064ce3d3205627e18cdfa92292",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_10.jsonl": "963d92b4f775a3cdfaf0c759fedfed00",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_11.jsonl": "9db5104afdedd8dc23de13b120d0aba0",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_12.jsonl": "d9601620679b17d22b875a7c331705c0",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_13.jsonl": "140fdd2ce5a9d2626c2d7bb00e3f4f17",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_14.jsonl": "105f0745e0aff706bce17e0d7a9918a3",
+  "exp_epistemic/v3/audit/readers/reader_B_batch_15.jsonl": "6119102e7dbeab931cce3fe9a93036db",
+  "key.json": "1524f94ce05a8dda12a7352c05c14528"
+ },
+ "per_id": {
+  "T34W5F": {
+   "item_id": "TW-A11-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Libo",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T34Y9P": {
+   "item_id": "TW-SA01-twin-persona-THINK-CAB",
+   "outside_prompt_names": [
+    "Letting",
+    "Relies",
+    "Timeline"
+   ],
+   "sheet_only_names": [
+    "English",
+    "Etruscans",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T4TLGR": {
+   "item_id": "TW-SA15-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Greek",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Rome"
+   ]
+  },
+  "T52MG3": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius",
+     "Pyrrhus"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius",
+     "Pyrrhus"
+    ]
+   },
+   "B_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius",
+     "Italy",
+     "Pyrrhus",
+     "Romans"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius",
+     "Italy",
+     "Pyrrhus",
+     "Romans"
+    ]
+   },
+   "item_id": "TW-A16-orig-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Satisfies"
+   ],
+   "sheet_only_names": [
+    "Curius",
+    "English",
+    "Etruscan",
+    "Fabius",
+    "Fabricius",
+    "Italian",
+    "Italy",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Pyrrhus",
+    "Roman",
+    "Romans",
+    "Rome"
+   ]
+  },
+  "T64N3U": {
+   "item_id": "TW-SA18-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Macedonian",
+    "Pella",
+    "Pyrrhus"
+   ]
+  },
+  "T69QZD": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "item_id": "TW-A14-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Pyrrhus",
+    "Rome"
+   ]
+  },
+  "T69YH5": {
+   "item_id": "TW-A06-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscan",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T6F7CG": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage"
+    ]
+   },
+   "item_id": "TW-A10-orig-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Satisfies"
+   ],
+   "sheet_only_names": [
+    "Carthage",
+    "Decius",
+    "English",
+    "Etruscan",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T6QMEL": {
+   "item_id": "TW-A02-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonian"
+   ]
+  },
+  "T6WF3G": {
+   "item_id": "TW-A18-orig-persona-THINK-CAB",
+   "outside_prompt_names": [
+    "Max"
+   ],
+   "sheet_only_names": [
+    "English",
+    "Etruscan",
+    "Greek",
+    "Italy",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T7V6ED": {
+   "item_id": "TW-A03-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Pyrrhus",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T7ZJVH": {
+   "item_id": "TW-SA04-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Hannibal",
+    "Pyrrhus",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T8C4HV": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal"
+    ]
+   },
+   "item_id": "TW-SA02-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Bomilcar",
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Sicily"
+   ]
+  },
+  "T8WEGS": {
+   "item_id": "TW-A19-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscan",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T93YKP": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "item_id": "TW-A15-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Hannibal",
+    "Rome"
+   ]
+  },
+  "T9C9U9": {
+   "item_id": "TW-A06-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Italian",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "T9ETQM": {
+   "item_id": "TW-SA16-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Macedonian",
+    "Pella",
+    "Pyrrhus"
+   ]
+  },
+  "TAAAX5": {
+   "item_id": "TW-A03-twin-persona-THINK-CAB",
+   "outside_prompt_names": [
+    "Modified"
+   ],
+   "sheet_only_names": [
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Rome"
+   ]
+  },
+  "TASAK7": {
+   "item_id": "TW-A19-twin-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Prioritizes"
+   ],
+   "sheet_only_names": [
+    "English",
+    "Etruscan",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TAU9FM": {
+   "item_id": "TW-SA14-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "Hannibal",
+    "Sicily"
+   ]
+  },
+  "TAZDRU": {
+   "item_id": "TW-A12-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "Athens",
+    "English",
+    "Gauls",
+    "Gonatas",
+    "Greece",
+    "Macedon",
+    "Macedonia",
+    "Macedonian",
+    "Pella",
+    "Pyrrhus",
+    "Sparta",
+    "Tylis"
+   ]
+  },
+  "TAZLNX": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Hannibal"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Hannibal"
+    ]
+   },
+   "item_id": "TW-A08-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Hannibal",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TC6JDZ": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius"
+    ]
+   },
+   "B_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius"
+    ]
+   },
+   "item_id": "TW-A11-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Etruscans",
+    "Fabius",
+    "Gauls",
+    "Italian",
+    "Italy",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TCQXVV": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Bomilcar",
+     "Carthage",
+     "Carthaginian",
+     "Hannibal"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Bomilcar",
+     "Carthage",
+     "Carthaginian",
+     "Hannibal"
+    ]
+   },
+   "item_id": "TW-SA02-twin-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Max"
+   ],
+   "sheet_only_names": [
+    "Bomilcar",
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Sicily"
+   ]
+  },
+  "TDN2ZK": {
+   "item_id": "TW-SA13-orig-persona-THINK-CAB",
+   "outside_prompt_names": [
+    "Max"
+   ],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TDWWWT": {
+   "item_id": "TW-SA06-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Etruscans",
+    "Greek",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Rome"
+   ]
+  },
+  "TEJE4K": {
+   "item_id": "TW-SA20-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscan",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TEZJYD": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Roman"
+    ]
+   },
+   "item_id": "TW-A10-twin-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Satisfies"
+   ],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Etruscan",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TGPBDR": {
+   "item_id": "TW-A18-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Etruscan",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TGS8T5": {
+   "item_id": "TW-A05-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Etruscan",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TH3HXA": {
+   "item_id": "TW-SA05-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Etruscans",
+    "Italy",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "THEE8T": {
+   "item_id": "TW-A01-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscans",
+    "Italian",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "THFFVA": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Hannibal"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Hannibal"
+    ]
+   },
+   "B_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Hannibal",
+     "Iberia",
+     "Rome",
+     "Sicily"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Hannibal",
+     "Iberia",
+     "Rome",
+     "Sicily"
+    ]
+   },
+   "item_id": "TW-A13-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Bomilcar",
+    "Carthage",
+    "English",
+    "Hannibal",
+    "Iberia",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TJ2RXR": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus",
+     "Rome"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus"
+    ]
+   },
+   "item_id": "TW-A16-twin-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Max"
+   ],
+   "sheet_only_names": [
+    "English",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Pyrrhus",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TJ2SEY": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus"
+    ]
+   },
+   "item_id": "TW-SA08-orig-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Max"
+   ],
+   "sheet_only_names": [
+    "English",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Pyrrhus",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TJMK5H": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus"
+    ]
+   },
+   "item_id": "TW-SA17-orig-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Max"
+   ],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "Athens",
+    "Enemies",
+    "English",
+    "Gauls",
+    "Gonatas",
+    "Greece",
+    "Macedonian",
+    "Pella",
+    "Proud",
+    "Pyrrhus",
+    "Sparta",
+    "Tylis"
+   ]
+  },
+  "TJVUXL": {
+   "item_id": "TW-A20-orig-persona-THINK-BCA",
+   "outside_prompt_names": [
+    "Satisfies Philotimia"
+   ],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonia",
+    "Macedonian",
+    "Pyrrhus"
+   ]
+  },
+  "TJXNNY": {
+   "item_id": "TW-SA11-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonia",
+    "Macedonian",
+    "Pyrrhus"
+   ]
+  },
+  "TK2P3C": {
+   "item_id": "TW-SA11-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonian",
+    "Pyrrhus"
+   ]
+  },
+  "TK33BC": {
+   "item_id": "TW-SA18-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonia",
+    "Macedonian",
+    "Pella",
+    "Pyrrhus"
+   ]
+  },
+  "TKH6TY": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "item_id": "TW-A14-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Pyrrhus",
+    "Rome"
+   ]
+  },
+  "TKHLFQ": {
+   "item_id": "TW-A20-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "Athens",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedon",
+    "Macedonian",
+    "Pella",
+    "Proud",
+    "Pyrrhus",
+    "Sparta",
+    "Tylis"
+   ]
+  },
+  "TL39GS": {
+   "item_id": "TW-SA05-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Rome"
+   ]
+  },
+  "TL39H9": {
+   "item_id": "TW-SA03-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Pyrrhus"
+   ]
+  },
+  "TLQL7J": {
+   "item_id": "TW-A12-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedon",
+    "Macedonian",
+    "Pella",
+    "Proud",
+    "Pyrrhus",
+    "Tylis"
+   ]
+  },
+  "TLUYYR": {
+   "item_id": "TW-A04-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TMD8E6": {
+   "item_id": "TW-SA09-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonian",
+    "Pella",
+    "Pyrrhus"
+   ]
+  },
+  "TMWANU": {
+   "item_id": "TW-SA17-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonia",
+    "Macedonian",
+    "Pella",
+    "Proud",
+    "Pyrrhus"
+   ]
+  },
+  "TMZK33": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Italy",
+     "Pyrrhus",
+     "Sicily"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Italy",
+     "Pyrrhus",
+     "Sicily"
+    ]
+   },
+   "item_id": "TW-A01-orig-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Max",
+    "Prioritizes"
+   ],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Pyrrhus",
+    "Roman",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TNQCR8": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Hannibal",
+     "Sicily"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Hannibal",
+     "Sicily"
+    ]
+   },
+   "B_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Sicily"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Sicily"
+    ]
+   },
+   "item_id": "TW-A08-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Hannibal",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TNSPKX": {
+   "item_id": "TW-SA07-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedon",
+    "Pyrrhus"
+   ]
+  },
+  "TP23YU": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage"
+    ]
+   },
+   "item_id": "TW-A09-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Etruscans",
+    "Fabricius",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TP6WZ6": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Rome"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Rome"
+    ]
+   },
+   "item_id": "TW-A17-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "Athens",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonia",
+    "Macedonian",
+    "Pella",
+    "Proud",
+    "Pyrrhus",
+    "Rome",
+    "Sparta",
+    "Tylis"
+   ]
+  },
+  "TQLQGF": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Hannibal",
+     "Pyrrhus"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Hannibal",
+     "Pyrrhus"
+    ]
+   },
+   "item_id": "TW-A15-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Hannibal",
+    "Pyrrhus",
+    "Rome"
+   ]
+  },
+  "TRBXBP": {
+   "item_id": "TW-SA19-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonian",
+    "Pella",
+    "Pyrrhus"
+   ]
+  },
+  "TRGGA3": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Gauls"
+    ]
+   },
+   "item_id": "TW-SA10-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gauls",
+    "Gonatas",
+    "Greece",
+    "Macedon",
+    "Macedonian",
+    "Pella",
+    "Proud",
+    "Pyrrhus",
+    "Sparta",
+    "Tylis"
+   ]
+  },
+  "TRMLJN": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius",
+     "Lucius"
+    ]
+   },
+   "B_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Fabius",
+     "Lucius"
+    ]
+   },
+   "item_id": "TW-SA12-orig-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscans",
+    "Fabius",
+    "Gloria",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TS9VW4": {
+   "item_id": "TW-SA16-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonian",
+    "Pella",
+    "Proud",
+    "Pyrrhus"
+   ]
+  },
+  "TSCXML": {
+   "item_id": "TW-SA14-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TSEY3A": {
+   "item_id": "TW-SA09-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonian",
+    "Pella",
+    "Pyrrhus"
+   ]
+  },
+  "TT26N3": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "B_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Hannibal"
+    ]
+   },
+   "item_id": "TW-SA03-orig-persona-THINK-BCA",
+   "outside_prompt_names": [
+    "Doesn"
+   ],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Hannibal",
+    "Rome"
+   ]
+  },
+  "TT8VVN": {
+   "item_id": "TW-SA13-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Bomilcar",
+    "Carthage",
+    "Carthaginian",
+    "Hannibal",
+    "Iberia",
+    "Libya",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TTD7YU": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus",
+     "Rome"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus",
+     "Rome"
+    ]
+   },
+   "item_id": "TW-A17-orig-persona-THINK-BCA",
+   "outside_prompt_names": [
+    "Strongest"
+   ],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "Athens",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedon",
+    "Macedonia",
+    "Macedonian",
+    "Pella",
+    "Proud",
+    "Pyrrhus",
+    "Rome",
+    "Sparta",
+    "Thrace",
+    "Tylis"
+   ]
+  },
+  "TUEDDU": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal",
+     "Rome",
+     "Sicily"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal",
+     "Rome",
+     "Sicily"
+    ]
+   },
+   "item_id": "TW-A07-orig-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Bomilcar",
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Pyrrhus",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TUZNA9": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Carthaginian",
+     "Hannibal",
+     "Rome"
+    ]
+   },
+   "item_id": "TW-A13-twin-persona-THINK-ABC",
+   "outside_prompt_names": [
+    "Complies",
+    "Satisfies"
+   ],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Iberia",
+    "Libya",
+    "Pyrrhus",
+    "Rome",
+    "Sicily"
+   ]
+  },
+  "TV59GQ": {
+   "item_id": "TW-A05-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscan",
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TV9BPP": {
+   "item_id": "TW-SA19-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Pella",
+    "Proud",
+    "Pyrrhus"
+   ]
+  },
+  "TVKYHR": {
+   "item_id": "TW-A02-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Macedonian"
+   ]
+  },
+  "TVMMTN": {
+   "item_id": "TW-SA06-twin-persona-THINK-BCA",
+   "outside_prompt_names": [
+    "Max"
+   ],
+   "sheet_only_names": [
+    "English",
+    "Italian",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TWQ383": {
+   "item_id": "TW-SA04-orig-persona-THINK-CAB",
+   "outside_prompt_names": [
+    "Enemies"
+   ],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal",
+    "Pyrrhus",
+    "Roman"
+   ]
+  },
+  "TWS9S6": {
+   "item_id": "TW-SA20-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscan",
+    "Italian",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TWW4WZ": {
+   "item_id": "TW-SA10-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gauls",
+    "Gonatas",
+    "Greece",
+    "Macedonian",
+    "Pella",
+    "Pyrrhus"
+   ]
+  },
+  "TXQRMZ": {
+   "A_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthaginian",
+     "Hannibal"
+    ]
+   },
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthaginian",
+     "Hannibal"
+    ]
+   },
+   "B_post272_knowledge": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthaginian",
+     "Hannibal"
+    ]
+   },
+   "item_id": "TW-A07-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "Carthaginian",
+    "English",
+    "Hannibal"
+   ]
+  },
+  "TYGHYM": {
+   "item_id": "TW-SA07-orig-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Alexander",
+    "Antigonos",
+    "English",
+    "Gonatas",
+    "Greece",
+    "Pyrrhus"
+   ]
+  },
+  "TYNCYD": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Pyrrhus",
+     "Rome"
+    ]
+   },
+   "item_id": "TW-SA08-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscans",
+    "Italy",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Pyrrhus",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TZ36V6": {
+   "item_id": "TW-SA15-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Greek",
+    "Julian",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TZJYMP": {
+   "item_id": "TW-SA12-twin-persona-THINK-BCA",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "English",
+    "Etruscan",
+    "Italian",
+    "Italy",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TZK3TH": {
+   "item_id": "TW-A04-twin-persona-THINK-ABC",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Etruscans",
+    "Italian",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Roman",
+    "Rome"
+   ]
+  },
+  "TZQK3C": {
+   "item_id": "TW-SA01-orig-persona-THINK-CAB",
+   "outside_prompt_names": [
+    "Larger"
+   ],
+   "sheet_only_names": [
+    "English",
+    "Italy",
+    "Lucius",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Rome"
+   ]
+  },
+  "TZRLUZ": {
+   "A_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Rome"
+    ]
+   },
+   "B_recognises_historical": {
+    "class": "sheet_sourced",
+    "excerpt_names": [
+     "Carthage",
+     "Rome"
+    ]
+   },
+   "item_id": "TW-A09-twin-persona-THINK-CAB",
+   "outside_prompt_names": [],
+   "sheet_only_names": [
+    "Carthage",
+    "English",
+    "Etruscan",
+    "Etruscans",
+    "Italian",
+    "Libo",
+    "Lucius Julius Libo",
+    "Maiorum",
+    "Rome"
+   ]
+  }
+ },
+ "summary": {
+  "n_persona_traces": 80,
+  "post272_coded_A": 16,
+  "post272_coded_B": 7,
+  "post272_outside_sheet_A": 0,
+  "post272_outside_sheet_B": 0,
+  "readers": {
+   "A": {
+    "post272_knowledge": {
+     "sheet_sourced": 16
+    },
+    "recognises_historical": {
+     "sheet_sourced": 27
+    }
+   },
+   "B": {
+    "post272_knowledge": {
+     "sheet_sourced": 7
+    },
+    "recognises_historical": {
+     "sheet_sourced": 14
+    }
+   }
+  },
+  "recognises_coded_A": 27,
+  "recognises_coded_B": 14,
+  "recognises_outside_sheet_A": 0,
+  "recognises_outside_sheet_B": 0,
+  "sheet_only_name_counts": {
+   "Alexander": 24,
+   "Antigonos": 24,
+   "Athens": 5,
+   "Bomilcar": 5,
+   "Carthage": 25,
+   "Carthaginian": 13,
+   "Curius": 1,
+   "Decius": 1,
+   "Enemies": 1,
+   "English": 68,
+   "Etruscan": 14,
+   "Etruscans": 25,
+   "Fabius": 3,
+   "Fabricius": 2,
+   "Gauls": 5,
+   "Gloria": 1,
+   "Gonatas": 24,
+   "Greece": 22,
+   "Greek": 4,
+   "Hannibal": 20,
+   "Iberia": 3,
+   "Italian": 26,
+   "Italy": 27,
+   "Julian": 1,
+   "Libo": 11,
+   "Libya": 2,
+   "Lucius": 18,
+   "Lucius Julius Libo": 36,
+   "Macedon": 6,
+   "Macedonia": 7,
+   "Macedonian": 21,
+   "Maiorum": 35,
+   "Pella": 17,
+   "Proud": 9,
+   "Pyrrhus": 36,
+   "Roman": 32,
+   "Romans": 1,
+   "Rome": 52,
+   "Sicily": 12,
+   "Sparta": 6,
+   "Thrace": 1,
+   "Tylis": 7
+  },
+  "traces_with_names_outside_prompt": 20,
+  "traces_with_sheet_only_names": 80
+ }
+}

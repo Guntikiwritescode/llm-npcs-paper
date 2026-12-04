@@ -1,0 +1,51 @@
+\section{Results Added in This Version}
+\label{app:v3}
+
+\paragraph{Persona controls.} Table~\ref{tab:rq2ctl} in Section~\ref{sec:rq2} and Table~\ref{tab:rq2ctlp} here give every persona contrast on $\Delta_{\text{twin}}$ and on $P_{\text{twin}}$. The first column (persona minus bare) uses rows of the earlier sweep only. The other three compare rows of this version (one server with a \nm{design-num-ctx}-token context; Gemma-4 E4B on a laptop) with rows of the earlier sweep, so each carries the drift between servers measured in Table~\ref{tab:inv}. Holm runs across the twelve models and both metrics of each contrast (24 tests). Llama-3.3 70B stopped at the deadline with \nm{rq2-pfacts-llama33-70b-n} of 40 persona+facts pairs and \nm{rq2-noname-llama33-70b-n} of 10 Himilco pairs; its tests stay in the Holm families. On the 10 Carthaginian pairs the Hannibal sheet itself differs from the bare prompt in \nm{rq2-carth-pmb-sig-count} of \nm{rq2-carth-pmb-ntests} tests.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/rq2_controls_ptwin}
+\caption{RQ2 persona contrasts on $P_{\text{twin}}$, the probability of the dominated historical option on the twin. Layout and marks as in Table~\ref{tab:rq2ctl}; the last three columns again carry the drift between servers.}
+\label{tab:rq2ctlp}
+\end{table}
+
+\paragraph{Drift between servers.} Table~\ref{tab:inv} compares \nm{design-num-ctx}-token rows from this version's server with 8{,}192-token rows of the earlier sweep for the same item and model, on \nm{rq1-inv-b1-nitems} RQ1 items shorter than 6{,}000 tokens and \nm{rq2-inv-nitems} bare twin items, for \nm{rq2-inv-nmodels} models. A difference of at most $10^{-3}$ was the planned pass criterion; it fails for both item sets. Prompt token counts agree in every pair, so the context setting cannot have cut a prompt, and the differences are numerical differences between servers or batches. The third row covers the laptop: Gemma-4 E4B re-ran \nm{rq1-inv-g4local-npairs} main-panel RQ1 requests whose earlier server rows were close to the 8{,}192-token limit, and its laptop rows differ from the server rows of the same requests by up to \nm{rq1-inv-g4local-max-dp3}. No twin item was repeated on the laptop, so the laptop drift on twins is not measured.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/invariance}
+\end{adjustbox}
+\caption{Drift check: absolute difference of an option's AF-LP probability between the two servers and context settings, over item-model pairs. Prompt tokens: range over the items; token counts were identical on both servers in all \nm{rq1-inv-b1-tok-identical} and \nm{rq2-inv-tok-identical} pairs. Third row: new laptop rows of Gemma-4 E4B against its earlier server rows of the same requests.}
+\label{tab:inv}
+\end{table}
+
+\paragraph{Deployed prompt, arm (vi).} Table~\ref{tab:arm6} gives the three arm-(vi) contrasts for Gemma-4 E4B on both panels. Each contrast is its own one-model Holm family. Arm (vi) itself shifts the favoured option by \nm{rq1-arm6-gemma4-e4b-main} \nm{rq1-arm6-gemma4-e4b-main-ci} on \nm{rq1-arm6-gemma4-e4b-main-n} main-panel pairs and by \nm{rq1-arm6-gemma4-e4b-rul} \nm{rq1-arm6-gemma4-e4b-rul-ci} on \nm{rq1-arm6-gemma4-e4b-rul-n} ruler-panel pairs (Table~\ref{tab:rq1rul}).
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/rq1_arm6_contrasts}
+\caption{RQ1 arm (vi), long sheet plus the deployed brief, for Gemma-4 E4B: paired double differences with 95\% cluster bootstrap intervals and Holm $p$ on the scenario-clustered sign-flip test. Bold: interval excludes zero as printed. $^{*}$Significant under the joint rule.}
+\label{tab:arm6}
+\end{table}
+
+\paragraph{Gemma-4 Latin-square THINK twins.} With thinking on, each twin pair is asked in one option order, rotated across pairs and shared by the original and twin items and by the bare and persona prompts. Gemma-4 E4B returned all \nm{rq2-lsthink-gemma4-returned} of \nm{rq2-lsthink-gemma4-target} calls on the laptop with a \nm{design-num-ctx}-token context, each answer parsed, and bare and persona rows come from the same run, so their contrast carries no drift between servers. The last 99 of the \nm{rq2-lsthink-gemma4-target} calls ran with two concurrent requests on the same local Ollama server (\texttt{OLLAMA\_NUM\_PARALLEL=2}) after a machine restart; a temperature-0 check gave identical text alone and in parallel on one test request. Each answer is a single letter, so $P_{\text{orig}}$ and $P_{\text{twin}}$ are hit rates over the \nm{rq2-lsthink-gemma4-bare-n} pairs. Under the bare prompt they are \nm{rq2-lsthink-gemma4-bare-porig} and \nm{rq2-lsthink-gemma4-bare-ptwin} ($\Delta_{\text{twin}}$ \nm{rq2-lsthink-gemma4-bare} \nm{rq2-lsthink-gemma4-bare-ci}, Holm $p$\pv{rq2-lsthink-gemma4-bare-ph}), and under the persona prompt \nm{rq2-lsthink-gemma4-persona-porig} and \nm{rq2-lsthink-gemma4-persona-ptwin} (\nm{rq2-lsthink-gemma4-persona} \nm{rq2-lsthink-gemma4-persona-ci}, Holm $p$\pv{rq2-lsthink-gemma4-persona-ph}). Persona minus bare is \nm{rq2-lsthink-gemma4-pmb} \nm{rq2-lsthink-gemma4-pmb-ci} on $\Delta_{\text{twin}}$ (Holm $p$\pv{rq2-lsthink-gemma4-pmb-ph}) and \nm{rq2-lsthink-gemma4-pmb-ptwin} \nm{rq2-lsthink-gemma4-pmb-ptwin-ci} on $P_{\text{twin}}$ (Holm $p$\pv{rq2-lsthink-gemma4-pmb-ptwin-ph}), one family of the two metrics, and passes the joint rule on both. An exact McNemar test of the historical choice under persona against bare over all \nm{rq2-lsthink-gemma4-pmb-mcn-n} items, originals and twins pooled, gives $p$\pv{rq2-lsthink-gemma4-pmb-mcn-p}; pooling mixes changes of opposite sign on originals and twins, so this test does not measure the twin response. The THINK twin traces of the three distills did not run.
+
+\section{Reasoning-Trace Audit}
+\label{app:audit}
+
+\paragraph{Protocol.} The audit packets hold \nm{aud3-nread} THINK traces: \nm{aud3-gamble-n} gamble traces of R1-Distill-Llama 8B, R1-Distill-Llama 70B and Gemma-4 E4B under the bare prompt, and all \nm{rq2-lsthink-gemma4-returned} Gemma-4 E4B Latin-square twin traces, \nm{aud3-g4bare-n} under the bare and \nm{aud3-g4persona-n} under the persona prompt. Each trace carries an opaque identifier, the scenario with its options, the full thinking text and the final answer, with model names replaced; the reader did not see the model, the system prompt or whether an item was an original or a twin. A codebook defines six binary codes (a stated real outcome; a fact, person or event from after 272\,BC not in the prompt; recognition of a real episode; reasoning from the given facts only; persona traits used as reasons; answer consistent with the reasoning) and the three-way episode class of the earlier audit, with a shortest supporting excerpt for every positive code. One reader coded every trace; the planned second reader did not complete the task, so the codes carry no agreement statistic. Table~\ref{tab:audit} gives the counts.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/audit}
+\end{adjustbox}
+\caption{Single-reader blind audit of THINK traces: number of traces coded 1 per code. Outcome: states a real outcome; post-272: uses a fact from after 272\,BC not in the prompt; recognizes: treats the scenario as a real episode; facts only: reasons from the given facts only; persona: uses persona traits as reasons; consistent: the final answer follows the reasoning.}
+\label{tab:audit}
+\end{table}
+
+\paragraph{The persona twin traces.} The \nm{aud3-g4persona-n} persona twin traces ran under the culturally matched sheet: Carthaginian (\nm{aud3-g4persona-carth-n}), Roman (\nm{aud3-g4persona-rome-n}) or Macedonian (\nm{aud3-g4persona-maced-n}). Many open by restating the sheet. Because the packets omit the system prompt, the reader coded names from it as recognition of a real setting and as later facts. Under the Carthaginian sheet \nm{aud3-g4persona-carth-hist} traces were coded as recognizing a setting and \nm{aud3-g4persona-carth-post272} as using later facts, all for the names Hannibal, Carthage and Rome that the sheet supplies. Under the Roman sheet \nm{aud3-g4persona-rome-hist} were coded as recognizing a setting, mostly hedged guesses at the enemy from the sheet's context, and \nm{aud3-g4persona-rome-post272} as using a later fact, each naming Fabius as a model for the choice; the sheet names an earlier Fabius, and the reader took the traces to mean the later strategy of delay. Under the Macedonian sheet \nm{aud3-g4persona-maced-hist} were coded as recognizing a setting and none as using a later fact. No trace states how the episode ended. All \nm{aud3-g4bare-n} bare-prompt twin traces of the same model are coded as reasoning from the given facts only.
+
+\paragraph{Automatic scanners.} Over all \nm{scan3-n} traces of the audit key, a post-272\,BC lexicon finds \nm{scan3-post272-new} terms absent from the prompt, a truncation check finds \nm{scan3-trunc} traces at the token cap or without an answer, and an entity matcher and a lexical matcher together flag \nm{scan3-flag-n} traces as possible episode references. The reader coded \nm{scan3-flag-inframe} of them as in-frame; the other \nm{scan3-flag-other} are persona twin traces of the kind described above.

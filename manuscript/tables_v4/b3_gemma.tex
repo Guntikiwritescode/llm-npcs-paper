@@ -1,0 +1,11 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Gemma-4 E4B, 80 replayed states & Calls & Strict valid (\%) & Lenient valid (\%) & Offensive move (share) \\
+\midrule
+Schema (grammar enforced) & \nm{v4-b3g-schema-n} & \nm{v4-b3g-schema-strict} & \nm{v4-b3g-schema-lenient} & \nm{v4-b3g-schema-off} \\
+Freeform JSON & \nm{v4-b3g-free-n} & \nm{v4-b3g-free-strict} & \nm{v4-b3g-free-lenient} & \nm{v4-b3g-free-off} \\
+Think-JSON (reasoning, then JSON) & \nm{v4-b3g-think-n} & \nm{v4-b3g-think-strict} & \nm{v4-b3g-think-lenient} & \nm{v4-b3g-think-off} \\
+\midrule
+Same-faction replay, 4 consuls $\times$ 20 states $\times$ 3 seeds & \nm{v4-sp-ncalls} & \multicolumn{3}{l}{$D_{\mathrm{JS}}=\nm{v4-sp-jsd}$; shuffled-label null \nm{v4-sp-null}; excess \nm{v4-sp-excess} \nm{v4-sp-excess-ci}} \\
+\bottomrule
+\end{tabular}

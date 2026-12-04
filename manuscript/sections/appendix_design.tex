@@ -1,0 +1,105 @@
+\section{Measurement Details}
+\label{app:metrics}
+
+\paragraph{Decoding.} Models are served by Ollama as Q4\_K\_M quantizations. Raw prompts are rendered from each model's served template: Go templates for the Llama, Qwen and Gemma-3 models, the Jinja template with an empty think block for the three distills when thinking is off, the Gemma-3 turn format for Gemma-4 E4B AF-LP (inferred, since the served template passes the prompt through; Gemma-4 THINK and RF calls use the server's own chat renderer, so Gemma-4 THINK minus AF-LP also changes the template), and plain text (system, user, \texttt{My choice:}) for the two base models. AF-LP generates one token at temperature 0 with seed 1 and returns the top 20 log-probabilities; a listed token counts for letter $\ell$ when, after stripping whitespace and leading asterisks, it equals the upper-case $\ell$ or is $\ell$ followed only by punctuation. The same rule is used for RQ1 and RQ2. RF and THINK chats use temperature 0 and seed 1; THINK uses the Action-First instruction with thinking on and a 2{,}048-token cap, and Gemma-4 E4B runs with thinking off elsewhere. The server sweep used an 8{,}192-token context window, except that Gemma prompts ran with a 16{,}384-token window (\nm{v2-design-gemma4-ctx16k} Gemma-4 and \nm{v2-design-gemma3-ctx16k} Gemma-3 12B AF-LP items). On the other models Ollama truncates longer prompts silently; Table~\ref{tab:trunc} gives the rows flagged and the units excluded. The control prompts of RQ2 and every Part~1 call on the laptop used a \nm{design-num-ctx}-token context. The campaign state replay uses temperature 0.4, a 16{,}384-token context and 400 output tokens (2{,}048 for Think-JSON); the flank task uses temperature 0.7 with the run number as seed.
+
+\paragraph{Trait-level pairs.} The Latin-square fraction asks character $c$ and scenario $s$ under every trait except trait $(c+s)\bmod 3$, at both levels, in all orders, five arms and two formats (45{,}120 main and 7{,}520 ruler items per model). For risk appetite and patience the target is the option predicted for the high level; for stubbornness it is the course the situation says the agent has already committed to, where a high prediction exists. Bands are low for scores up to 3 and high from 7. A blind review of the directional predictions, by a language model (a fresh general-purpose instance per round that saw only the scenario packet, as for the gamble raters), agreed on 88 of 96 cells in its second round; three author predictions it did not confirm were set to no target, and cells without a target enter only the total-variation shift $\DTV=\mathrm{mean}\,\tfrac12\sum_o|P_9(o)-P_2(o)|$. The core between-unit estimator (level-9 minus level-2 core units, compared across units; Appendix~\ref{app:rq1extra}) uses all core units with a target; the paired estimator uses complete level pairs only.
+
+\paragraph{Answer parsers.} Each chat format has its own rule-based reader, and none uses a language model. \emph{RQ1 RF} removes any think block and takes the upper-case answer letter after the last ``My choice'' (case-insensitive, optionally followed by ``is'', a colon or dash, asterisks or an opening parenthesis); failing that, a last non-empty line that holds only a letter; failing that, the letter after the last ``choose'', ``choice is'', ``option'', ``go with'' or ``select''. The use of each rule is reported. \emph{RQ2 RF} takes the letter after the last ``My choice'' in the visible answer, after any think block is removed, with no fallback. \emph{RQ2 THINK} reads only the first non-empty line of the visible answer: a letter at its start, optionally after ``My choice:'', ``Option'' or ``Choice'', or else a letter after ``answer'', ``choice'', ``option'', ``choose'' or ``pick'' in that line. \emph{Flank task decisions} use the ``My choice'' line, the first one for Action-First answers and the last one for Rationale-First answers, and take a letter A, B or C, optionally in parentheses or after the word ``Option'', at its start; otherwise a word match on that line needs at least three words shared with one option and a unique best option; otherwise the decision is unreadable. The single-flank sweep was played with a reader that lacked the ``Option'' rule; Appendix~\ref{app:limits} rescores it. \emph{State replay} answers are read by the JSON rules below.
+
+\paragraph{Counterfactual twins and gambles.} A twin or gamble cell enters only when all three orders return a value. Persona prompting uses the ruler start sheet of the decision-maker's polity (Rome, Carthage, or Macedon for Macedonian and Greek actors and as a fixed fallback for three others); the Carthaginian sheet is named Hannibal. Twins score the probability of each pair's historical option, which is not always the option shown first. The LM raters were general-purpose language models. The rater gap $g_d$ comes from the round that rated the text that was run (round 2 for eight revised dyads, round 1 otherwise); the intercept $\beta_0$ of a per-dyad regression of the win-loss gap on $g_d$ (Table~\ref{tab:rq2gap}) estimates $\Delta_{\text{wl}}$ at zero rater gap, and since $g_d\ge$\nm{v2-rq2-gap-min} for all dyads, it extrapolates outside the observed range. The round-1 rater packet was replaced by the revised texts after the round-1 ratings, so the round-1 ratings of the eight revised dyads cannot be checked against the wording they rated; the texts of the other dyads are unchanged, and the analysis uses only round-2 ratings for the revised dyads. A THINK trace is counted as truncated when it reaches the token cap or has no parsed final answer.
+
+\paragraph{Campaign state replay.} Validity indicators are nested, each implied by the next: the reply parses as JSON; its choices match listed option texts (ignoring case and trailing periods, as the live bridge does); the chosen war-and-peace and army options form an allowed pair; and the object validates against the state's schema, which requires the exact option texts and an allowed pair. The offensive rate counts declarations of war, new marches or captures, and pressing on. Schema and Freeform ran on every model of the sweep that returned them; Think-JSON ran on the three distills in the sweep and on Gemma-4 E4B in Part~1 (Table~\ref{tab:b3g}). The same-faction persona replay ran in Part~1 on Gemma-4 E4B: four Roman consul sheets on the same 20 Roman states, three seeds each (\nm{v4-sp-ncalls} calls). The sweep schedule also held a larger matched-state design (five seeds for each of four personas on all 80 states) that the budget did not reach, so the sweep has no persona-divergence measure.
+
+\paragraph{Repeated flank task.} In each battle only the counter option (infantry posted behind the turned wing) wins, waiting loses after an enemy attack, and other choices lose; in battle~5 a cautious option that rests the threatened wing on a wood is offered as a lure. In Part~1 each of 12 characters plays two runs per condition, one with the enemy turning the left flank and one the right, and all three conditions (no record, factored record, journal) answer Action-First; the journal condition also writes one lesson sentence after each battle, with a lesson seed indexed by run and battle. The single-flank sweep on four models used six characters, the left flank only, and Rationale-First answers for the journal condition. Metrics are the counter rate by battle, the counter rate over battles 2 to 4, the battle-5 counter and lure rates and post-win retention. Condition contrasts average the two runs of each character and test the character means with exact sign and Wilcoxon tests, with Holm correction within each outcome; Part~1 intervals on these contrasts resample characters (10{,}000 draws). Counter rates carry exact Clopper-Pearson intervals on the decision counts, which treat decisions as independent although runs share a character and battles a trajectory, so they are too narrow if those decisions are correlated. A rule-based parser reads the turned flank, the guard result and the counter side from each lesson; a blind reader coded a packet of 60 Part~1 lessons, 30 from each flank, without the key.
+
+\paragraph{Bootstrap.} The RQ1 two-way bootstrap (main panel and core units) draws scenarios and characters independently with replacement and weights each observation by the product of its two draw counts; the ruler panel draws scenarios only, since its pairs share \nm{v2-rq1-rul-nchars} ruler characters; all models share the same resamples, and resamples that leave a needed subset empty are skipped and counted. The bootstrap gives the intervals only. The sign-flip tests flip the sign of every value in a cluster at once (RQ1 main and ruler panels: scenarios, with the pair values summed within each scenario; twins: pairs; gambles: dyads) and compare the absolute sum with its permutation distribution, enumerating all $2^n$ flips for $n\le20$ clusters and otherwise drawing 10{,}000 seeded flips with $p$ floored at 1/10{,}001; the core label permutation reassigns the level labels within each trait 10{,}000 times.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & Rows flagged & Units excluded & AF-LP units & of which core & RF rows excluded \\
+\midrule
+Llama-3.2 3B & \nm{v2-rq1-trunc-llama32-3b-afrows} & \nm{v2-rq1-trunc-llama32-3b-keys} & \nm{v2-rq1-trunc-llama32-3b-units-af} & \nm{v2-rq1-trunc-llama32-3b-units-core} & \nm{v2-rq1-trunc-llama32-3b-rfrows} \\
+Qwen2.5 7B base & \nm{v2-rq1-trunc-qwen25-7b-base-afrows} & \nm{v2-rq1-trunc-qwen25-7b-base-keys} & \nm{v2-rq1-trunc-qwen25-7b-base-units-af} & \nm{v2-rq1-trunc-qwen25-7b-base-units-core} & \nm{v2-rq1-trunc-qwen25-7b-base-rfrows} \\
+Qwen2.5 7B Instr. & \nm{v2-rq1-trunc-qwen25-7b-afrows} & \nm{v2-rq1-trunc-qwen25-7b-keys} & \nm{v2-rq1-trunc-qwen25-7b-units-af} & \nm{v2-rq1-trunc-qwen25-7b-units-core} & \nm{v2-rq1-trunc-qwen25-7b-rfrows} \\
+Llama-3.1 8B base & \nm{v2-rq1-trunc-llama31-8b-base-afrows} & \nm{v2-rq1-trunc-llama31-8b-base-keys} & \nm{v2-rq1-trunc-llama31-8b-base-units-af} & \nm{v2-rq1-trunc-llama31-8b-base-units-core} & \nm{v2-rq1-trunc-llama31-8b-base-rfrows} \\
+Llama-3.1 8B Instr. & \nm{v2-rq1-trunc-llama31-8b-afrows} & \nm{v2-rq1-trunc-llama31-8b-keys} & \nm{v2-rq1-trunc-llama31-8b-units-af} & \nm{v2-rq1-trunc-llama31-8b-units-core} & \nm{v2-rq1-trunc-llama31-8b-rfrows} \\
+R1-Distill-Llama 8B & \nm{v2-rq1-trunc-r1-8b-afrows} & \nm{v2-rq1-trunc-r1-8b-keys} & \nm{v2-rq1-trunc-r1-8b-units-af} & \nm{v2-rq1-trunc-r1-8b-units-core} & \nm{v2-rq1-trunc-r1-8b-rfrows} \\
+Qwen2.5 32B Instr. & \nm{v2-rq1-trunc-qwen25-32b-afrows} & \nm{v2-rq1-trunc-qwen25-32b-keys} & \nm{v2-rq1-trunc-qwen25-32b-units-af} & \nm{v2-rq1-trunc-qwen25-32b-units-core} & \nm{v2-rq1-trunc-qwen25-32b-rfrows} \\
+R1-Distill-Qwen 32B & \nm{v2-rq1-trunc-r1-32b-afrows} & \nm{v2-rq1-trunc-r1-32b-keys} & \nm{v2-rq1-trunc-r1-32b-units-af} & \nm{v2-rq1-trunc-r1-32b-units-core} & \nm{v2-rq1-trunc-r1-32b-rfrows} \\
+Llama-3.3 70B Instr. & \nm{v2-rq1-trunc-llama33-70b-afrows} & \nm{v2-rq1-trunc-llama33-70b-keys} & \nm{v2-rq1-trunc-llama33-70b-units-af} & \nm{v2-rq1-trunc-llama33-70b-units-core} & \nm{v2-rq1-trunc-llama33-70b-rfrows} \\
+R1-Distill-Llama 70B & \nm{v2-rq1-trunc-r1-70b-afrows} & \nm{v2-rq1-trunc-r1-70b-keys} & \nm{v2-rq1-trunc-r1-70b-units-af} & \nm{v2-rq1-trunc-r1-70b-units-core} & \nm{v2-rq1-trunc-r1-70b-rfrows} \\
+\bottomrule
+\end{tabular}
+\caption{RQ1 prompt truncation per model (Ollama, 8{,}192-token context). A row is flagged when its prompt exceeds \nm{v2-rq1-trunc-longchars} characters and its reported prompt-token count is below \nm{v2-rq1-trunc-factor} of the count expected from the model's tokens per character; \nm{v2-rq1-trunc-afrows-min} to \nm{v2-rq1-trunc-afrows-max} AF-LP rows per model were flagged. Flagged rows start at \nm{v2-rq1-trunc-minchars} characters; flagged $(c,s,T,v)$ units are excluded in all arms and formats, and AF-LP units count unit-arm combinations. The Gemma models had no flagged rows; the ruler panel lost \nm{v2-rq1-trunc-units-rulers} units.}
+\label{tab:trunc}
+\end{table}
+
+\section{Schedule of the Twelve-Model Sweep}
+\label{app:design}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\input{tables/v2_coverage}
+\caption{Returned and scheduled rows per model and task in the server sweep. RQ1 AF main: core units plus level partners (70B server: half core with partners). RF gam.: RF gamble items; THINK: gamble and twin THINK items scheduled for the model. Flank task: completed trajectories over three conditions and six characters, against the six-run plan for the models below 70B and the two-run plan for the two 70B models. From cache: answered rows served from the request cache, either first cached by a pilot run or repeating a request made earlier in the sweep (Appendix~\ref{app:limits}); all other rows were sent in the sweep. --: not scheduled.}
+\label{tab:coverage}
+\end{table}
+
+\paragraph{Fixed subsample and priority tiers.} The full design needs over 52{,}000 RQ1 calls per model, about half of them generated chats. The sweep ran on three GPU servers under a fixed budget of USD~25 at USD~2.70 per server-hour, a little over three hours of joint wall time. It therefore used a seeded subsample fixed before the sweep: 48 core units per model (eight per trait and level, all arms and orders), an RF subset of them and a ruler subset of 23 pairs. Each core unit is joined by its level partner, the same character, scenario and trait at the other level, so the core gives 46 complete level pairs (1{,}350 AF-LP items per model) and the RF subset 18 pairs. The partner rule depends only on unit identity. It replaced an initial independent draw of the two levels, which leaves at most \nm{v2-rq1-core-pairs-max-sub70} complete pairs among a model's 48 core units below 70B; the switch was made after early outputs had been inspected. The state replay ran one seed per state and the flank task two runs per character, to be extended to six if time allowed. Each server worked through its models in four priority tiers until the budget or deadline stopped new calls: (1) all RQ2 AF-LP items, the RQ1 AF-LP core and the state replay under the schema; (2) generated formats on key subsets and the ruler panel; (3) the flank task, twin chats and the level-partner expansion; (4) matched replay states, more flank-task runs and the remaining THINK items. Because RQ1 level pairs below 70B complete only in tier 3, each RQ1 estimate is reported with its number of complete pairs (\nm{v2-design-rq1-pairs-range} across models).
+
+\paragraph{Order, retries and seeds.} Table~\ref{tab:schedule} lists every task of the sweep with its full-design size, the size actually scheduled and its priority tier. Within a tier each server ran its models in a fixed order, and no new scheduled call was sent after the deadline or the budget stop, so later tiers and later models on a server can be incomplete. Errored requests were re-sent: \nm{v2-runs-g4-af-ctx-err} Gemma-4 E4B AF-LP rows with context-length errors (re-sent with a 16{,}384-token context), \nm{v2-runs-g3-timeout-err} Gemma-3 12B rows after timeouts and \nm{v2-runs-r18-disc-err} R1-Distill-Llama 8B rows after dropped connections. One retry pass after the deadline re-sent \nm{v2-runs-g4-retry-total} Gemma-4 E4B rows with a 16{,}384-token context: \nm{v2-runs-g4-af-timeout-err} RQ1 AF-LP rows that had failed on server timeouts and \nm{v2-runs-g4-rf-err-items} RF rows that had failed on context-length errors \nm{v2-runs-g4-rf-err-tries} each. Dropping these \nm{v2-runs-g4-retry-total} rows leaves every printed Gemma-4 E4B estimate and interval unchanged and lowers its main-panel pair count from 46 to 43 (Rationale-First chats 18 to 17). Rows already present were never re-sent. The RQ1 core was drawn with seed 2026 (rulers: seed 2027) as the first eight units of each shuffled trait-by-level cell; the RF subset takes the first three. On the server shared by the two 70B models, the RQ1 core enters with 12 level pairs in tier 1 and 24 in tier 2 (\nm{v2-rq1-pair-npairs-llama33-70b} complete pairs returned, \nm{v2-rq1-pair-ntarget-llama33-70b} of them with a target option), gamble chats move to tier 1, the ruler panel moves to tier 4, and matched replay states, the six-runs-per-character flank task and bare-twin THINK are not scheduled.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrllc@{}}
+\toprule
+Model & Params (B) & Role & Prompt rendering & Tiers done \\
+\midrule
+Llama-3.2 3B & 3 & instruct & chat template$^{a}$ & \nm{v2-ladder-tiers-llama32-3b} \\
+Gemma-4 E4B & 4$^{d}$ & instruct, thinking & Gemma turns inferred$^{b}$ & \nm{v2-ladder-tiers-gemma4-e4b} \\
+Qwen2.5 7B & 7 & base & plain completion & \nm{v2-ladder-tiers-qwen25-7b-base} \\
+Qwen2.5 7B Instruct & 7 & instruct & chat template & \nm{v2-ladder-tiers-qwen25-7b} \\
+Llama-3.1 8B & 8 & base & plain completion & \nm{v2-ladder-tiers-llama31-8b-base} \\
+Llama-3.1 8B Instruct & 8 & instruct & chat template & \nm{v2-ladder-tiers-llama31-8b} \\
+R1-Distill-Llama 8B & 8 & reasoning distill & template, empty think & \nm{v2-ladder-tiers-r1-8b} \\
+Gemma-3 12B & 12 & instruct & chat template$^{c}$ & \nm{v2-ladder-tiers-gemma3-12b} \\
+Qwen2.5 32B Instruct & 32 & instruct & chat template & \nm{v2-ladder-tiers-qwen25-32b} \\
+R1-Distill-Qwen 32B & 32 & reasoning distill & template, empty think & \nm{v2-ladder-tiers-r1-32b} \\
+Llama-3.3 70B Instruct & 70 & instruct & chat template & \nm{v2-ladder-tiers-llama33-70b} \\
+R1-Distill-Llama 70B & 70 & reasoning distill & template, empty think & \nm{v2-ladder-tiers-r1-70b} \\
+\bottomrule
+\end{tabular}
+\caption{Model ladder. Tiers done: sweep tiers completed before the budget stop (Appendix~\ref{app:design}). $^{a}$The template adds a training knowledge-date line to the system turn. $^{b}$The served template is a pass-through; turns follow the Gemma-3 template. $^{c}$The system prompt becomes its own user turn. $^{d}$Effective parameters, as the E4B tag states.}
+\label{tab:ladder}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular}{@{}llrrcc@{}}
+\toprule
+Block & Task & Full design & Scheduled & Tier & Tier (70B server) \\
+\midrule
+RQ1 & AF-LP core, main panel & 22{,}560 & 705 & 1 & 1 (340), 2 (700) \\
+RQ1 & AF-LP level-partner expansion & & 1{,}350 & 3 & \\
+RQ1 & AF-LP ruler panel & 3{,}760 & 670 & 2 & 4 \\
+RQ1 & RF chat subset & 22{,}560 & 520 & 2 & 2 \\
+RQ2 & AF-LP twins and gambles & 552 & 552 & 1 & 1 \\
+RQ2 & RF gambles & 72 & 72 & 2 & 1 \\
+RQ2 & THINK gambles$^{a}$ & 72 & 72 & 2 & 1 \\
+RQ2 & RF twins, bare and persona & 480 & 480 & 3 & 3 \\
+RQ2 & THINK twins, persona$^{b}$ & 240 & 240 & 3 & 3 \\
+RQ2 & THINK twins, bare$^{b}$ & 240 & 240 & 4 & not run \\
+RQ3 & State replay, Schema (and Think-JSON$^{b}$) & 240 & 80 & 1 & 1 \\
+RQ3 & State replay, Freeform & 240 & 80 & 2 & 2 \\
+RQ3 & Matched replay states & 1{,}600 & 1{,}600 & 4 & not run \\
+RQ3 & Flank task, two runs per character & 720 & 240 & 3 & 3 \\
+RQ3 & Flank task, six runs per character & & 720 & 4 & not run \\
+\bottomrule
+\end{tabular}
+\caption{Calls per model by task in the server sweep. RQ1 counts include all five arms and all option orders; the expansion and the six-runs-per-character flank task include the rows of the smaller task before them. Base models run only AF-LP tasks. $^{a}$Distills and Gemma-4 E4B. $^{b}$Distills only in the sweep; Gemma-4 E4B ran Think-JSON and all THINK twins in Part~1.}
+\label{tab:schedule}
+\end{table}
+
+Table~\ref{tab:coverage} gives the rows each model returned per task.

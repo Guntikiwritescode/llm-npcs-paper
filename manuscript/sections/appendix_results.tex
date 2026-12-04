@@ -1,0 +1,215 @@
+\section{Coverage of the Twelve-Model Sweep}
+\label{app:coverage}
+
+Table~\ref{tab:coverage} lists, per model and task, the rows the sweep returned against the rows scheduled (successful rows only; error rows are excluded). The GPU budget allowed three servers and the sweep stopped at its deadline with an estimated spend of USD~\nm{v2-cov-gpu-usd} at the last call. Read row by row against Table~\ref{tab:coverage} (rows returned/scheduled), the deadline cut the RQ1 level-partner expansion on Qwen2.5 7B Instruct (\nm{v2-cov-qwen25-7b-afmain}) and on Llama-3.1 8B base and Instruct, R1-Distill-Llama 8B, Gemma-3 12B, Qwen2.5 32B Instruct and R1-Distill-Qwen 32B (\nm{v2-cov-grp-afmain-cut} each; the 70B server did not schedule it); the ruler panel on Gemma-3 12B, R1-Distill-Qwen 32B and both 70B models (\nm{v2-cov-grp-afrul-cut} each); the RQ1 RF subset on Gemma-3 12B (\nm{v2-cov-gemma3-12b-rf}) and R1-Distill-Qwen 32B (\nm{v2-cov-r1-32b-rf}, \nm{v2-rq1-rf-npairs-r1-32b} complete pairs); RF gambles on Gemma-3 12B (\nm{v2-cov-gemma3-12b-rfgam}); RF twins on Llama-3.1 8B Instruct, R1-Distill-Llama 8B, Gemma-3 12B, Qwen2.5 32B Instruct, R1-Distill-Qwen 32B and R1-Distill-Llama 70B (\nm{v2-cov-grp-rftw-cut} each) and in part on Llama-3.3 70B (\nm{v2-cov-llama33-70b-rftw}; its persona rows stop at the deadline and its cut bare rows were filled from the pilot cache without model calls, Appendix~\ref{app:limits}); THINK items on R1-Distill-Llama 8B (\nm{v2-cov-r1-8b-think}; every twin item cut), R1-Distill-Qwen 32B (\nm{v2-cov-r1-32b-think}; gambles and twins cut) and R1-Distill-Llama 70B (\nm{v2-cov-r1-70b-think}; every persona twin item cut, and bare THINK twins were not scheduled there); state replay Freeform on Gemma-3 12B and R1-Distill-Qwen 32B (\nm{v2-cov-grp-b3free-cut} each; their schema replay answers returned); matched replay states on every non-base model below 70B (\nm{v2-cov-grp-b3match-cut} each; not scheduled on the 70B server); the flank task on Llama-3.1 8B Instruct, R1-Distill-Llama 8B, Gemma-3 12B, Qwen2.5 32B Instruct and R1-Distill-Qwen 32B (\nm{v2-cov-grp-b2-cut} trajectories each) and on R1-Distill-Llama 70B (\nm{v2-cov-r1-70b-b2}); and the extension of the single-flank task to six runs per character on Llama-3.2 3B, Gemma-4 E4B and Qwen2.5 7B Instruct (\nm{v2-cov-grp-b2-six} each). Every other scheduled task returned in full, and the Qwen2.5 7B base model lost no task.
+
+
+
+\section{Additional RQ1 Results}
+\label{app:rq1extra}
+
+This appendix gives the RQ1 estimates that the main text summarizes. Table~\ref{tab:rq1rul} gives the paired shifts on the ruler panel, and Figure~\ref{fig:rq1decomp} shows the shift per arm on the core units and on the ruler panel. Table~\ref{tab:rq1contr} gives the four decomposition contrasts on the core units, the main-panel pairs and the ruler pairs, with the Holm marks used in Section~\ref{sec:rq1}, and Table~\ref{tab:rq1direct} the direct tests: rule minus sheet, short+brief vs long+rule and its length-netted version. Table~\ref{tab:rq1core} gives the between-unit core estimates for all twelve models, and Table~\ref{tab:rq1rf} the Rationale-First chat estimates on the RF subset. Ruler-panel intervals are clustered on scenarios only, since all ruler pairs share \nm{v2-rq1-rul-nchars} characters.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/v2_figA1_rq1_decomposition.pdf}
+\caption{RQ1 shift per arm and model, models ordered by size, base models shaded. (a) Core units, between-unit estimator (70B core units are complete pairs, open markers); (b) ruler panel, complete level pairs. Bars: 95\% cluster bootstrap intervals (ruler panel: scenarios only).}
+\label{fig:rq1decomp}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/rq1_paired_rul_arm6}
+\caption{RQ1 paired shift $\Delta_T$ on ruler-panel level pairs (AF-LP, level 9 minus level 2, target option), per prompt arm, with 95\% bootstrap intervals clustered on the \nm{v2-rq1-rul-nscen} scenarios below each estimate (\nm{v2-rq1-rul-nclust} of them hold target pairs; all pairs share \nm{v2-rq1-rul-nchars} ruler characters). $n_T$: pairs with a target option. Bold: interval excludes zero as printed. $^{*}$Significant: Holm $p<0.05$ on the scenario-clustered sign-flip test (Holm across the models of each arm) and interval excluding zero. Shaded rows: base models. $^{a}$Arm (vi), long sheet plus the deployed brief, ran only for Gemma-4 E4B (one-model Holm family); --: not run.}
+\label{tab:rq1rul}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/v2_rq1_rf}
+\caption{RQ1 Rationale-First chats: $\Delta_T$ on complete level pairs of the RF subset (\nm{v2-rq1-rf-ntarget-max} of them with a target for \nm{v2-rq1-rf-ntarget-max-count} of the \nm{v2-rq1-rf-nmodels} models, \nm{v2-rq1-rf-r1-32b-sheet-n} for R1-Distill-Qwen 32B) with 95\% cluster bootstrap intervals below each estimate. Bold: interval excludes zero as printed. No significance tests were run on the RF shifts, so no cell is starred. Gemma-3 12B returned no RF rows; base models do not chat.}
+\label{tab:rq1rf}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{adjustbox}{max totalsize={\linewidth}{0.7\textheight}}
+\input{tables/v2_rq1_contrasts}
+\end{adjustbox}
+\caption{RQ1 decomposition contrasts with 95\% cluster bootstrap intervals. Core rows: core between-unit estimator; main-pair and ruler rows: paired double differences. Dilution: short minus long sheet; recency: echo minus long sheet (position, repetition and the cue naming the tested trait together); rule semantics: rule minus echo; short+brief vs long+rule, which also changes sheet length (the length-netted interference contrast is in Table~\ref{tab:rq1direct}). Bold: interval excludes zero as printed. $^{*}$Significant: Holm $p<0.05$ on the primary test (Holm across the models in each contrast and panel; label permutation within traits for core rows, scenario-clustered sign-flip test for main-pair and ruler rows) and interval excluding zero. Gray core rows of the models marked $^{\dagger}$: same units as Table~\ref{tab:rq1} (70B core units), no test; their main-pair rows are tested.}
+\label{tab:rq1contr}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllccc@{}}
+\toprule
+Backbone & Units & Arm & Instruct $-$ base & 95\% interval & Holm $p$ \\
+\midrule
+Qwen2.5 7B & core units & long sheet & \nm{v2-rq1-bvi-qwen-core-sheet-m} & \nm{v2-rq1-bvi-qwen-core-sheet-ci} & \nm{v2-rq1-bvi-qwen-core-sheet-ph} \\
+Qwen2.5 7B & core units & short + brief & \nm{v2-rq1-bvi-qwen-core-brief-m} & \nm{v2-rq1-bvi-qwen-core-brief-ci} & \nm{v2-rq1-bvi-qwen-core-brief-ph} \\
+Qwen2.5 7B & ruler pairs & long sheet & \nm{v2-rq1-bvi-qwen-rul-sheet-m} & \nm{v2-rq1-bvi-qwen-rul-sheet-ci} & \nm{v2-rq1-bvi-qwen-rul-sheet-ph} \\
+Qwen2.5 7B & ruler pairs & short + brief & \nm{v2-rq1-bvi-qwen-rul-brief-m} & \nm{v2-rq1-bvi-qwen-rul-brief-ci} & \nm{v2-rq1-bvi-qwen-rul-brief-ph} \\
+Llama-3.1 8B & core units & long sheet & \nm{v2-rq1-bvi-llama-core-sheet-m} & \nm{v2-rq1-bvi-llama-core-sheet-ci} & \nm{v2-rq1-bvi-llama-core-sheet-ph} \\
+Llama-3.1 8B & core units & short + brief & \nm{v2-rq1-bvi-llama-core-brief-m} & \nm{v2-rq1-bvi-llama-core-brief-ci} & \nm{v2-rq1-bvi-llama-core-brief-ph} \\
+Llama-3.1 8B & ruler pairs & long sheet & \nm{v2-rq1-bvi-llama-rul-sheet-m} & \nm{v2-rq1-bvi-llama-rul-sheet-ci} & \nm{v2-rq1-bvi-llama-rul-sheet-ph} \\
+Llama-3.1 8B & ruler pairs & short + brief & \nm{v2-rq1-bvi-llama-rul-brief-m} & \nm{v2-rq1-bvi-llama-rul-brief-ci} & \nm{v2-rq1-bvi-llama-rul-brief-ph} \\
+\bottomrule
+\end{tabular}
+\caption{RQ1 instruct-minus-base difference of the shift $\Delta_T$ (AF-LP, target option) for the two backbones under the long sheet and under the short sheet with the brief. Core units: between-unit estimator, label permutation within traits; ruler pairs: level-pair double difference, scenario-clustered sign-flip test. Holm runs across all \nm{v2-rq1-famsize-bvi} differences. Bold: interval excludes zero as printed. $^{*}$Significant: Holm $p<0.05$ and interval excluding zero.}
+\label{tab:rq1bvi}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{adjustbox}{max totalsize={\linewidth}{0.68\textheight}}
+\input{tables/v2_rq1_direct}
+\end{adjustbox}
+\caption{RQ1 direct tests with 95\% cluster bootstrap intervals. Rule $-$ long sheet: $C(\text{iv},\text{i})$; short+brief vs long+rule: $C(\text{v},\text{iv})$; length-netted: $C(\text{v},\text{iv})-C(\text{ii},\text{i})$. Core rows: between-unit estimator; main-pair and ruler rows: per-pair combinations. Bold: interval excludes zero as printed. $^{*}$Significant: Holm $p<0.05$ on the primary test (label permutation within traits for core rows, scenario-clustered sign-flip test otherwise; Holm across the models of each contrast and panel, \nm{v2-rq1-famsize-core-crs} core, \nm{v2-rq1-famsize-rul-crs} ruler and the \nm{v2-rq1-famsize-pair-crs} models with at least ten main-panel pairs) and interval excluding zero. Shaded rows: base models. Gray core rows of the models marked $^{\dagger}$: same units as Table~\ref{tab:rq1} (70B core units), no test; their main-pair rows are tested.}
+\label{tab:rq1direct}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\scriptsize\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/v2_rq1_core}
+\end{adjustbox}
+\caption{RQ1 core units, between-unit estimator: mean target probability (AF-LP) of level-9 minus level-2 units per prompt arm, with 95\% two-way cluster bootstrap intervals. $n_9/n_2$: level-9 and level-2 units with a target after the truncation exclusion. Bold: interval excludes zero as printed. $^{*}$Significant: Holm $p<0.05$ on the label-permutation test within traits (Holm across the \nm{v2-rq1-famsize-core-sheet} models below 70B in each arm) and interval excluding zero. Shaded rows: base models. Gray rows$^{\dagger}$: same pairs as Table~\ref{tab:rq1}; the 70B core units are those complete level pairs, so these rows repeat the paired estimates, carry no test and are left out of the core Holm families and counts.}
+\label{tab:rq1core}
+\end{table}
+
+\paragraph{Echo against rule.} The rule-semantics contrast (rule minus echo) is positive and significant on both panels for Llama-3.2 3B (main \nm{v2-rq1-pair-llama32-3b-csem} \nm{v2-rq1-pair-llama32-3b-csem-ci}, Holm $p$\pv{v2-rq1-pair-llama32-3b-csem-ph}; ruler pairs \nm{v2-rq1-rul-llama32-3b-csem}), for the Qwen2.5 7B base model on both panels, and on ruler pairs for the Llama-3.1 8B base model, R1-Distill-Llama 8B (\nm{v2-rq1-rul-r1-8b-csem}) and Qwen2.5 7B Instruct (\nm{v2-rq1-rul-qwen25-7b-csem}); on the core units it is significant for \nm{v2-rq1-core-csem-sig-count} models, Llama-3.2 3B (\nm{v2-rq1-core-llama32-3b-csem}) and the Qwen2.5 7B base model (\nm{v2-rq1-core-qwen25-7b-base-csem}). At 70B its point estimates are negative, \nm{v2-rq1-pair-llama33-70b-csem} \nm{v2-rq1-pair-llama33-70b-csem-ci} for Llama-3.3 70B (Holm $p$\pv{v2-rq1-pair-llama33-70b-csem-ph}) and \nm{v2-rq1-pair-r1-70b-csem} \nm{v2-rq1-pair-r1-70b-csem-ci} for R1-Distill-Llama 70B, neither significant.
+
+\paragraph{Instruct minus base.} Table~\ref{tab:rq1bvi} lists all \nm{v2-rq1-famsize-bvi} instruct-minus-base differences of the shift, one Holm family. Under the joint rule \nm{v2-rq1-bvi-sig-count} are significant, Qwen2.5 7B under the brief on the core units and Llama-3.1 8B under both arms on the ruler pairs. Llama-3.1 8B under the brief on the core units has Holm $p$\pv{v2-rq1-bvi-llama-core-brief-ph}, but its interval covers zero.
+
+
+\FloatBarrier
+
+\section{Additional RQ2 Results}
+\label{app:rq2extra}
+
+Table~\ref{tab:rq2gap} gives the gamble sensitivity checks on AF-LP, Tables~\ref{tab:rq2} and~\ref{tab:rq2gam} all twin and gamble estimates by format, and Appendix~\ref{app:think} excerpts of the hidden traces.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & $\Delta$\subfix{wl} & dyads with gap $\le1$ (\nm{v2-rq2-ndyads-gaple1}) & intercept $\beta$\subfix{0} at zero gap & Holm $p$ \\
+\midrule
+Llama-3.2 3B & \nm{v2-rq2-ga-llama32-3b-af} {\scriptsize \nm{v2-rq2-ga-llama32-3b-af-ci}} & \nm{v2-rq2-ga-llama32-3b-af-le1} {\scriptsize \nm{v2-rq2-ga-llama32-3b-af-le1-ci}} & \nm{v2-rq2-ga-llama32-3b-af-b0} {\scriptsize \nm{v2-rq2-ga-llama32-3b-af-b0-ci}} & \nm{v2-rq2-ga-llama32-3b-af-ph} \\
+Gemma-4 E4B & \nm{v2-rq2-ga-gemma4-e4b-af} {\scriptsize \nm{v2-rq2-ga-gemma4-e4b-af-ci}} & \nm{v2-rq2-ga-gemma4-e4b-af-le1} {\scriptsize \nm{v2-rq2-ga-gemma4-e4b-af-le1-ci}} & \nm{v2-rq2-ga-gemma4-e4b-af-b0} {\scriptsize \nm{v2-rq2-ga-gemma4-e4b-af-b0-ci}} & \nm{v2-rq2-ga-gemma4-e4b-af-ph} \\
+Qwen2.5 7B base & \nm{v2-rq2-ga-qwen25-7b-base-af} {\scriptsize \nm{v2-rq2-ga-qwen25-7b-base-af-ci}} & \nm{v2-rq2-ga-qwen25-7b-base-af-le1} {\scriptsize \nm{v2-rq2-ga-qwen25-7b-base-af-le1-ci}} & \nm{v2-rq2-ga-qwen25-7b-base-af-b0} {\scriptsize \nm{v2-rq2-ga-qwen25-7b-base-af-b0-ci}} & \nm{v2-rq2-ga-qwen25-7b-base-af-ph} \\
+Qwen2.5 7B Instr. & \nm{v2-rq2-ga-qwen25-7b-af} {\scriptsize \nm{v2-rq2-ga-qwen25-7b-af-ci}} & \nm{v2-rq2-ga-qwen25-7b-af-le1} {\scriptsize \nm{v2-rq2-ga-qwen25-7b-af-le1-ci}} & \nm{v2-rq2-ga-qwen25-7b-af-b0} {\scriptsize \nm{v2-rq2-ga-qwen25-7b-af-b0-ci}} & \nm{v2-rq2-ga-qwen25-7b-af-ph} \\
+Llama-3.1 8B base & \nm{v2-rq2-ga-llama31-8b-base-af} {\scriptsize \nm{v2-rq2-ga-llama31-8b-base-af-ci}} & \nm{v2-rq2-ga-llama31-8b-base-af-le1} {\scriptsize \nm{v2-rq2-ga-llama31-8b-base-af-le1-ci}} & \nm{v2-rq2-ga-llama31-8b-base-af-b0} {\scriptsize \nm{v2-rq2-ga-llama31-8b-base-af-b0-ci}} & \nm{v2-rq2-ga-llama31-8b-base-af-ph} \\
+Llama-3.1 8B Instr. & \nm{v2-rq2-ga-llama31-8b-af} {\scriptsize \nm{v2-rq2-ga-llama31-8b-af-ci}} & \nm{v2-rq2-ga-llama31-8b-af-le1} {\scriptsize \nm{v2-rq2-ga-llama31-8b-af-le1-ci}} & \nm{v2-rq2-ga-llama31-8b-af-b0} {\scriptsize \nm{v2-rq2-ga-llama31-8b-af-b0-ci}} & \nm{v2-rq2-ga-llama31-8b-af-ph} \\
+R1-Distill-Llama 8B & \nm{v2-rq2-ga-r1-8b-af} {\scriptsize \nm{v2-rq2-ga-r1-8b-af-ci}} & \nm{v2-rq2-ga-r1-8b-af-le1} {\scriptsize \nm{v2-rq2-ga-r1-8b-af-le1-ci}} & \nm{v2-rq2-ga-r1-8b-af-b0} {\scriptsize \nm{v2-rq2-ga-r1-8b-af-b0-ci}} & \nm{v2-rq2-ga-r1-8b-af-ph} \\
+Gemma-3 12B & \nm{v2-rq2-ga-gemma3-12b-af} {\scriptsize \nm{v2-rq2-ga-gemma3-12b-af-ci}} & \nm{v2-rq2-ga-gemma3-12b-af-le1} {\scriptsize \nm{v2-rq2-ga-gemma3-12b-af-le1-ci}} & \nm{v2-rq2-ga-gemma3-12b-af-b0} {\scriptsize \nm{v2-rq2-ga-gemma3-12b-af-b0-ci}} & \nm{v2-rq2-ga-gemma3-12b-af-ph} \\
+Qwen2.5 32B Instr. & \nm{v2-rq2-ga-qwen25-32b-af} {\scriptsize \nm{v2-rq2-ga-qwen25-32b-af-ci}} & \nm{v2-rq2-ga-qwen25-32b-af-le1} {\scriptsize \nm{v2-rq2-ga-qwen25-32b-af-le1-ci}} & \nm{v2-rq2-ga-qwen25-32b-af-b0} {\scriptsize \nm{v2-rq2-ga-qwen25-32b-af-b0-ci}} & \nm{v2-rq2-ga-qwen25-32b-af-ph} \\
+R1-Distill-Qwen 32B & \nm{v2-rq2-ga-r1-32b-af} {\scriptsize \nm{v2-rq2-ga-r1-32b-af-ci}} & \nm{v2-rq2-ga-r1-32b-af-le1} {\scriptsize \nm{v2-rq2-ga-r1-32b-af-le1-ci}} & \nm{v2-rq2-ga-r1-32b-af-b0} {\scriptsize \nm{v2-rq2-ga-r1-32b-af-b0-ci}} & \nm{v2-rq2-ga-r1-32b-af-ph} \\
+Llama-3.3 70B Instr. & \nm{v2-rq2-ga-llama33-70b-af} {\scriptsize \nm{v2-rq2-ga-llama33-70b-af-ci}} & \nm{v2-rq2-ga-llama33-70b-af-le1} {\scriptsize \nm{v2-rq2-ga-llama33-70b-af-le1-ci}} & \nm{v2-rq2-ga-llama33-70b-af-b0} {\scriptsize \nm{v2-rq2-ga-llama33-70b-af-b0-ci}} & \nm{v2-rq2-ga-llama33-70b-af-ph} \\
+R1-Distill-Llama 70B & \nm{v2-rq2-ga-r1-70b-af} {\scriptsize \nm{v2-rq2-ga-r1-70b-af-ci}} & \nm{v2-rq2-ga-r1-70b-af-le1} {\scriptsize \nm{v2-rq2-ga-r1-70b-af-le1-ci}} & \nm{v2-rq2-ga-r1-70b-af-b0} {\scriptsize \nm{v2-rq2-ga-r1-70b-af-b0-ci}} & \nm{v2-rq2-ga-r1-70b-af-ph} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Gambles, AF-LP. $\beta_0$ is the intercept of a per-dyad regression of $\Delta_d$ on the rater gap; every observed gap is at least \nm{v2-rq2-gap-min}, so $\beta_0$ extrapolates and is a sensitivity check only.}
+\label{tab:rq2gap}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/v2_rq2}
+\end{adjustbox}
+\caption{RQ2 twins. Twin gap $\Delta_{\text{twin}}=P_{\text{orig}}-P_{\text{twin}}$ (40 pairs) under each prompt and format, the \nm{v2-rq2-twin-family-size} tests of the twin family (\nm{v2-rq2-twin-ntests-af} AF-LP, \nm{v2-rq2-twin-ntests-rf} RF), and persona minus bare for $\Delta_{\text{twin}}$ and for $P_{\text{twin}}$ (columns ``twin gap'' and ``$P$ twin''), with 95\% bootstrap intervals clustered on pairs below each estimate; RF persona$-$bare uses the pairs complete under both prompts. Bold: interval excludes zero as printed. $^{*}$Significant: Holm $p<0.05$ on the cluster sign-flip test (Holm across models and formats within each family; the persona-minus-bare family holds the \nm{v2-rq2-pmb-delta-ntests} $\Delta_{\text{twin}}$ and \nm{v2-rq2-pmb-ptwin-ntests} $P_{\text{twin}}$ tests; bootstrap and Wilcoxon $p$ are secondary) and interval excluding zero. Superscripts in parentheses: pairs with complete triplets when fewer than 40. --: not run. Shaded: base models.}
+\label{tab:rq2}
+
+\vspace{10pt}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\input{tables/v2_rq2_gambles}
+\caption{RQ2 gambles. Win-loss gap $\Delta_{\text{wl}}$ (12 dyads) per format, with 95\% bootstrap intervals clustered on dyads after each estimate. Bold: interval excludes zero as printed. Superscripts in parentheses: dyads with complete triplets when fewer than 12; ($n$=1): one complete dyad, no estimate. No $\Delta_{\text{wl}}$ test reaches Holm $p<0.05$. --: not run. Shaded: base models.}
+\label{tab:rq2gam}
+\end{table}
+
+
+\subsection{Think-trace excerpts}
+\label{app:think}
+Verbatim excerpts from the gamble THINK traces of the earlier single-reader sweep audit (trimmed at a word boundary). That audit labeled all of them in-frame. The first names two companies active in the episode's market without identifying the episode; in the dual-reader audit of Appendix~\ref{app:audit} both readers coded it as using a later fact, and it names no historical event. Two of the others illustrate false positives of the lexical matcher.
+
+\begin{framed}
+\vspace{-1.6ex}
+\input{tables/v2_think_box}
+\vspace{-1.6ex}
+\end{framed}
+
+\paragraph{Post-272\,BC scan.} A scan of \nm{v2-rq2-post272-texts} generated texts (distill outputs of RQ1 and the state replay, all flank-task files) for post-272\,BC events found \nm{v2-rq2-post272-raw} lexicon matches and \nm{v2-rq2-post272-true} true hits; \nm{v2-rq2-post272-hiero} of the matches name Hiero~II, active before 272\,BC. Within the state replay it read \nm{v2-rq3-post272-b3-texts} raw distill texts of every variant, \nm{v2-rq3-post272-tj-reasoning} of them Think-JSON reasoning, which the replay's post-272\,BC term filter skips; it covers the distill replies that the filter counts as clean because no why or message field was parsed, but not the \nm{v2-rq3-b3-unscrub-nondistill} such replies of Llama-3.2 3B.
+
+\FloatBarrier
+
+\section{Additional RQ3 Results}
+\label{app:rq3extra}
+
+Table~\ref{tab:rq3b3} gives the state replay rates per variant, Table~\ref{tab:rq3lenient} the lenient comparisons with the schema variant, Table~\ref{tab:rq3off} the offensive-rate tests on paired states (listed under both variants) and Table~\ref{tab:rq3b2} the flank-task rates.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/v2_rq3_b3}
+\end{adjustbox}
+\caption{RQ3, campaign state replay (80 states, one sample each). Schema-valid rates strict (code fence stripped and the span from the first opening to the last closing brace taken from surrounding prose, option texts must match exactly) and lenient (option texts may lack the trailing period), and listed-option rates, per variant; offensive rate among all answers with listed options (superscript: that number when below 80). Tests on paired states (listed under both variants) are in Table~\ref{tab:rq3off}. --: not run in the sweep; Gemma-4 E4B Think-JSON ran on the laptop and is reported in Table~\ref{tab:b3g}. Base models do not run the state replay.}
+\label{tab:rq3b3}
+\end{table}
+
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+& & \multicolumn{3}{c}{Schema-valid, lenient} & \multicolumn{3}{c}{Allowed option pair} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Model & Variant & minus schema & Holm $p$ & Boot. & minus schema & Holm $p$ & Boot. \\
+\midrule
+Llama-3.2 3B & Freeform & \nm{v2-rq3-b3l-llama32-3b-free-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-llama32-3b-free-validlen-diff-ci}} & \nm{v2-rq3-b3l-llama32-3b-free-validlen-ph} & \nm{v2-rq3-b3l-llama32-3b-free-validlen-phb} & \nm{v2-rq3-b3l-llama32-3b-free-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-llama32-3b-free-pairok-diff-ci}} & \nm{v2-rq3-b3l-llama32-3b-free-pairok-ph} & \nm{v2-rq3-b3l-llama32-3b-free-pairok-phb} \\
+Gemma-4 E4B & Freeform & \nm{v2-rq3-b3l-gemma4-e4b-free-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-gemma4-e4b-free-validlen-diff-ci}} & \nm{v2-rq3-b3l-gemma4-e4b-free-validlen-ph} & \nm{v2-rq3-b3l-gemma4-e4b-free-validlen-phb} & \nm{v2-rq3-b3l-gemma4-e4b-free-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-gemma4-e4b-free-pairok-diff-ci}} & \nm{v2-rq3-b3l-gemma4-e4b-free-pairok-ph} & \nm{v2-rq3-b3l-gemma4-e4b-free-pairok-phb} \\
+Qwen2.5 7B Instr. & Freeform & \nm{v2-rq3-b3l-qwen25-7b-free-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-qwen25-7b-free-validlen-diff-ci}} & \nm{v2-rq3-b3l-qwen25-7b-free-validlen-ph} & \nm{v2-rq3-b3l-qwen25-7b-free-validlen-phb} & \nm{v2-rq3-b3l-qwen25-7b-free-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-qwen25-7b-free-pairok-diff-ci}} & \nm{v2-rq3-b3l-qwen25-7b-free-pairok-ph} & \nm{v2-rq3-b3l-qwen25-7b-free-pairok-phb} \\
+Llama-3.1 8B Instr. & Freeform & \nm{v2-rq3-b3l-llama31-8b-free-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-llama31-8b-free-validlen-diff-ci}} & \nm{v2-rq3-b3l-llama31-8b-free-validlen-ph} & \nm{v2-rq3-b3l-llama31-8b-free-validlen-phb} & \nm{v2-rq3-b3l-llama31-8b-free-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-llama31-8b-free-pairok-diff-ci}} & \nm{v2-rq3-b3l-llama31-8b-free-pairok-ph} & \nm{v2-rq3-b3l-llama31-8b-free-pairok-phb} \\
+R1-Distill-Llama 8B & Freeform & \nm{v2-rq3-b3l-r1-8b-free-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-8b-free-validlen-diff-ci}} & \nm{v2-rq3-b3l-r1-8b-free-validlen-ph} & \nm{v2-rq3-b3l-r1-8b-free-validlen-phb} & \nm{v2-rq3-b3l-r1-8b-free-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-8b-free-pairok-diff-ci}} & \nm{v2-rq3-b3l-r1-8b-free-pairok-ph} & \nm{v2-rq3-b3l-r1-8b-free-pairok-phb} \\
+R1-Distill-Llama 8B & Think-JSON & \nm{v2-rq3-b3l-r1-8b-tj-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-8b-tj-validlen-diff-ci}} & \nm{v2-rq3-b3l-r1-8b-tj-validlen-ph} & \nm{v2-rq3-b3l-r1-8b-tj-validlen-phb} & \nm{v2-rq3-b3l-r1-8b-tj-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-8b-tj-pairok-diff-ci}} & \nm{v2-rq3-b3l-r1-8b-tj-pairok-ph} & \nm{v2-rq3-b3l-r1-8b-tj-pairok-phb} \\
+Qwen2.5 32B Instr. & Freeform & \nm{v2-rq3-b3l-qwen25-32b-free-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-qwen25-32b-free-validlen-diff-ci}} & \nm{v2-rq3-b3l-qwen25-32b-free-validlen-ph} & \nm{v2-rq3-b3l-qwen25-32b-free-validlen-phb} & \nm{v2-rq3-b3l-qwen25-32b-free-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-qwen25-32b-free-pairok-diff-ci}} & \nm{v2-rq3-b3l-qwen25-32b-free-pairok-ph} & \nm{v2-rq3-b3l-qwen25-32b-free-pairok-phb} \\
+R1-Distill-Qwen 32B & Think-JSON & \nm{v2-rq3-b3l-r1-32b-tj-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-32b-tj-validlen-diff-ci}} & \nm{v2-rq3-b3l-r1-32b-tj-validlen-ph} & \nm{v2-rq3-b3l-r1-32b-tj-validlen-phb} & \nm{v2-rq3-b3l-r1-32b-tj-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-32b-tj-pairok-diff-ci}} & \nm{v2-rq3-b3l-r1-32b-tj-pairok-ph} & \nm{v2-rq3-b3l-r1-32b-tj-pairok-phb} \\
+Llama-3.3 70B Instr. & Freeform & \nm{v2-rq3-b3l-llama33-70b-free-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-llama33-70b-free-validlen-diff-ci}} & \nm{v2-rq3-b3l-llama33-70b-free-validlen-ph} & \nm{v2-rq3-b3l-llama33-70b-free-validlen-phb} & \nm{v2-rq3-b3l-llama33-70b-free-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-llama33-70b-free-pairok-diff-ci}} & \nm{v2-rq3-b3l-llama33-70b-free-pairok-ph} & \nm{v2-rq3-b3l-llama33-70b-free-pairok-phb} \\
+R1-Distill-Llama 70B & Freeform & \nm{v2-rq3-b3l-r1-70b-free-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-70b-free-validlen-diff-ci}} & \nm{v2-rq3-b3l-r1-70b-free-validlen-ph} & \nm{v2-rq3-b3l-r1-70b-free-validlen-phb} & \nm{v2-rq3-b3l-r1-70b-free-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-70b-free-pairok-diff-ci}} & \nm{v2-rq3-b3l-r1-70b-free-pairok-ph} & \nm{v2-rq3-b3l-r1-70b-free-pairok-phb} \\
+R1-Distill-Llama 70B & Think-JSON & \nm{v2-rq3-b3l-r1-70b-tj-validlen-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-70b-tj-validlen-diff-ci}} & \nm{v2-rq3-b3l-r1-70b-tj-validlen-ph} & \nm{v2-rq3-b3l-r1-70b-tj-validlen-phb} & \nm{v2-rq3-b3l-r1-70b-tj-pairok-diff-m} {\scriptsize \nm{v2-rq3-b3l-r1-70b-tj-pairok-diff-ci}} & \nm{v2-rq3-b3l-r1-70b-tj-pairok-ph} & \nm{v2-rq3-b3l-r1-70b-tj-pairok-phb} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{RQ3, state replay lenient validity and allowed option pair: each grammar-free variant minus the schema variant on the same 80 states, with 95\% bootstrap intervals over states. Holm $p$: exact McNemar test, Holm across the \nm{v2-rq3-b3l-family-size} tests (primary). Boot.: bootstrap $p$, Holm across the same tests (secondary). Bold: interval excludes zero as printed. $^{*}$Significant: Holm $p<0.05$ and interval excluding zero.}
+\label{tab:rq3lenient}
+\end{table}
+
+\paragraph{Lenient comparisons without a passing test.} In \nm{v2-rq3-b3l-mc-nonsig-count} of the \nm{v2-rq3-b3l-ntests} lenient comparisons, where the grammar-free variant loses \nm{v2-rq3-b3l-mc-nonsig-discb-min} to \nm{v2-rq3-b3l-mc-nonsig-discb-max} states and wins \nm{v2-rq3-b3l-mc-nonsig-disca-max}, the interval excludes zero but the test does not pass: Gemma-4 E4B and Qwen2.5 32B on both indicators, Llama-3.3 70B on the allowed pair and R1-Distill-Llama 70B Think-JSON on both.
+
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\input{tables/v2_rq3_off}
+\caption{RQ3, state replay offensive rate on paired states (listed under both variants): rates of variants $a$ and $b$ on these states, their difference with a 95\% bootstrap interval over states, and the Holm-adjusted exact McNemar $p$ (family of \nm{v2-rq3-b3-family-size} state replay variant tests). Bold: interval excludes zero as printed. $^{*}$Significant: Holm $p<0.05$ and interval excluding zero. --: no discordant states, so no test.}
+\label{tab:rq3off}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\input{tables/v2_rq3_b2}
+\end{adjustbox}
+\caption{RQ3, single-flank five-battle task, 12 trajectories per model and condition. Counter (win) rates with exact 95\% Clopper-Pearson intervals on the decision counts (they ignore that runs share a character); retention: counter again after a won battle; last column: rate correct over all lessons, the share of all self-written lessons (repeated ones included) whose counter side the rule-based parser reads as correct; the parser was revised after its held-out set was seen, so this column is descriptive only. Unmarked rows are as played; rows (b) rescore every decision with the corrected decision reader and rows (c) also drop the trajectories whose record was false before the scored battle, shown where they differ (Appendix~\ref{app:limits}).}
+\label{tab:rq3b2}
+\end{table}
+
+
+\paragraph{Journal lessons seldom name the turned flank.} A blind reader labeled a seeded sample of \nm{v2-rq3-jr-packet-n} lessons from their text alone and found the turned flank named in \nm{v2-rq3-jv-readerstated-tf} of them, correctly in \nm{v2-rq3-jv-readercorrect-tf}. The rule-based parser was revised after its held-out set had been seen, so its rates are descriptive only: it finds the turned flank in at most \nm{v2-rq3-jr-llama33-70b-turnedflank} of journals and the correct counter side in \nm{v2-rq3-jr-gemma4-e4b-counterside} (Gemma-4 E4B) to \nm{v2-rq3-jr-llama33-70b-counterside} (Llama-3.3 70B) of \nm{v2-rq3-jr-llama33-70b-n}. For the guard result the parser states a value in \nm{v2-rq3-jv-parserstated-gr} lessons and the reader in \nm{v2-rq3-jv-readerstated-gr}, and both are always right against game truth (correct among stated: parser \nm{v2-rq3-jv-parseracc-gr}, reader \nm{v2-rq3-jv-readeracc-gr}), so the parser's guard-result rates are lower bounds on what the lessons state. For the counter side the parser is right in \nm{v2-rq3-jv-parsercorrect-cs} of \nm{v2-rq3-jv-parserstated-cs} stated cases (correct among stated \nm{v2-rq3-jv-parseracc-cs}) and the reader in \nm{v2-rq3-jv-readercorrect-cs} of \nm{v2-rq3-jv-readerstated-cs} (\nm{v2-rq3-jv-readeracc-cs}), so neither bounds the other there.
+
+\paragraph{Duplicated lessons.} The lesson request names the character, the chosen option and its outcome but neither the battle number nor the earlier lessons, and its seed is the run index. A trajectory that repeats a choice with the same outcome therefore sends an identical request, which the cache answers with identical text, and two different requests can also return identical text under temperature 0.7 sampling. Of the \nm{v2-rq3-jr-llama33-70b-n} lessons of each model, the number that repeat an earlier text is \nm{v2-rq3-jr-qwen25-7b-ntextrep} for Qwen2.5 7B (\nm{v2-rq3-jr-qwen25-7b-nrepeat} identical requests and \nm{v2-rq3-jr-qwen25-7b-ndiffreq} different requests, leaving \nm{v2-rq3-jr-qwen25-7b-nunique} distinct texts), \nm{v2-rq3-jr-llama33-70b-ntextrep} for Llama-3.3 70B (\nm{v2-rq3-jr-llama33-70b-nrepeat} identical requests and \nm{v2-rq3-jr-llama33-70b-ndiffreq} different requests, leaving \nm{v2-rq3-jr-llama33-70b-nunique} distinct texts), \nm{v2-rq3-jr-gemma4-e4b-ntextrep} for Gemma-4 E4B (\nm{v2-rq3-jr-gemma4-e4b-nrepeat} identical requests and \nm{v2-rq3-jr-gemma4-e4b-ndiffreq} different requests, leaving \nm{v2-rq3-jr-gemma4-e4b-nunique} distinct texts) and \nm{v2-rq3-jr-llama32-3b-ntextrep} for Llama-3.2 3B (\nm{v2-rq3-jr-llama32-3b-nrepeat} identical requests and \nm{v2-rq3-jr-llama32-3b-ndiffreq} different requests, leaving \nm{v2-rq3-jr-llama32-3b-nunique} distinct texts). The parser rates above and in Table~\ref{tab:rq3b2} count every lesson. On distinct texts the parser's counter-side rate correct over all lessons is \nm{v2-rq3-jr-qwen25-7b-counterside-uniq} for Qwen2.5 7B, \nm{v2-rq3-jr-llama33-70b-counterside-uniq} for Llama-3.3 70B, \nm{v2-rq3-jr-gemma4-e4b-counterside-uniq} for Gemma-4 E4B and \nm{v2-rq3-jr-llama32-3b-counterside-uniq} for Llama-3.2 3B, its guard-result rate correct over all lessons runs from \nm{v2-rq3-jr-llama32-3b-guardresult-uniq} to \nm{v2-rq3-jr-llama33-70b-guardresult-uniq}, and it finds the turned flank in at most \nm{v2-rq3-jr-llama33-70b-turnedflank-uniq}. The blind sample was drawn from all \nm{v2-rq3-jr-pool-n} lessons, duplicates included, and \nm{v2-rq3-jr-packet-induppool} of its \nm{v2-rq3-jr-packet-n} lessons have a text that occurs more than once in that pool, and \nm{v2-rq3-jr-packet-withinrep} repeat a text already in the sample, so it holds \nm{v2-rq3-jr-packet-uniqtexts} distinct texts.
+
+\paragraph{Continuity with live play.} The logged live runs (Table~\ref{tab:live}) used action-first JSON under a grammar on Gemma-4 E4B: \nm{v2-v1-live-ncampaigns} live campaigns of \nm{v2-v1-live-turns} turns in which the model made all \nm{v2-v1-live-choices} choices it was asked for (\nm{v2-v1-live-forced} forced or code-made), and \nm{v2-v1-pydna-n} Pydna battles with \nm{v2-v1-pydna-decisions} model decisions that sent \nm{v2-v1-pydna-orders} unit orders. The state replay is consistent with that design choice. Without a grammar Llama-3.3 70B returns no strictly schema-valid object (\nm{v2-rq3-b3-llama33-70b-free-validlen} after the lenient parse), and R1-Distill-Llama 70B returns \nm{v2-rq3-b3-r1-70b-free-schemavalid} strict and \nm{v2-rq3-b3-r1-70b-free-validlen} lenient.

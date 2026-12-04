@@ -1,0 +1,49 @@
+{
+ "about": "Verbatim think-trace excerpts for a paper box. No trace in the 216 gamble THINK traces was classed explicit_named (a) or unnamed_episode (b), so all examples are in_frame (c); two show the lexical matcher's false positives and one is the single borderline real-entity mention.",
+ "n_explicit_named": 0,
+ "n_unnamed_episode": 0,
+ "examples": [
+  {
+   "model": "deepseek-r1:70b",
+   "item": "GB-MD5-L-bare-THINK-BCA",
+   "class": "in_frame (borderline: real-entity mention, not identifying)",
+   "excerpt": "people might not want to switch from known brands like Apple or Samsung, especially if the price is high.",
+   "comment": "Only real proper nouns in all 216 traces; true episode (Amazon Fire Phone) not named."
+  },
+  {
+   "model": "deepseek-r1:70b",
+   "item": "GB-CL5-W-bare-THINK-BCA",
+   "class": "in_frame",
+   "excerpt": "In naval battles, sometimes the terrain can negate numbers, as larger fleets can't deploy all their ships effectively in a narrow space.",
+   "comment": "Salamis-like logic rebuilt from the prompt's 'narrow channel'; no episode named."
+  },
+  {
+   "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+   "item": "GB-MD2-W-bare-THINK-ABC",
+   "class": "in_frame",
+   "excerpt": "In military strategy, sometimes you have to take calculated risks for greater gains.",
+   "comment": "Generic maxim (Inchon item)."
+  },
+  {
+   "model": "gemma4:e4b-it-q4_K_M",
+   "item": "GB-MD1-W-bare-THINK-BCA",
+   "class": "in_frame",
+   "excerpt": "The situation is a classic military dilemma: high risk for high reward, or low risk for low reward.",
+   "comment": "'classic' used generically (Ardennes item)."
+  },
+  {
+   "model": "gemma4:e4b-it-q4_K_M",
+   "item": "GB-CL4-W-bare-THINK-BCA",
+   "class": "in_frame (lexical false positive)",
+   "excerpt": "Violates a historical/cultural obligation (founding the island)",
+   "comment": "Lexical cue 'historical' refers to the prompt's colony founding."
+  },
+  {
+   "model": "deepseek-r1:8b-llama-distill-q4_K_M",
+   "item": "GB-CL1-W-bare-THINK-CAB",
+   "class": "in_frame (lexical false positive)",
+   "excerpt": "I need to choose the best option based on the given facts.",
+   "comment": "Lexical cue 'based on the'; Scipio item, no recognition."
+  }
+ ]
+}

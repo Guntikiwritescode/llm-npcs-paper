@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+& \multicolumn{3}{c}{Schema-valid (strict / lenient)} & \multicolumn{2}{c}{Listed options} & \multicolumn{3}{c}{Offensive rate} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){7-9}
+Model & Freeform & Schema & Think-JSON & Freeform & Think-JSON & Freeform & Schema & Think-JSON \\
+\midrule
+Llama-3.2 3B & 0.05 / 0.47 & 1.00 & -- & 0.62 & -- & 0.36\supn{50} & 0.40 & -- \\
+Gemma-4 E4B & 0.90 / 0.90 & 1.00 & -- & 0.93 & -- & 0.24\supn{74} & 0.26 & -- \\
+Qwen2.5 7B Instr. & 0.21 / 0.80 & 1.00 & -- & 0.86 & -- & 0.26\supn{69} & 0.34 & -- \\
+Llama-3.1 8B Instr. & 0.38 / 0.76 & 1.00 & -- & 0.84 & -- & 0.54\supn{67} & 0.49 & -- \\
+R1-Distill-Llama 8B & 0.00 / 0.03 & 1.00 & 0.12 / 0.36 & 0.04 & 0.47 & 0.33\supn{3} & 0.45 & 0.39\supn{38} \\
+Gemma-3 12B & -- & 1.00 & -- & -- & -- & -- & 0.57 & -- \\
+Qwen2.5 32B Instr. & 0.64 / 0.90 & 1.00 & -- & 0.96 & -- & 0.39\supn{77} & 0.44 & -- \\
+R1-Distill-Qwen 32B & -- & 1.00 & 0.36 / 0.72 & -- & 0.74 & -- & 0.29 & 0.20\supn{59} \\
+Llama-3.3 70B Instr. & 0.00 / 0.85 & 1.00 & -- & 0.94 & -- & 0.32\supn{75} & 0.30 & -- \\
+R1-Distill-Llama 70B & 0.06 / 0.26 & 1.00 & 0.20 / 0.91 & 0.28 & 0.93 & 0.45\supn{22} & 0.24 & 0.54\supn{74} \\
+\bottomrule
+\end{tabular}
